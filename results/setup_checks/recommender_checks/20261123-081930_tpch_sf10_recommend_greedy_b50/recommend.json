@@ -1,0 +1,104 @@
+{
+  "database": "tpch_sf10",
+  "method": "greedy",
+  "budget_percent": 50.0,
+  "budget_bytes": 8130599769,
+  "database_bytes": 16261199539,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 5.514,
+  "whatif_plans": 924,
+  "whatif_cache_hits": 10164,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey)",
+    "lineitem(l_suppkey, l_shipdate)",
+    "lineitem(l_shipdate)",
+    "orders(o_orderdate)",
+    "lineitem(l_receiptdate)"
+  ],
+  "selected_bytes_as_known": 7151788032,
+  "config": "configs/generated/tpch_sf10_greedy_b50.sql",
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "estimated_workload_cost": 77091114.0,
+      "estimated_bytes": 1393139712
+    },
+    {
+      "index": "lineitem(l_partkey, l_suppkey)",
+      "replaces": "lineitem(l_partkey)",
+      "estimated_workload_cost": 30664514.8,
+      "estimated_bytes": 1741430784
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "estimated_workload_cost": 29280757.8,
+      "estimated_bytes": 185786368
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "estimated_workload_cost": 28566606.4,
+      "estimated_bytes": 348430336
+    },
+    {
+      "index": "lineitem(l_suppkey)",
+      "replaces": null,
+      "estimated_workload_cost": 27482663.9,
+      "estimated_bytes": 1393139712
+    },
+    {
+      "index": "lineitem(l_shipdate)",
+      "replaces": null,
+      "estimated_workload_cost": 26935840.1,
+      "estimated_bytes": 1393139712
+    },
+    {
+      "index": "orders(o_orderdate)",
+      "replaces": null,
+      "estimated_workload_cost": 26875147.4,
+      "estimated_bytes": 348430336
+    },
+    {
+      "index": "lineitem(l_suppkey, l_shipdate)",
+      "replaces": "lineitem(l_suppkey)",
+      "estimated_workload_cost": 26821571.8,
+      "estimated_bytes": 1741430784
+    },
+    {
+      "index": "lineitem(l_receiptdate)",
+      "replaces": null,
+      "estimated_workload_cost": 26730433.7,
+      "estimated_bytes": 1393139712
+    }
+  ],
+  "folder": "20261123-081930_tpch_sf10_recommend_greedy_b50"
+}

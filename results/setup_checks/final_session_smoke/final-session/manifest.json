@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "databases": [
+      "tpch_sf1"
+    ],
+    "budgets": [
+      25.0
+    ],
+    "runs": {
+      "greedy": 1,
+      "sized": 1,
+      "feedback": 2
+    },
+    "seed": "rehearsal",
+    "timeout": 30
+  },
+  "tpch_sf1/recommend/greedy-b25-r1": {
+    "recommend": "20261124-112937_tpch_sf1_recommend_greedy_b25",
+    "config": "configs/greedy-b25-r1.sql",
+    "budget_bytes": 408204716
+  },
+  "tpch_sf1/recommend/sized-b25-r1": {
+    "recommend": "20261124-112944_tpch_sf1_recommend_sized_b25",
+    "config": "configs/sized-b25-r1.sql",
+    "budget_bytes": 408204716
+  },
+  "tpch_sf1/recommend/feedback-b25-r1": {
+    "recommend": "20261124-113052_tpch_sf1_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r1.sql",
+    "budget_bytes": 408206764
+  },
+  "tpch_sf1/recommend/feedback-b25-r2": {
+    "recommend": "20261124-113159_tpch_sf1_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r2.sql",
+    "budget_bytes": 408208812
+  },
+  "tpch_sf1/order": {
+    "order": [
+      "feedback-b25-r1",
+      "feedback-b25-r2",
+      "sized-b25-r1",
+      "greedy-b25-r1"
+    ]
+  },
+  "tpch_sf1/baseline-start": {
+    "run": "20261124-113159_tpch_sf1_baseline-start"
+  },
+  "tpch_sf1/time/feedback-b25-r1": {
+    "build": "20261124-113321_tpch_sf1_indexes_feedback-b25-r1",
+    "run": "20261124-113321_tpch_sf1_feedback-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/time/feedback-b25-r2": {
+    "build": "20261124-113345_tpch_sf1_indexes_feedback-b25-r2",
+    "run": "20261124-113345_tpch_sf1_feedback-b25-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/time/sized-b25-r1": {
+    "build": "20261124-113412_tpch_sf1_indexes_sized-b25-r1",
+    "run": "20261124-113412_tpch_sf1_sized-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/time/greedy-b25-r1": {
+    "build": "20261124-113438_tpch_sf1_indexes_greedy-b25-r1",
+    "run": "20261124-113438_tpch_sf1_greedy-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/baseline-end": {
+    "run": "20261124-113503_tpch_sf1_baseline-end"
+  },
+  "tpch_sf1/maintenance": {
+    "baseline": "20261124-113625_tpch_sf1_maint_refresh_baseline",
+    "greedy-b25-r1": "20261124-113628_tpch_sf1_maint_refresh_greedy-b25-r1",
+    "sized-b25-r1": "20261124-113632_tpch_sf1_maint_refresh_sized-b25-r1",
+    "feedback-b25-r1": "20261124-113633_tpch_sf1_maint_refresh_feedback-b25-r1",
+    "feedback-b25-r2": "20261124-113634_tpch_sf1_maint_refresh_feedback-b25-r2"
+  }
+}

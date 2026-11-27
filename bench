@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Runs a benchmark command inside the tools container. See README.md.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+exec docker compose run --rm -T tools python -m dbopt "$@"

@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "source": "main",
+    "retime": "all",
+    "repeat_recommendation": [
+      "job/feedback-b50"
+    ]
+  },
+  "tpch_sf10/baseline-start": {
+    "run": "20261124-043330_tpch_sf10_baseline-start"
+  },
+  "tpch_sf10/greedy-b10": {
+    "build": "20261124-044959_tpch_sf10_indexes_greedy-b10",
+    "run": "20261124-044959_tpch_sf10_greedy-b10",
+    "config": "greedy-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b10": {
+    "build": "20261124-045608_tpch_sf10_indexes_feedback-b10",
+    "run": "20261124-045608_tpch_sf10_feedback-b10",
+    "config": "feedback-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/greedy-b25": {
+    "build": "20261124-050118_tpch_sf10_indexes_greedy-b25",
+    "run": "20261124-050118_tpch_sf10_greedy-b25",
+    "config": "greedy-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b25": {
+    "build": "20261124-050703_tpch_sf10_indexes_feedback-b25",
+    "run": "20261124-050703_tpch_sf10_feedback-b25",
+    "config": "feedback-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/greedy-b50": {
+    "build": "20261124-051215_tpch_sf10_indexes_greedy-b50",
+    "run": "20261124-051215_tpch_sf10_greedy-b50",
+    "config": "greedy-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b50": {
+    "build": "20261124-051754_tpch_sf10_indexes_feedback-b50",
+    "run": "20261124-051754_tpch_sf10_feedback-b50",
+    "config": "feedback-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/baseline-end": {
+    "run": "20261124-052238_tpch_sf10_baseline-end"
+  },
+  "tpch_sf10/maintenance": {
+    "baseline": "20261124-053933_tpch_sf10_maint_refresh_baseline",
+    "greedy-b10": "20261124-053958_tpch_sf10_maint_refresh_greedy-b10",
+    "feedback-b10": "20261124-054022_tpch_sf10_maint_refresh_feedback-b10",
+    "greedy-b25": "20261124-054103_tpch_sf10_maint_refresh_greedy-b25",
+    "feedback-b25": "20261124-054128_tpch_sf10_maint_refresh_feedback-b25",
+    "greedy-b50": "20261124-054225_tpch_sf10_maint_refresh_greedy-b50",
+    "feedback-b50": "20261124-054248_tpch_sf10_maint_refresh_feedback-b50"
+  },
+  "job/baseline-start": {
+    "run": "20261124-054249_job_baseline-start"
+  },
+  "job/greedy-b10": {
+    "build": "20261124-054920_job_indexes_greedy-b10",
+    "run": "20261124-054920_job_greedy-b10",
+    "config": "greedy-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b10": {
+    "build": "20261124-055220_job_indexes_feedback-b10",
+    "run": "20261124-055220_job_feedback-b10",
+    "config": "feedback-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/greedy-b25": {
+    "build": "20261124-055535_job_indexes_greedy-b25",
+    "run": "20261124-055535_job_greedy-b25",
+    "config": "greedy-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b25": {
+    "build": "20261124-060118_job_indexes_feedback-b25",
+    "run": "20261124-060118_job_feedback-b25",
+    "config": "feedback-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/greedy-b50": {
+    "build": "20261124-060456_job_indexes_greedy-b50",
+    "run": "20261124-060456_job_greedy-b50",
+    "config": "greedy-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b50": {
+    "recommend": "20261124-062318_job_recommend_feedback_b50",
+    "build": "20261124-062331_job_indexes_feedback-b50",
+    "run": "20261124-062331_job_feedback-b50",
+    "config": "feedback-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/baseline-end": {
+    "run": "20261124-062625_job_baseline-end"
+  },
+  "job/maintenance": {
+    "baseline": "20261124-063318_job_maint_refresh_baseline",
+    "greedy-b10": "20261124-063324_job_maint_refresh_greedy-b10",
+    "feedback-b10": "20261124-063329_job_maint_refresh_feedback-b10",
+    "greedy-b25": "20261124-063340_job_maint_refresh_greedy-b25",
+    "feedback-b25": "20261124-063352_job_maint_refresh_feedback-b25",
+    "greedy-b50": "20261124-063408_job_maint_refresh_greedy-b50",
+    "feedback-b50": "20261124-063424_job_maint_refresh_feedback-b50"
+  }
+}

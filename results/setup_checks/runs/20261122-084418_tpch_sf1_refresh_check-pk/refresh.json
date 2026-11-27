@@ -1,0 +1,35 @@
+{
+  "database": "tpch_sf1",
+  "label": "check-pk",
+  "sampled_orders": 1508,
+  "added_index_bytes": 0,
+  "median_insert_seconds": 0.013,
+  "median_delete_seconds": 0.002,
+  "median_vacuum_seconds": 0.035,
+  "rounds": [
+    {
+      "round": 1,
+      "orders": 1508,
+      "lineitems": 6088,
+      "insert_seconds": 0.022,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.041
+    },
+    {
+      "round": 2,
+      "orders": 1508,
+      "lineitems": 6088,
+      "insert_seconds": 0.013,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.035
+    },
+    {
+      "round": 3,
+      "orders": 1508,
+      "lineitems": 6088,
+      "insert_seconds": 0.012,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.035
+    }
+  ]
+}

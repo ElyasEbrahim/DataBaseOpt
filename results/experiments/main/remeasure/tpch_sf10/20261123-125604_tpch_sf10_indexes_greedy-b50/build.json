@@ -1,0 +1,65 @@
+{
+  "database": "tpch_sf10",
+  "config": "greedy-b50.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 608681984,
+      "constraint": false,
+      "build_seconds": 8.867
+    },
+    {
+      "name": "partsupp_ps_suppkey_idx",
+      "table": "partsupp",
+      "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)",
+      "bytes": 54829056,
+      "constraint": false,
+      "build_seconds": 0.971
+    },
+    {
+      "name": "orders_o_custkey_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_custkey_idx ON public.orders USING btree (o_custkey)",
+      "bytes": 126083072,
+      "constraint": false,
+      "build_seconds": 1.65
+    },
+    {
+      "name": "lineitem_l_suppkey_l_shipdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_suppkey_l_shipdate_idx ON public.lineitem USING btree (l_suppkey, l_shipdate)",
+      "bytes": 1312268288,
+      "constraint": false,
+      "build_seconds": 9.948
+    },
+    {
+      "name": "lineitem_l_shipdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_shipdate_idx ON public.lineitem USING btree (l_shipdate)",
+      "bytes": 416858112,
+      "constraint": false,
+      "build_seconds": 7.977
+    },
+    {
+      "name": "orders_o_orderdate_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_orderdate_idx ON public.orders USING btree (o_orderdate)",
+      "bytes": 105046016,
+      "constraint": false,
+      "build_seconds": 1.714
+    },
+    {
+      "name": "lineitem_l_receiptdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_receiptdate_idx ON public.lineitem USING btree (l_receiptdate)",
+      "bytes": 416858112,
+      "constraint": false,
+      "build_seconds": 8.027
+    }
+  ],
+  "build_seconds": 39.154,
+  "index_bytes": 3040624640
+}

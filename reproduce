@@ -1,0 +1,256 @@
+#!/usr/bin/env bash
+# Reproduces the report's results with one command. See "Reproducing the results" in README.md.
+#
+#   ./reproduce           Runs the whole experiment again and compares it with the report. About 7.5
+#                         hours in a background container. Needs Docker with 12 CPUs and 30 GB.
+#   ./reproduce check     Recomputes every number in the report from the raw results shipped with
+#                         it. About 10 seconds. Needs Python 3.9 or later, or Docker.
+#   ./reproduce quick     Runs the whole pipeline on TPC-H SF1 and checks every answer against the
+#                         official TPC-H answers. About 10 to 20 minutes. Needs Docker.
+#   ./reproduce status    Shows how far the full reproduction has got.
+#   ./reproduce compare   Compares a finished full reproduction with the report again.
+#
+# Add --yes to start the full reproduction without being asked first.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+
+CONTAINER=dbopt-reproduction
+SESSION=results/experiments/reproduction/final-session
+LOG=$SESSION/run.log
+QUICK=results/experiments/reproduction-quick
+GIB=1073741824
+
+usage() { awk 'NR > 1 && /^#/ { sub(/^# ?/, ""); print; next } NR > 1 { exit }' "$0"; }
+
+mode=full
+yes=false
+for arg in "$@"; do
+  case "$arg" in
+    check | quick | full | status | compare) mode=$arg ;;
+    --yes | -y) yes=true ;;
+    -h | --help | help) usage; exit 0 ;;
+    *) echo "Unknown argument: $arg" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+say() { printf '\n== %s\n' "$*"; }
+fail() { printf '\n%s\n' "$*" >&2; exit 1; }
+gib() { awk -v bytes="$1" 'BEGIN { printf "%.0f", bytes / 1073741824 }'; }
+
+have_python() {
+  command -v python3 > /dev/null 2>&1 && python3 -c 'import sys; sys.exit(sys.version_info < (3, 9))' 2> /dev/null
+}
+
+need_docker() {
+  command -v docker > /dev/null 2>&1 || fail "Docker is not installed. Install Docker Desktop or Docker Engine first."
+  docker info > /dev/null 2>&1 || fail "Docker is not running. Start it (on a Mac, open Docker Desktop) and run this again."
+  docker compose version > /dev/null 2>&1 || fail "This needs Docker Compose v2, the 'docker compose' command."
+  cpus=$(docker info --format '{{.NCPU}}')
+  memory=$(docker info --format '{{.MemTotal}}')
+}
+
+# Runs a Python script from report/ on this machine, or in the tools container if Python is too old.
+run_report_script() {
+  if have_python; then
+    python3 "$@"
+  else
+    need_docker
+    echo "Python 3.9 or later was not found, so this runs in the tools container."
+    docker compose --profile tools build tools
+    docker compose run --rm --no-deps -T tools python "$@"
+  fi
+}
+
+custom_resources() { env | grep -qE '^DBOPT_(DB|TOOLS)_(CPUS|MEMORY)=' ; }
+
+enough_for_report() { [ "$cpus" -ge 12 ] && [ "$memory" -ge $((30 * GIB)) ]; }
+
+# The quick check fits a smaller machine. Its timings do not matter, only that every step works.
+quick_resources() {
+  if custom_resources || enough_for_report; then
+    return
+  fi
+  if [ "$cpus" -lt 2 ] || [ "$memory" -lt $((8 * GIB)) ]; then
+    fail "Docker has $cpus CPUs and $(gib "$memory") GB of memory. The quick check needs at least 2 CPUs and 8 GB."
+  fi
+  local tools_cpus=1 db_last db_memory
+  [ "$cpus" -ge 6 ] && tools_cpus=2
+  db_last=$((cpus - tools_cpus - 1))
+  db_memory=$(($(gib "$memory") - 3))
+  [ "$db_memory" -gt 24 ] && db_memory=24
+  export DBOPT_DB_CPUS="0-$db_last" DBOPT_DB_MEMORY="${db_memory}g"
+  export DBOPT_TOOLS_CPUS="$((db_last + 1))-$((cpus - 1))" DBOPT_TOOLS_MEMORY=2g
+  [ "$db_last" -eq 0 ] && DBOPT_DB_CPUS=0
+  [ "$tools_cpus" -eq 1 ] && DBOPT_TOOLS_CPUS=$((cpus - 1))
+  echo "Docker has $cpus CPUs and $(gib "$memory") GB, less than the report used, so this check gives PostgreSQL"
+  echo "CPUs $DBOPT_DB_CPUS and $DBOPT_DB_MEMORY of memory. That changes timings but not the steps or the answers."
+}
+
+full_resources() {
+  if custom_resources; then
+    echo "Using the resources you set: $(env | grep -E '^DBOPT_(DB|TOOLS)_(CPUS|MEMORY)=' | sort | tr '\n' ' ')"
+    echo "The timings are then not comparable with the report's, which used 8 CPUs and 24 GB for PostgreSQL."
+    return
+  fi
+  enough_for_report && return
+  fail "The full reproduction gives PostgreSQL 8 CPUs and 24 GB of memory, and the benchmark client 4 more
+CPUs and 5 GB, the same as the report. Docker has $cpus CPUs and $(gib "$memory") GB.
+
+Give Docker at least 12 CPUs and 30 GB (Docker Desktop: Settings > Resources), or run ./reproduce quick,
+which fits a smaller machine. To run the full experiment on less anyway, set the four limits yourself:
+
+  DBOPT_DB_CPUS=0-5 DBOPT_DB_MEMORY=16g DBOPT_TOOLS_CPUS=6-7 DBOPT_TOOLS_MEMORY=4g ./reproduce
+
+Its timings are then not comparable with the report's."
+}
+
+no_benchmark_running() {
+  local running
+  running=$(docker ps --filter label=com.docker.compose.project=dbopt --filter label=com.docker.compose.service=tools --format '{{.Names}}')
+  [ -z "$running" ] || fail "A benchmark is already running in Docker: $running. Wait for it to finish, or see ./reproduce status."
+}
+
+start_database() {
+  say "Building the containers"
+  docker compose --profile tools build
+  say "Starting PostgreSQL"
+  docker compose up -d --wait postgres
+  # An interrupted run can leave a query running, which would disturb the next timings.
+  docker compose exec -T postgres psql -U dbopt -d dbopt -Atq -c "SELECT count(pg_terminate_backend(pid, 10000)) FROM pg_stat_activity WHERE backend_type = 'client backend' AND pid <> pg_backend_pid() AND (datname LIKE 'tpch_%' OR datname LIKE 'job%')" > /dev/null
+}
+
+check_disk() {
+  local needed=$1 free
+  free=$(docker compose run --rm --no-deps -T --entrypoint df tools -Pk /raw | awk 'NR == 2 { printf "%d", $4 / 1048576 }')
+  echo "Docker has $free GB of free disk space."
+  if [ "$free" -lt "$needed" ]; then
+    echo "This can need up to about $needed GB when the data are not loaded yet. Data already loaded need less."
+    if [ "$yes" = false ] && [ -t 0 ]; then
+      read -r -p "Continue anyway? [y/N] " answer
+      case "$answer" in y | Y | yes) ;; *) exit 1 ;; esac
+    fi
+  fi
+}
+
+steps_done() {
+  if [ -f "$SESSION/manifest.json" ] && have_python; then
+    python3 -c 'import json, sys; print(len(json.load(open(sys.argv[1]))) - 1)' "$SESSION/manifest.json"
+  else
+    echo 0
+  fi
+}
+
+check() {
+  say "Recomputing the report's numbers from the shipped results"
+  run_report_script report/check.py
+}
+
+quick() {
+  need_docker
+  quick_resources
+  no_benchmark_running
+  start_database
+  check_disk 10
+  mkdir -p "$QUICK"
+  say "Running the pipeline on TPC-H SF1"
+  echo "It loads TPC-H SF1 if it is missing, then rehearses the final session on it: recommendations by"
+  echo "every method, timed runs in a shuffled order, and maintenance, with every answer checked."
+  if docker compose run --rm -T tools sh -c \
+    "python -m dbopt prepare --db tpch_sf1 && python -m dbopt final-session-rehearsal --name reproduction-quick" 2>&1 |
+    tee "$QUICK/run.log"; then
+    say "Quick check passed"
+    echo "Every step of the experiment ran on TPC-H SF1 and every answer was correct. This rehearsal uses"
+    echo "30-second timeouts and short trials, so its timings, and any spread warnings above, do not matter."
+    echo "Results: $QUICK/final-session/  Log: $QUICK/run.log"
+  else
+    fail "The quick check failed. The log is in $QUICK/run.log."
+  fi
+}
+
+full() {
+  need_docker
+  if [ -n "$(docker ps -q --filter "name=^$CONTAINER\$")" ]; then
+    echo "The full reproduction is already running."
+    status
+    exit 0
+  fi
+  full_resources
+  no_benchmark_running
+  local finished_steps
+  finished_steps=$(steps_done)
+  cat << EOF
+
+This runs the report's final experiment again from the start and compares the results with the report:
+  1. Builds the containers and loads the data that are missing: TPC-H SF1 and SF10, which DuckDB
+     generates, and JOB, which needs a 1.26 GB download of the IMDB data.
+  2. Rehearses the whole path on TPC-H SF1 and stops if anything is wrong.
+  3. Makes all 15 recommendations per database, times a no-index baseline, all 15 configurations in
+     the report's fixed shuffled order, and a second baseline, then measures maintenance.
+  4. Writes the comparison with the report to results/experiments/reproduction/comparison.md.
+
+It takes about 7.5 hours on a machine like the report's (Apple M3 Max), plus the download, and runs in
+a background container, so closing this terminal does not stop it. Keep the computer awake and Docker
+running until it finishes. For a shorter check, run ./reproduce check or ./reproduce quick.
+EOF
+  if [ "$finished_steps" -gt 0 ]; then
+    echo
+    echo "An earlier reproduction finished $finished_steps steps. This resumes it from the last finished step."
+  fi
+  if [ "$yes" = false ]; then
+    [ -t 0 ] || fail "Run ./reproduce --yes to start without being asked."
+    read -r -p "Start? [y/N] " answer
+    case "$answer" in y | Y | yes) ;; *) exit 1 ;; esac
+  fi
+  start_database
+  check_disk 100
+  docker rm "$CONTAINER" > /dev/null 2>&1 || true
+  mkdir -p "$SESSION"
+  docker compose run --detach --name "$CONTAINER" tools sh -c '
+    log=results/experiments/reproduction/final-session/run.log
+    echo "started $(date "+%Y-%m-%d %H:%M:%S %z") in detached container" >> "$log"
+    python -m dbopt prepare --db tpch_sf1 tpch_sf10 job >> "$log" 2>&1 &&
+      python -m dbopt final-session-rehearsal --name reproduction-rehearsal >> "$log" 2>&1 &&
+      python -m dbopt final-session --name reproduction >> "$log" 2>&1
+    code=$?
+    echo "finished $(date "+%Y-%m-%d %H:%M:%S %z") exit $code" >> "$log"
+    if [ $code -eq 0 ]; then
+      python report/compare.py >> "$log" 2>&1 || code=$?
+    fi
+    exit $code
+  ' > /dev/null
+  say "Started the full reproduction in the background container $CONTAINER"
+  echo "Follow it:        ./reproduce status    or    tail -f $LOG"
+  if [ "$(uname -s)" = Darwin ]; then
+    echo "Keep a Mac awake: caffeinate -i docker wait $CONTAINER"
+  fi
+  echo "When it finishes, the comparison is in results/experiments/reproduction/comparison.md."
+}
+
+status() {
+  need_docker
+  local state
+  state=$(docker inspect -f '{{.State.Status}} {{.State.ExitCode}}' "$CONTAINER" 2> /dev/null || true)
+  if [ -z "$state" ] && [ ! -f "$LOG" ]; then
+    echo "No full reproduction has started. Run ./reproduce to start one."
+    return
+  fi
+  if [ -f "$LOG" ]; then
+    say "Last lines of $LOG"
+    tail -n 12 "$LOG"
+  fi
+  say "Progress"
+  echo "$(steps_done) of 68 steps of the final session are done."
+  case "$state" in
+    running*) echo "Still running in the container $CONTAINER." ;;
+    "exited 0") echo "Finished. The comparison is in results/experiments/reproduction/comparison.md." ;;
+    exited*) echo "Stopped with exit code ${state#exited }. Running ./reproduce again resumes it from the last finished step." ;;
+    *) echo "The container $CONTAINER is gone. Running ./reproduce again resumes from the last finished step." ;;
+  esac
+}
+
+compare() {
+  say "Comparing the reproduction with the report"
+  run_report_script report/compare.py
+}
+
+"$mode"

@@ -1,0 +1,27 @@
+{
+  "database": "tpch_sf1",
+  "label": "smoke",
+  "sampled_orders": 1508,
+  "added_index_bytes": 0,
+  "median_insert_seconds": 0.019,
+  "median_delete_seconds": 0.002,
+  "median_vacuum_seconds": 0.001,
+  "rounds": [
+    {
+      "round": 1,
+      "orders": 1508,
+      "lineitems": 6088,
+      "insert_seconds": 0.022,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.001
+    },
+    {
+      "round": 2,
+      "orders": 1508,
+      "lineitems": 6088,
+      "insert_seconds": 0.016,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.001
+    }
+  ]
+}

@@ -1,0 +1,3268 @@
+started 2026-11-23 12:11:28 +0000 in detached container
+=== job/baseline-check
+  [1/4 warmup] 1a: ok 0.18s
+  [1/4 warmup] 1b: ok 0.07s
+  [1/4 warmup] 1c: ok 0.11s
+  [1/4 warmup] 1d: ok 0.07s
+  [1/4 warmup] 2a: ok 0.23s
+  [1/4 warmup] 2b: ok 0.17s
+  [1/4 warmup] 2c: ok 0.16s
+  [1/4 warmup] 2d: ok 0.24s
+  [1/4 warmup] 3a: ok 0.63s
+  [1/4 warmup] 3b: ok 0.25s
+  [1/4 warmup] 3c: ok 0.34s
+  [1/4 warmup] 4a: ok 0.13s
+  [1/4 warmup] 4b: ok 0.07s
+  [1/4 warmup] 4c: ok 0.15s
+  [1/4 warmup] 5a: ok 0.05s
+  [1/4 warmup] 5b: ok 0.05s
+  [1/4 warmup] 5c: ok 0.30s
+  [1/4 warmup] 6a: ok 0.59s
+  [1/4 warmup] 6b: ok 0.39s
+  [1/4 warmup] 6c: ok 0.34s
+  [1/4 warmup] 6d: ok 0.95s
+  [1/4 warmup] 6e: ok 0.34s
+  [1/4 warmup] 6f: ok 0.79s
+  [1/4 warmup] 7a: ok 3.75s
+  [1/4 warmup] 7b: ok 0.67s
+  [1/4 warmup] 7c: ok 1.16s
+  [1/4 warmup] 8a: ok 0.44s
+  [1/4 warmup] 8b: ok 0.41s
+  [1/4 warmup] 8c: ok 1.35s
+  [1/4 warmup] 8d: ok 0.90s
+  [1/4 warmup] 9a: ok 0.65s
+  [1/4 warmup] 9b: ok 0.45s
+  [1/4 warmup] 9c: ok 0.68s
+  [1/4 warmup] 9d: ok 1.07s
+  [1/4 warmup] 10a: ok 0.55s
+  [1/4 warmup] 10b: ok 0.39s
+  [1/4 warmup] 10c: ok 0.80s
+  [1/4 warmup] 11a: ok 1.34s
+  [1/4 warmup] 11b: ok 1.66s
+  [1/4 warmup] 11c: ok 2.81s
+  [1/4 warmup] 11d: ok 0.10s
+  [1/4 warmup] 12a: ok 0.36s
+  [1/4 warmup] 12b: ok 0.24s
+  [1/4 warmup] 12c: ok 0.43s
+  [1/4 warmup] 13a: ok 1.34s
+  [1/4 warmup] 13b: ok 0.76s
+  [1/4 warmup] 13c: ok 0.70s
+  [1/4 warmup] 13d: ok 1.28s
+  [1/4 warmup] 14a: ok 0.56s
+  [1/4 warmup] 14b: ok 0.45s
+  [1/4 warmup] 14c: ok 0.63s
+  [1/4 warmup] 15a: ok 0.60s
+  [1/4 warmup] 15b: ok 0.62s
+  [1/4 warmup] 15c: ok 0.64s
+  [1/4 warmup] 15d: ok 0.44s
+  [1/4 warmup] 16a: ok 0.48s
+  [1/4 warmup] 16b: ok 1.39s
+  [1/4 warmup] 16c: ok 0.78s
+  [1/4 warmup] 16d: ok 0.73s
+  [1/4 warmup] 17a: ok 1.07s
+  [1/4 warmup] 17b: ok 1.18s
+  [1/4 warmup] 17c: ok 0.97s
+  [1/4 warmup] 17d: ok 0.99s
+  [1/4 warmup] 17e: ok 1.12s
+  [1/4 warmup] 17f: ok 1.29s
+  [1/4 warmup] 18a: ok 0.59s
+  [1/4 warmup] 18b: ok 0.64s
+  [1/4 warmup] 18c: ok 0.82s
+  [1/4 warmup] 19a: ok 0.88s
+  [1/4 warmup] 19b: ok 0.68s
+  [1/4 warmup] 19c: ok 0.91s
+  [1/4 warmup] 19d: ok 1.89s
+  [1/4 warmup] 20a: ok 0.80s
+  [1/4 warmup] 20b: ok 0.63s
+  [1/4 warmup] 20c: ok 0.56s
+  [1/4 warmup] 21a: ok 1.18s
+  [1/4 warmup] 21b: ok 0.36s
+  [1/4 warmup] 21c: ok 0.79s
+  [1/4 warmup] 22a: ok 0.59s
+  [1/4 warmup] 22b: ok 0.51s
+  [1/4 warmup] 22c: ok 1.13s
+  [1/4 warmup] 22d: ok 0.77s
+  [1/4 warmup] 23a: ok 0.30s
+  [1/4 warmup] 23b: ok 0.30s
+  [1/4 warmup] 23c: ok 0.31s
+  [1/4 warmup] 24a: ok 1.10s
+  [1/4 warmup] 24b: ok 0.98s
+  [1/4 warmup] 25a: ok 0.86s
+  [1/4 warmup] 25b: ok 0.76s
+  [1/4 warmup] 25c: ok 1.27s
+  [1/4 warmup] 26a: ok 3.04s
+  [1/4 warmup] 26b: ok 0.74s
+  [1/4 warmup] 26c: ok 0.72s
+  [1/4 warmup] 27a: ok 0.68s
+  [1/4 warmup] 27b: ok 0.41s
+  [1/4 warmup] 27c: ok 20.49s
+  [1/4 warmup] 28a: ok 0.64s
+  [1/4 warmup] 28b: ok 0.48s
+  [1/4 warmup] 28c: ok 0.70s
+  [1/4 warmup] 29a: ok 0.71s
+  [1/4 warmup] 29b: ok 0.77s
+  [1/4 warmup] 29c: ok 1.27s
+  [1/4 warmup] 30a: ok 0.71s
+  [1/4 warmup] 30b: ok 1.18s
+  [1/4 warmup] 30c: ok 1.53s
+  [1/4 warmup] 31a: ok 1.35s
+  [1/4 warmup] 31b: ok 0.90s
+  [1/4 warmup] 31c: ok 1.13s
+  [1/4 warmup] 32a: ok 0.06s
+  [1/4 warmup] 32b: ok 0.07s
+  [1/4 warmup] 33a: ok 0.18s
+  [1/4 warmup] 33b: ok 0.14s
+  [1/4 warmup] 33c: ok 0.12s
+  [2/4 measured] 1a: ok 0.13s
+  [2/4 measured] 1b: ok 0.07s
+  [2/4 measured] 1c: ok 0.11s
+  [2/4 measured] 1d: ok 0.07s
+  [2/4 measured] 2a: ok 0.15s
+  [2/4 measured] 2b: ok 0.16s
+  [2/4 measured] 2c: ok 0.15s
+  [2/4 measured] 2d: ok 0.17s
+  [2/4 measured] 3a: ok 0.43s
+  [2/4 measured] 3b: ok 0.24s
+  [2/4 measured] 3c: ok 0.32s
+  [2/4 measured] 4a: ok 0.13s
+  [2/4 measured] 4b: ok 0.07s
+  [2/4 measured] 4c: ok 0.14s
+  [2/4 measured] 5a: ok 0.04s
+  [2/4 measured] 5b: ok 0.04s
+  [2/4 measured] 5c: ok 0.29s
+  [2/4 measured] 6a: ok 0.34s
+  [2/4 measured] 6b: ok 0.37s
+  [2/4 measured] 6c: ok 0.34s
+  [2/4 measured] 6d: ok 0.73s
+  [2/4 measured] 6e: ok 0.34s
+  [2/4 measured] 6f: ok 0.74s
+  [2/4 measured] 7a: ok 3.57s
+  [2/4 measured] 7b: ok 0.67s
+  [2/4 measured] 7c: ok 1.04s
+  [2/4 measured] 8a: ok 0.48s
+  [2/4 measured] 8b: ok 0.42s
+  [2/4 measured] 8c: ok 1.26s
+  [2/4 measured] 8d: ok 0.86s
+  [2/4 measured] 9a: ok 0.61s
+  [2/4 measured] 9b: ok 0.44s
+  [2/4 measured] 9c: ok 0.68s
+  [2/4 measured] 9d: ok 0.97s
+  [2/4 measured] 10a: ok 0.52s
+  [2/4 measured] 10b: ok 0.39s
+  [2/4 measured] 10c: ok 0.78s
+  [2/4 measured] 11a: ok 1.32s
+  [2/4 measured] 11b: ok 1.61s
+  [2/4 measured] 11c: ok 2.78s
+  [2/4 measured] 11d: ok 0.10s
+  [2/4 measured] 12a: ok 0.33s
+  [2/4 measured] 12b: ok 0.24s
+  [2/4 measured] 12c: ok 0.42s
+  [2/4 measured] 13a: ok 1.28s
+  [2/4 measured] 13b: ok 0.68s
+  [2/4 measured] 13c: ok 0.68s
+  [2/4 measured] 13d: ok 1.25s
+  [2/4 measured] 14a: ok 0.55s
+  [2/4 measured] 14b: ok 0.46s
+  [2/4 measured] 14c: ok 0.64s
+  [2/4 measured] 15a: ok 0.64s
+  [2/4 measured] 15b: ok 0.62s
+  [2/4 measured] 15c: ok 0.63s
+  [2/4 measured] 15d: ok 0.44s
+  [2/4 measured] 16a: ok 0.48s
+  [2/4 measured] 16b: ok 1.45s
+  [2/4 measured] 16c: ok 0.77s
+  [2/4 measured] 16d: ok 0.75s
+  [2/4 measured] 17a: ok 1.08s
+  [2/4 measured] 17b: ok 1.44s
+  [2/4 measured] 17c: ok 0.93s
+  [2/4 measured] 17d: ok 0.94s
+  [2/4 measured] 17e: ok 1.10s
+  [2/4 measured] 17f: ok 1.19s
+  [2/4 measured] 18a: ok 0.58s
+  [2/4 measured] 18b: ok 0.63s
+  [2/4 measured] 18c: ok 0.80s
+  [2/4 measured] 19a: ok 0.87s
+  [2/4 measured] 19b: ok 0.68s
+  [2/4 measured] 19c: ok 0.93s
+  [2/4 measured] 19d: ok 1.89s
+  [2/4 measured] 20a: ok 0.72s
+  [2/4 measured] 20b: ok 0.62s
+  [2/4 measured] 20c: ok 0.55s
+  [2/4 measured] 21a: ok 1.17s
+  [2/4 measured] 21b: ok 0.35s
+  [2/4 measured] 21c: ok 0.80s
+  [2/4 measured] 22a: ok 0.59s
+  [2/4 measured] 22b: ok 0.52s
+  [2/4 measured] 22c: ok 1.11s
+  [2/4 measured] 22d: ok 0.77s
+  [2/4 measured] 23a: ok 0.31s
+  [2/4 measured] 23b: ok 0.30s
+  [2/4 measured] 23c: ok 0.31s
+  [2/4 measured] 24a: ok 1.08s
+  [2/4 measured] 24b: ok 1.00s
+  [2/4 measured] 25a: ok 0.98s
+  [2/4 measured] 25b: ok 0.75s
+  [2/4 measured] 25c: ok 1.26s
+  [2/4 measured] 26a: ok 3.21s
+  [2/4 measured] 26b: ok 0.86s
+  [2/4 measured] 26c: ok 0.73s
+  [2/4 measured] 27a: ok 0.68s
+  [2/4 measured] 27b: ok 0.41s
+  [2/4 measured] 27c: ok 16.85s
+  [2/4 measured] 28a: ok 0.68s
+  [2/4 measured] 28b: ok 0.49s
+  [2/4 measured] 28c: ok 0.78s
+  [2/4 measured] 29a: ok 0.73s
+  [2/4 measured] 29b: ok 0.79s
+  [2/4 measured] 29c: ok 1.32s
+  [2/4 measured] 30a: ok 0.73s
+  [2/4 measured] 30b: ok 0.91s
+  [2/4 measured] 30c: ok 1.52s
+  [2/4 measured] 31a: ok 1.38s
+  [2/4 measured] 31b: ok 0.90s
+  [2/4 measured] 31c: ok 1.17s
+  [2/4 measured] 32a: ok 0.06s
+  [2/4 measured] 32b: ok 0.07s
+  [2/4 measured] 33a: ok 0.17s
+  [2/4 measured] 33b: ok 0.14s
+  [2/4 measured] 33c: ok 0.12s
+  [3/4 measured] 1a: ok 0.13s
+  [3/4 measured] 1b: ok 0.07s
+  [3/4 measured] 1c: ok 0.11s
+  [3/4 measured] 1d: ok 0.07s
+  [3/4 measured] 2a: ok 0.15s
+  [3/4 measured] 2b: ok 0.17s
+  [3/4 measured] 2c: ok 0.16s
+  [3/4 measured] 2d: ok 0.19s
+  [3/4 measured] 3a: ok 0.42s
+  [3/4 measured] 3b: ok 0.24s
+  [3/4 measured] 3c: ok 0.32s
+  [3/4 measured] 4a: ok 0.13s
+  [3/4 measured] 4b: ok 0.07s
+  [3/4 measured] 4c: ok 0.13s
+  [3/4 measured] 5a: ok 0.05s
+  [3/4 measured] 5b: ok 0.04s
+  [3/4 measured] 5c: ok 0.29s
+  [3/4 measured] 6a: ok 0.34s
+  [3/4 measured] 6b: ok 0.37s
+  [3/4 measured] 6c: ok 0.33s
+  [3/4 measured] 6d: ok 0.74s
+  [3/4 measured] 6e: ok 0.35s
+  [3/4 measured] 6f: ok 0.74s
+  [3/4 measured] 7a: ok 3.56s
+  [3/4 measured] 7b: ok 0.67s
+  [3/4 measured] 7c: ok 1.02s
+  [3/4 measured] 8a: ok 0.47s
+  [3/4 measured] 8b: ok 0.39s
+  [3/4 measured] 8c: ok 1.21s
+  [3/4 measured] 8d: ok 0.84s
+  [3/4 measured] 9a: ok 0.60s
+  [3/4 measured] 9b: ok 0.43s
+  [3/4 measured] 9c: ok 0.67s
+  [3/4 measured] 9d: ok 0.93s
+  [3/4 measured] 10a: ok 0.52s
+  [3/4 measured] 10b: ok 0.39s
+  [3/4 measured] 10c: ok 0.71s
+  [3/4 measured] 11a: ok 1.30s
+  [3/4 measured] 11b: ok 1.60s
+  [3/4 measured] 11c: ok 2.76s
+  [3/4 measured] 11d: ok 0.10s
+  [3/4 measured] 12a: ok 0.32s
+  [3/4 measured] 12b: ok 0.24s
+  [3/4 measured] 12c: ok 0.42s
+  [3/4 measured] 13a: ok 1.25s
+  [3/4 measured] 13b: ok 0.66s
+  [3/4 measured] 13c: ok 0.64s
+  [3/4 measured] 13d: ok 1.24s
+  [3/4 measured] 14a: ok 0.55s
+  [3/4 measured] 14b: ok 0.45s
+  [3/4 measured] 14c: ok 0.63s
+  [3/4 measured] 15a: ok 0.63s
+  [3/4 measured] 15b: ok 0.62s
+  [3/4 measured] 15c: ok 0.62s
+  [3/4 measured] 15d: ok 0.44s
+  [3/4 measured] 16a: ok 0.47s
+  [3/4 measured] 16b: ok 1.38s
+  [3/4 measured] 16c: ok 0.76s
+  [3/4 measured] 16d: ok 0.71s
+  [3/4 measured] 17a: ok 1.08s
+  [3/4 measured] 17b: ok 1.18s
+  [3/4 measured] 17c: ok 0.91s
+  [3/4 measured] 17d: ok 0.93s
+  [3/4 measured] 17e: ok 1.05s
+  [3/4 measured] 17f: ok 1.21s
+  [3/4 measured] 18a: ok 0.58s
+  [3/4 measured] 18b: ok 0.62s
+  [3/4 measured] 18c: ok 0.79s
+  [3/4 measured] 19a: ok 0.86s
+  [3/4 measured] 19b: ok 0.67s
+  [3/4 measured] 19c: ok 0.92s
+  [3/4 measured] 19d: ok 1.88s
+  [3/4 measured] 20a: ok 0.72s
+  [3/4 measured] 20b: ok 0.72s
+  [3/4 measured] 20c: ok 0.55s
+  [3/4 measured] 21a: ok 1.18s
+  [3/4 measured] 21b: ok 0.35s
+  [3/4 measured] 21c: ok 0.78s
+  [3/4 measured] 22a: ok 0.59s
+  [3/4 measured] 22b: ok 0.50s
+  [3/4 measured] 22c: ok 1.09s
+  [3/4 measured] 22d: ok 0.75s
+  [3/4 measured] 23a: ok 0.30s
+  [3/4 measured] 23b: ok 0.30s
+  [3/4 measured] 23c: ok 0.30s
+  [3/4 measured] 24a: ok 1.10s
+  [3/4 measured] 24b: ok 1.03s
+  [3/4 measured] 25a: ok 0.83s
+  [3/4 measured] 25b: ok 0.76s
+  [3/4 measured] 25c: ok 1.23s
+  [3/4 measured] 26a: ok 3.04s
+  [3/4 measured] 26b: ok 0.77s
+  [3/4 measured] 26c: ok 0.72s
+  [3/4 measured] 27a: ok 0.67s
+  [3/4 measured] 27b: ok 0.40s
+  [3/4 measured] 27c: ok 18.70s
+  [3/4 measured] 28a: ok 0.62s
+  [3/4 measured] 28b: ok 0.47s
+  [3/4 measured] 28c: ok 0.71s
+  [3/4 measured] 29a: ok 0.70s
+  [3/4 measured] 29b: ok 0.76s
+  [3/4 measured] 29c: ok 1.30s
+  [3/4 measured] 30a: ok 0.71s
+  [3/4 measured] 30b: ok 1.24s
+  [3/4 measured] 30c: ok 1.75s
+  [3/4 measured] 31a: ok 1.36s
+  [3/4 measured] 31b: ok 0.88s
+  [3/4 measured] 31c: ok 1.28s
+  [3/4 measured] 32a: ok 0.06s
+  [3/4 measured] 32b: ok 0.07s
+  [3/4 measured] 33a: ok 0.17s
+  [3/4 measured] 33b: ok 0.14s
+  [3/4 measured] 33c: ok 0.12s
+  [4/4 measured] 1a: ok 0.13s
+  [4/4 measured] 1b: ok 0.07s
+  [4/4 measured] 1c: ok 0.10s
+  [4/4 measured] 1d: ok 0.07s
+  [4/4 measured] 2a: ok 0.16s
+  [4/4 measured] 2b: ok 0.15s
+  [4/4 measured] 2c: ok 0.14s
+  [4/4 measured] 2d: ok 0.17s
+  [4/4 measured] 3a: ok 0.42s
+  [4/4 measured] 3b: ok 0.23s
+  [4/4 measured] 3c: ok 0.32s
+  [4/4 measured] 4a: ok 0.13s
+  [4/4 measured] 4b: ok 0.07s
+  [4/4 measured] 4c: ok 0.13s
+  [4/4 measured] 5a: ok 0.04s
+  [4/4 measured] 5b: ok 0.04s
+  [4/4 measured] 5c: ok 0.29s
+  [4/4 measured] 6a: ok 0.34s
+  [4/4 measured] 6b: ok 0.37s
+  [4/4 measured] 6c: ok 0.33s
+  [4/4 measured] 6d: ok 0.73s
+  [4/4 measured] 6e: ok 0.34s
+  [4/4 measured] 6f: ok 0.73s
+  [4/4 measured] 7a: ok 3.56s
+  [4/4 measured] 7b: ok 0.65s
+  [4/4 measured] 7c: ok 1.03s
+  [4/4 measured] 8a: ok 0.47s
+  [4/4 measured] 8b: ok 0.39s
+  [4/4 measured] 8c: ok 1.20s
+  [4/4 measured] 8d: ok 0.83s
+  [4/4 measured] 9a: ok 0.61s
+  [4/4 measured] 9b: ok 0.43s
+  [4/4 measured] 9c: ok 0.65s
+  [4/4 measured] 9d: ok 0.94s
+  [4/4 measured] 10a: ok 0.53s
+  [4/4 measured] 10b: ok 0.39s
+  [4/4 measured] 10c: ok 0.72s
+  [4/4 measured] 11a: ok 1.32s
+  [4/4 measured] 11b: ok 1.59s
+  [4/4 measured] 11c: ok 2.74s
+  [4/4 measured] 11d: ok 0.11s
+  [4/4 measured] 12a: ok 0.32s
+  [4/4 measured] 12b: ok 0.24s
+  [4/4 measured] 12c: ok 0.42s
+  [4/4 measured] 13a: ok 1.25s
+  [4/4 measured] 13b: ok 0.66s
+  [4/4 measured] 13c: ok 0.65s
+  [4/4 measured] 13d: ok 1.23s
+  [4/4 measured] 14a: ok 0.57s
+  [4/4 measured] 14b: ok 0.45s
+  [4/4 measured] 14c: ok 0.64s
+  [4/4 measured] 15a: ok 0.62s
+  [4/4 measured] 15b: ok 0.63s
+  [4/4 measured] 15c: ok 0.63s
+  [4/4 measured] 15d: ok 0.43s
+  [4/4 measured] 16a: ok 0.48s
+  [4/4 measured] 16b: ok 1.38s
+  [4/4 measured] 16c: ok 0.77s
+  [4/4 measured] 16d: ok 0.74s
+  [4/4 measured] 17a: ok 1.06s
+  [4/4 measured] 17b: ok 1.43s
+  [4/4 measured] 17c: ok 0.90s
+  [4/4 measured] 17d: ok 0.97s
+  [4/4 measured] 17e: ok 1.06s
+  [4/4 measured] 17f: ok 1.22s
+  [4/4 measured] 18a: ok 0.59s
+  [4/4 measured] 18b: ok 0.63s
+  [4/4 measured] 18c: ok 0.79s
+  [4/4 measured] 19a: ok 0.87s
+  [4/4 measured] 19b: ok 0.67s
+  [4/4 measured] 19c: ok 1.00s
+  [4/4 measured] 19d: ok 1.87s
+  [4/4 measured] 20a: ok 0.72s
+  [4/4 measured] 20b: ok 0.72s
+  [4/4 measured] 20c: ok 0.55s
+  [4/4 measured] 21a: ok 1.16s
+  [4/4 measured] 21b: ok 0.35s
+  [4/4 measured] 21c: ok 0.83s
+  [4/4 measured] 22a: ok 0.60s
+  [4/4 measured] 22b: ok 0.51s
+  [4/4 measured] 22c: ok 1.10s
+  [4/4 measured] 22d: ok 0.77s
+  [4/4 measured] 23a: ok 0.30s
+  [4/4 measured] 23b: ok 0.30s
+  [4/4 measured] 23c: ok 0.30s
+  [4/4 measured] 24a: ok 1.10s
+  [4/4 measured] 24b: ok 0.96s
+  [4/4 measured] 25a: ok 0.84s
+  [4/4 measured] 25b: ok 0.76s
+  [4/4 measured] 25c: ok 1.23s
+  [4/4 measured] 26a: ok 3.04s
+  [4/4 measured] 26b: ok 0.74s
+  [4/4 measured] 26c: ok 0.72s
+  [4/4 measured] 27a: ok 0.66s
+  [4/4 measured] 27b: ok 0.41s
+  [4/4 measured] 27c: ok 22.38s
+  [4/4 measured] 28a: ok 0.64s
+  [4/4 measured] 28b: ok 0.48s
+  [4/4 measured] 28c: ok 0.71s
+  [4/4 measured] 29a: ok 0.71s
+  [4/4 measured] 29b: ok 0.79s
+  [4/4 measured] 29c: ok 1.27s
+  [4/4 measured] 30a: ok 0.71s
+  [4/4 measured] 30b: ok 1.17s
+  [4/4 measured] 30c: ok 1.50s
+  [4/4 measured] 31a: ok 1.30s
+  [4/4 measured] 31b: ok 0.89s
+  [4/4 measured] 31c: ok 1.12s
+  [4/4 measured] 32a: ok 0.06s
+  [4/4 measured] 32b: ok 0.07s
+  [4/4 measured] 33a: ok 0.17s
+  [4/4 measured] 33b: ok 0.14s
+  [4/4 measured] 33c: ok 0.12s
+{
+  "database": "job",
+  "label": "baseline-check",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    97.328,
+    98.227,
+    101.661
+  ],
+  "repeat_spread_percent": 4.41,
+  "stable": true,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 98.258,
+  "p50_seconds": 0.6473,
+  "p95_seconds": 1.5954,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}
+Results: results/20261123-121128_job_baseline-check
+job/baseline-check: -1.42% against the first baseline
+=== job/greedy-b10
+  movie_companies_movie_id_idx: 0.2s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  keyword_keyword_id_idx: 0.0s, 0.005 GB
+  movie_keyword_keyword_id_movie_id_idx: 0.6s, 0.095 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  complete_cast_movie_id_status_id_idx: 0.0s, 0.003 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.2s, 0.031 GB
+  aka_title_movie_id_idx: 0.0s, 0.006 GB
+Built 9 indexes in 2.7s, 0.358 GB
+  [1/4 warmup] 1a: ok 0.03s
+  [1/4 warmup] 1b: ok 0.02s
+  [1/4 warmup] 1c: ok 0.03s
+  [1/4 warmup] 1d: ok 0.02s
+  [1/4 warmup] 2a: ok 0.24s
+  [1/4 warmup] 2b: ok 0.20s
+  [1/4 warmup] 2c: ok 0.18s
+  [1/4 warmup] 2d: ok 0.27s
+  [1/4 warmup] 3a: ok 0.10s
+  [1/4 warmup] 3b: ok 0.05s
+  [1/4 warmup] 3c: ok 0.17s
+  [1/4 warmup] 4a: ok 0.06s
+  [1/4 warmup] 4b: ok 0.03s
+  [1/4 warmup] 4c: ok 0.05s
+  [1/4 warmup] 5a: ok 0.05s
+  [1/4 warmup] 5b: ok 0.05s
+  [1/4 warmup] 5c: ok 0.07s
+  [1/4 warmup] 6a: ok 0.30s
+  [1/4 warmup] 6b: ok 0.40s
+  [1/4 warmup] 6c: ok 0.30s
+  [1/4 warmup] 6d: ok 0.73s
+  [1/4 warmup] 6e: ok 0.30s
+  [1/4 warmup] 6f: ok 0.73s
+  [1/4 warmup] 7a: ok 0.44s
+  [1/4 warmup] 7b: ok 0.37s
+  [1/4 warmup] 7c: ok 0.83s
+  [1/4 warmup] 8a: ok 0.30s
+  [1/4 warmup] 8b: ok 0.29s
+  [1/4 warmup] 8c: ok 1.21s
+  [1/4 warmup] 8d: ok 0.84s
+  [1/4 warmup] 9a: ok 0.44s
+  [1/4 warmup] 9b: ok 0.36s
+  [1/4 warmup] 9c: ok 0.46s
+  [1/4 warmup] 9d: ok 0.76s
+  [1/4 warmup] 10a: ok 0.38s
+  [1/4 warmup] 10b: ok 0.36s
+  [1/4 warmup] 10c: ok 0.73s
+  [1/4 warmup] 11a: ok 0.01s
+  [1/4 warmup] 11b: ok 0.01s
+  [1/4 warmup] 11c: ok 0.03s
+  [1/4 warmup] 11d: ok 0.02s
+  [1/4 warmup] 12a: ok 0.09s
+  [1/4 warmup] 12b: ok 0.02s
+  [1/4 warmup] 12c: ok 0.30s
+  [1/4 warmup] 13a: ok 0.51s
+  [1/4 warmup] 13b: ok 0.23s
+  [1/4 warmup] 13c: ok 0.23s
+  [1/4 warmup] 13d: ok 0.71s
+  [1/4 warmup] 14a: ok 0.12s
+  [1/4 warmup] 14b: ok 0.04s
+  [1/4 warmup] 14c: ok 0.31s
+  [1/4 warmup] 15a: ok 0.80s
+  [1/4 warmup] 15b: ok 0.10s
+  [1/4 warmup] 15c: ok 0.53s
+  [1/4 warmup] 15d: ok 0.55s
+  [1/4 warmup] 16a: ok 0.41s
+  [1/4 warmup] 16b: ok 1.74s
+  [1/4 warmup] 16c: ok 0.57s
+  [1/4 warmup] 16d: ok 0.58s
+  [1/4 warmup] 17a: ok 1.01s
+  [1/4 warmup] 17b: ok 0.74s
+  [1/4 warmup] 17c: ok 0.72s
+  [1/4 warmup] 17d: ok 0.74s
+  [1/4 warmup] 17e: ok 1.30s
+  [1/4 warmup] 17f: ok 1.07s
+  [1/4 warmup] 18a: ok 0.63s
+  [1/4 warmup] 18b: ok 0.45s
+  [1/4 warmup] 18c: ok 0.93s
+  [1/4 warmup] 19a: ok 0.45s
+  [1/4 warmup] 19b: ok 0.38s
+  [1/4 warmup] 19c: ok 0.47s
+  [1/4 warmup] 19d: ok 1.56s
+  [1/4 warmup] 20a: ok 0.62s
+  [1/4 warmup] 20b: ok 0.56s
+  [1/4 warmup] 20c: ok 0.49s
+  [1/4 warmup] 21a: ok 0.01s
+  [1/4 warmup] 21b: ok 0.01s
+  [1/4 warmup] 21c: ok 0.01s
+  [1/4 warmup] 22a: ok 0.19s
+  [1/4 warmup] 22b: ok 0.11s
+  [1/4 warmup] 22c: ok 0.84s
+  [1/4 warmup] 22d: ok 0.43s
+  [1/4 warmup] 23a: ok 0.25s
+  [1/4 warmup] 23b: ok 0.04s
+  [1/4 warmup] 23c: ok 0.26s
+  [1/4 warmup] 24a: ok 0.42s
+  [1/4 warmup] 24b: ok 0.42s
+  [1/4 warmup] 25a: ok 0.58s
+  [1/4 warmup] 25b: ok 0.46s
+  [1/4 warmup] 25c: ok 0.61s
+  [1/4 warmup] 26a: ok 0.50s
+  [1/4 warmup] 26b: ok 0.35s
+  [1/4 warmup] 26c: ok 0.62s
+  [1/4 warmup] 27a: ok 0.03s
+  [1/4 warmup] 27b: ok 0.03s
+  [1/4 warmup] 27c: ok 0.03s
+  [1/4 warmup] 28a: ok 1.56s
+  [1/4 warmup] 28b: ok 0.19s
+  [1/4 warmup] 28c: ok 0.40s
+  [1/4 warmup] 29a: ok 0.41s
+  [1/4 warmup] 29b: ok 0.50s
+  [1/4 warmup] 29c: ok 0.72s
+  [1/4 warmup] 30a: ok 0.49s
+  [1/4 warmup] 30b: ok 0.49s
+  [1/4 warmup] 30c: ok 0.70s
+  [1/4 warmup] 31a: ok 0.66s
+  [1/4 warmup] 31b: ok 0.47s
+  [1/4 warmup] 31c: ok 0.93s
+  [1/4 warmup] 32a: ok 0.00s
+  [1/4 warmup] 32b: ok 0.03s
+  [1/4 warmup] 33a: ok 0.04s
+  [1/4 warmup] 33b: ok 0.04s
+  [1/4 warmup] 33c: ok 0.03s
+  [2/4 measured] 1a: ok 0.03s
+  [2/4 measured] 1b: ok 0.02s
+  [2/4 measured] 1c: ok 0.02s
+  [2/4 measured] 1d: ok 0.02s
+  [2/4 measured] 2a: ok 0.20s
+  [2/4 measured] 2b: ok 0.19s
+  [2/4 measured] 2c: ok 0.19s
+  [2/4 measured] 2d: ok 0.27s
+  [2/4 measured] 3a: ok 0.09s
+  [2/4 measured] 3b: ok 0.05s
+  [2/4 measured] 3c: ok 0.16s
+  [2/4 measured] 4a: ok 0.04s
+  [2/4 measured] 4b: ok 0.02s
+  [2/4 measured] 4c: ok 0.05s
+  [2/4 measured] 5a: ok 0.05s
+  [2/4 measured] 5b: ok 0.05s
+  [2/4 measured] 5c: ok 0.07s
+  [2/4 measured] 6a: ok 0.30s
+  [2/4 measured] 6b: ok 0.39s
+  [2/4 measured] 6c: ok 0.30s
+  [2/4 measured] 6d: ok 0.74s
+  [2/4 measured] 6e: ok 0.30s
+  [2/4 measured] 6f: ok 0.75s
+  [2/4 measured] 7a: ok 0.44s
+  [2/4 measured] 7b: ok 0.38s
+  [2/4 measured] 7c: ok 0.84s
+  [2/4 measured] 8a: ok 0.30s
+  [2/4 measured] 8b: ok 0.29s
+  [2/4 measured] 8c: ok 1.21s
+  [2/4 measured] 8d: ok 0.85s
+  [2/4 measured] 9a: ok 0.45s
+  [2/4 measured] 9b: ok 0.38s
+  [2/4 measured] 9c: ok 0.47s
+  [2/4 measured] 9d: ok 0.83s
+  [2/4 measured] 10a: ok 0.40s
+  [2/4 measured] 10b: ok 0.36s
+  [2/4 measured] 10c: ok 0.73s
+  [2/4 measured] 11a: ok 0.01s
+  [2/4 measured] 11b: ok 0.01s
+  [2/4 measured] 11c: ok 0.03s
+  [2/4 measured] 11d: ok 0.02s
+  [2/4 measured] 12a: ok 0.09s
+  [2/4 measured] 12b: ok 0.03s
+  [2/4 measured] 12c: ok 0.28s
+  [2/4 measured] 13a: ok 0.51s
+  [2/4 measured] 13b: ok 0.24s
+  [2/4 measured] 13c: ok 0.23s
+  [2/4 measured] 13d: ok 0.75s
+  [2/4 measured] 14a: ok 0.13s
+  [2/4 measured] 14b: ok 0.05s
+  [2/4 measured] 14c: ok 0.30s
+  [2/4 measured] 15a: ok 0.68s
+  [2/4 measured] 15b: ok 0.10s
+  [2/4 measured] 15c: ok 0.55s
+  [2/4 measured] 15d: ok 0.56s
+  [2/4 measured] 16a: ok 0.41s
+  [2/4 measured] 16b: ok 1.75s
+  [2/4 measured] 16c: ok 0.58s
+  [2/4 measured] 16d: ok 0.58s
+  [2/4 measured] 17a: ok 1.02s
+  [2/4 measured] 17b: ok 0.74s
+  [2/4 measured] 17c: ok 0.73s
+  [2/4 measured] 17d: ok 0.75s
+  [2/4 measured] 17e: ok 1.31s
+  [2/4 measured] 17f: ok 1.10s
+  [2/4 measured] 18a: ok 0.65s
+  [2/4 measured] 18b: ok 0.45s
+  [2/4 measured] 18c: ok 0.92s
+  [2/4 measured] 19a: ok 0.46s
+  [2/4 measured] 19b: ok 0.39s
+  [2/4 measured] 19c: ok 0.48s
+  [2/4 measured] 19d: ok 1.57s
+  [2/4 measured] 20a: ok 0.63s
+  [2/4 measured] 20b: ok 0.56s
+  [2/4 measured] 20c: ok 0.51s
+  [2/4 measured] 21a: ok 0.02s
+  [2/4 measured] 21b: ok 0.01s
+  [2/4 measured] 21c: ok 0.01s
+  [2/4 measured] 22a: ok 0.19s
+  [2/4 measured] 22b: ok 0.11s
+  [2/4 measured] 22c: ok 0.82s
+  [2/4 measured] 22d: ok 0.46s
+  [2/4 measured] 23a: ok 0.27s
+  [2/4 measured] 23b: ok 0.04s
+  [2/4 measured] 23c: ok 0.26s
+  [2/4 measured] 24a: ok 0.43s
+  [2/4 measured] 24b: ok 0.43s
+  [2/4 measured] 25a: ok 0.58s
+  [2/4 measured] 25b: ok 0.47s
+  [2/4 measured] 25c: ok 0.62s
+  [2/4 measured] 26a: ok 0.52s
+  [2/4 measured] 26b: ok 0.36s
+  [2/4 measured] 26c: ok 0.63s
+  [2/4 measured] 27a: ok 0.03s
+  [2/4 measured] 27b: ok 0.03s
+  [2/4 measured] 27c: ok 0.03s
+  [2/4 measured] 28a: ok 1.55s
+  [2/4 measured] 28b: ok 0.21s
+  [2/4 measured] 28c: ok 0.42s
+  [2/4 measured] 29a: ok 0.42s
+  [2/4 measured] 29b: ok 0.44s
+  [2/4 measured] 29c: ok 0.76s
+  [2/4 measured] 30a: ok 0.51s
+  [2/4 measured] 30b: ok 0.50s
+  [2/4 measured] 30c: ok 0.74s
+  [2/4 measured] 31a: ok 0.66s
+  [2/4 measured] 31b: ok 0.48s
+  [2/4 measured] 31c: ok 0.95s
+  [2/4 measured] 32a: ok 0.00s
+  [2/4 measured] 32b: ok 0.03s
+  [2/4 measured] 33a: ok 0.04s
+  [2/4 measured] 33b: ok 0.04s
+  [2/4 measured] 33c: ok 0.04s
+  [3/4 measured] 1a: ok 0.03s
+  [3/4 measured] 1b: ok 0.02s
+  [3/4 measured] 1c: ok 0.02s
+  [3/4 measured] 1d: ok 0.02s
+  [3/4 measured] 2a: ok 0.21s
+  [3/4 measured] 2b: ok 0.20s
+  [3/4 measured] 2c: ok 0.19s
+  [3/4 measured] 2d: ok 0.29s
+  [3/4 measured] 3a: ok 0.10s
+  [3/4 measured] 3b: ok 0.05s
+  [3/4 measured] 3c: ok 0.17s
+  [3/4 measured] 4a: ok 0.05s
+  [3/4 measured] 4b: ok 0.03s
+  [3/4 measured] 4c: ok 0.05s
+  [3/4 measured] 5a: ok 0.06s
+  [3/4 measured] 5b: ok 0.05s
+  [3/4 measured] 5c: ok 0.07s
+  [3/4 measured] 6a: ok 0.30s
+  [3/4 measured] 6b: ok 0.40s
+  [3/4 measured] 6c: ok 0.30s
+  [3/4 measured] 6d: ok 0.75s
+  [3/4 measured] 6e: ok 0.31s
+  [3/4 measured] 6f: ok 0.75s
+  [3/4 measured] 7a: ok 0.44s
+  [3/4 measured] 7b: ok 0.38s
+  [3/4 measured] 7c: ok 0.84s
+  [3/4 measured] 8a: ok 0.31s
+  [3/4 measured] 8b: ok 0.31s
+  [3/4 measured] 8c: ok 1.25s
+  [3/4 measured] 8d: ok 0.88s
+  [3/4 measured] 9a: ok 0.46s
+  [3/4 measured] 9b: ok 0.38s
+  [3/4 measured] 9c: ok 0.47s
+  [3/4 measured] 9d: ok 0.77s
+  [3/4 measured] 10a: ok 0.39s
+  [3/4 measured] 10b: ok 0.37s
+  [3/4 measured] 10c: ok 0.74s
+  [3/4 measured] 11a: ok 0.01s
+  [3/4 measured] 11b: ok 0.01s
+  [3/4 measured] 11c: ok 0.03s
+  [3/4 measured] 11d: ok 0.02s
+  [3/4 measured] 12a: ok 0.09s
+  [3/4 measured] 12b: ok 0.03s
+  [3/4 measured] 12c: ok 0.29s
+  [3/4 measured] 13a: ok 0.51s
+  [3/4 measured] 13b: ok 0.23s
+  [3/4 measured] 13c: ok 0.24s
+  [3/4 measured] 13d: ok 0.71s
+  [3/4 measured] 14a: ok 0.14s
+  [3/4 measured] 14b: ok 0.05s
+  [3/4 measured] 14c: ok 0.31s
+  [3/4 measured] 15a: ok 0.71s
+  [3/4 measured] 15b: ok 0.10s
+  [3/4 measured] 15c: ok 0.54s
+  [3/4 measured] 15d: ok 0.59s
+  [3/4 measured] 16a: ok 0.42s
+  [3/4 measured] 16b: ok 1.79s
+  [3/4 measured] 16c: ok 0.59s
+  [3/4 measured] 16d: ok 0.59s
+  [3/4 measured] 17a: ok 1.07s
+  [3/4 measured] 17b: ok 0.75s
+  [3/4 measured] 17c: ok 0.76s
+  [3/4 measured] 17d: ok 0.74s
+  [3/4 measured] 17e: ok 1.34s
+  [3/4 measured] 17f: ok 1.13s
+  [3/4 measured] 18a: ok 0.65s
+  [3/4 measured] 18b: ok 0.46s
+  [3/4 measured] 18c: ok 0.97s
+  [3/4 measured] 19a: ok 0.47s
+  [3/4 measured] 19b: ok 0.39s
+  [3/4 measured] 19c: ok 0.49s
+  [3/4 measured] 19d: ok 1.61s
+  [3/4 measured] 20a: ok 0.64s
+  [3/4 measured] 20b: ok 0.57s
+  [3/4 measured] 20c: ok 0.53s
+  [3/4 measured] 21a: ok 0.01s
+  [3/4 measured] 21b: ok 0.01s
+  [3/4 measured] 21c: ok 0.01s
+  [3/4 measured] 22a: ok 0.19s
+  [3/4 measured] 22b: ok 0.11s
+  [3/4 measured] 22c: ok 0.85s
+  [3/4 measured] 22d: ok 0.46s
+  [3/4 measured] 23a: ok 0.26s
+  [3/4 measured] 23b: ok 0.04s
+  [3/4 measured] 23c: ok 0.25s
+  [3/4 measured] 24a: ok 0.45s
+  [3/4 measured] 24b: ok 0.46s
+  [3/4 measured] 25a: ok 0.62s
+  [3/4 measured] 25b: ok 0.46s
+  [3/4 measured] 25c: ok 0.64s
+  [3/4 measured] 26a: ok 0.52s
+  [3/4 measured] 26b: ok 0.37s
+  [3/4 measured] 26c: ok 0.63s
+  [3/4 measured] 27a: ok 0.03s
+  [3/4 measured] 27b: ok 0.03s
+  [3/4 measured] 27c: ok 0.03s
+  [3/4 measured] 28a: ok 1.59s
+  [3/4 measured] 28b: ok 0.20s
+  [3/4 measured] 28c: ok 0.40s
+  [3/4 measured] 29a: ok 0.42s
+  [3/4 measured] 29b: ok 0.45s
+  [3/4 measured] 29c: ok 0.57s
+  [3/4 measured] 30a: ok 0.50s
+  [3/4 measured] 30b: ok 0.49s
+  [3/4 measured] 30c: ok 0.73s
+  [3/4 measured] 31a: ok 0.67s
+  [3/4 measured] 31b: ok 0.49s
+  [3/4 measured] 31c: ok 0.97s
+  [3/4 measured] 32a: ok 0.00s
+  [3/4 measured] 32b: ok 0.03s
+  [3/4 measured] 33a: ok 0.04s
+  [3/4 measured] 33b: ok 0.04s
+  [3/4 measured] 33c: ok 0.03s
+  [4/4 measured] 1a: ok 0.03s
+  [4/4 measured] 1b: ok 0.02s
+  [4/4 measured] 1c: ok 0.02s
+  [4/4 measured] 1d: ok 0.02s
+  [4/4 measured] 2a: ok 0.20s
+  [4/4 measured] 2b: ok 0.20s
+  [4/4 measured] 2c: ok 0.19s
+  [4/4 measured] 2d: ok 0.29s
+  [4/4 measured] 3a: ok 0.09s
+  [4/4 measured] 3b: ok 0.05s
+  [4/4 measured] 3c: ok 0.16s
+  [4/4 measured] 4a: ok 0.05s
+  [4/4 measured] 4b: ok 0.02s
+  [4/4 measured] 4c: ok 0.05s
+  [4/4 measured] 5a: ok 0.05s
+  [4/4 measured] 5b: ok 0.05s
+  [4/4 measured] 5c: ok 0.07s
+  [4/4 measured] 6a: ok 0.31s
+  [4/4 measured] 6b: ok 0.40s
+  [4/4 measured] 6c: ok 0.31s
+  [4/4 measured] 6d: ok 0.77s
+  [4/4 measured] 6e: ok 0.31s
+  [4/4 measured] 6f: ok 0.75s
+  [4/4 measured] 7a: ok 0.45s
+  [4/4 measured] 7b: ok 0.39s
+  [4/4 measured] 7c: ok 0.85s
+  [4/4 measured] 8a: ok 0.31s
+  [4/4 measured] 8b: ok 0.31s
+  [4/4 measured] 8c: ok 1.26s
+  [4/4 measured] 8d: ok 0.90s
+  [4/4 measured] 9a: ok 0.46s
+  [4/4 measured] 9b: ok 0.38s
+  [4/4 measured] 9c: ok 0.47s
+  [4/4 measured] 9d: ok 0.76s
+  [4/4 measured] 10a: ok 0.39s
+  [4/4 measured] 10b: ok 0.37s
+  [4/4 measured] 10c: ok 0.75s
+  [4/4 measured] 11a: ok 0.01s
+  [4/4 measured] 11b: ok 0.01s
+  [4/4 measured] 11c: ok 0.03s
+  [4/4 measured] 11d: ok 0.02s
+  [4/4 measured] 12a: ok 0.10s
+  [4/4 measured] 12b: ok 0.03s
+  [4/4 measured] 12c: ok 0.29s
+  [4/4 measured] 13a: ok 0.52s
+  [4/4 measured] 13b: ok 0.24s
+  [4/4 measured] 13c: ok 0.23s
+  [4/4 measured] 13d: ok 0.70s
+  [4/4 measured] 14a: ok 0.14s
+  [4/4 measured] 14b: ok 0.05s
+  [4/4 measured] 14c: ok 0.32s
+  [4/4 measured] 15a: ok 0.73s
+  [4/4 measured] 15b: ok 0.10s
+  [4/4 measured] 15c: ok 0.52s
+  [4/4 measured] 15d: ok 0.55s
+  [4/4 measured] 16a: ok 0.42s
+  [4/4 measured] 16b: ok 1.79s
+  [4/4 measured] 16c: ok 0.58s
+  [4/4 measured] 16d: ok 0.60s
+  [4/4 measured] 17a: ok 1.10s
+  [4/4 measured] 17b: ok 0.74s
+  [4/4 measured] 17c: ok 0.73s
+  [4/4 measured] 17d: ok 0.76s
+  [4/4 measured] 17e: ok 1.35s
+  [4/4 measured] 17f: ok 1.11s
+  [4/4 measured] 18a: ok 0.64s
+  [4/4 measured] 18b: ok 0.46s
+  [4/4 measured] 18c: ok 0.93s
+  [4/4 measured] 19a: ok 0.47s
+  [4/4 measured] 19b: ok 0.39s
+  [4/4 measured] 19c: ok 0.50s
+  [4/4 measured] 19d: ok 1.62s
+  [4/4 measured] 20a: ok 0.64s
+  [4/4 measured] 20b: ok 0.57s
+  [4/4 measured] 20c: ok 0.52s
+  [4/4 measured] 21a: ok 0.02s
+  [4/4 measured] 21b: ok 0.01s
+  [4/4 measured] 21c: ok 0.01s
+  [4/4 measured] 22a: ok 0.19s
+  [4/4 measured] 22b: ok 0.12s
+  [4/4 measured] 22c: ok 0.84s
+  [4/4 measured] 22d: ok 0.43s
+  [4/4 measured] 23a: ok 0.26s
+  [4/4 measured] 23b: ok 0.04s
+  [4/4 measured] 23c: ok 0.26s
+  [4/4 measured] 24a: ok 0.43s
+  [4/4 measured] 24b: ok 0.43s
+  [4/4 measured] 25a: ok 0.59s
+  [4/4 measured] 25b: ok 0.46s
+  [4/4 measured] 25c: ok 0.65s
+  [4/4 measured] 26a: ok 0.52s
+  [4/4 measured] 26b: ok 0.37s
+  [4/4 measured] 26c: ok 0.62s
+  [4/4 measured] 27a: ok 0.03s
+  [4/4 measured] 27b: ok 0.03s
+  [4/4 measured] 27c: ok 0.04s
+  [4/4 measured] 28a: ok 1.58s
+  [4/4 measured] 28b: ok 0.20s
+  [4/4 measured] 28c: ok 0.42s
+  [4/4 measured] 29a: ok 0.42s
+  [4/4 measured] 29b: ok 0.53s
+  [4/4 measured] 29c: ok 0.57s
+  [4/4 measured] 30a: ok 0.51s
+  [4/4 measured] 30b: ok 0.50s
+  [4/4 measured] 30c: ok 0.71s
+  [4/4 measured] 31a: ok 0.68s
+  [4/4 measured] 31b: ok 0.49s
+  [4/4 measured] 31c: ok 0.95s
+  [4/4 measured] 32a: ok 0.00s
+  [4/4 measured] 32b: ok 0.03s
+  [4/4 measured] 33a: ok 0.04s
+  [4/4 measured] 33b: ok 0.04s
+  [4/4 measured] 33c: ok 0.03s
+{
+  "database": "job",
+  "label": "greedy-b10",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    46.499,
+    47.021,
+    47.004
+  ],
+  "repeat_spread_percent": 1.11,
+  "stable": true,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 46.75,
+  "p50_seconds": 0.391,
+  "p95_seconds": 1.1076,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 384606208
+}
+Results: results/20261123-121812_job_greedy-b10
+=== job/feedback-b10
+job feedback: budget 0.669 GB, 80 tuning queries, 46 single-column candidates
+  baseline 55.5s, unfinished []
+  keep movie_companies(movie_id): saved 8.12s, needed 1.81s
+  keep movie_info(movie_id): saved 7.66s, needed 1.12s
+  reject keyword(keyword): 30b exceeded its time limit
+  reject movie_keyword(keyword_id): saved 1.24s, needed 1.29s
+  reject movie_keyword(movie_id): saved 0.01s, needed 0.91s
+  keep complete_cast(movie_id): saved 2.94s, needed 0.44s
+  keep aka_name(person_id): saved 1.72s, needed 0.62s
+  keep movie_info_idx(movie_id): saved 1.01s, needed 0.37s
+  keep person_info(person_id): saved 2.69s, needed 0.22s
+  keep aka_title(movie_id): saved 0.27s, needed 0.16s
+  reject movie_companies(company_id): saved 0.04s, needed 0.16s
+  reject title(title): saved -0.00s, needed 0.16s
+{
+  "database": "job",
+  "method": "feedback",
+  "budget_percent": 10.0,
+  "budget_bytes": 718764203,
+  "database_bytes": 7187642035,
+  "single_column_candidates": 46,
+  "recommendation_seconds": 470.58,
+  "whatif_plans": 3220,
+  "whatif_cache_hits": 40060,
+  "llm_tokens": 0,
+  "indexes": [
+    "movie_companies(movie_id)",
+    "movie_info(movie_id)",
+    "complete_cast(movie_id)",
+    "aka_name(person_id)",
+    "movie_info_idx(movie_id)",
+    "person_info(person_id)",
+    "aka_title(movie_id)"
+  ],
+  "selected_bytes_as_known": 277479424,
+  "config": "configs/generated/job_feedback_b10.sql",
+  "phase_seconds": {
+    "baseline": 168.114,
+    "whatif": 27.996,
+    "build": 3.636,
+    "execute": 264.432
+  },
+  "trials": 12,
+  "kept": 7,
+  "final_tuning_seconds": 31.098,
+  "still_unfinished": [],
+  "folder": "20261123-122910_job_recommend_feedback_b10"
+}
+Results: results/20261123-122910_job_recommend_feedback_b10
+  movie_companies_movie_id_idx: 0.2s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  complete_cast_movie_id_idx: 0.0s, 0.003 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.2s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+Built 7 indexes in 2.0s, 0.258 GB
+  [1/4 warmup] 1a: ok 0.03s
+  [1/4 warmup] 1b: ok 0.02s
+  [1/4 warmup] 1c: ok 0.03s
+  [1/4 warmup] 1d: ok 0.03s
+  [1/4 warmup] 2a: ok 0.13s
+  [1/4 warmup] 2b: ok 0.12s
+  [1/4 warmup] 2c: ok 0.12s
+  [1/4 warmup] 2d: ok 0.15s
+  [1/4 warmup] 3a: ok 0.09s
+  [1/4 warmup] 3b: ok 0.08s
+  [1/4 warmup] 3c: ok 0.11s
+  [1/4 warmup] 4a: ok 0.08s
+  [1/4 warmup] 4b: ok 0.07s
+  [1/4 warmup] 4c: ok 0.08s
+  [1/4 warmup] 5a: ok 0.05s
+  [1/4 warmup] 5b: ok 0.05s
+  [1/4 warmup] 5c: ok 0.07s
+  [1/4 warmup] 6a: ok 0.37s
+  [1/4 warmup] 6b: ok 0.40s
+  [1/4 warmup] 6c: ok 0.36s
+  [1/4 warmup] 6d: ok 0.80s
+  [1/4 warmup] 6e: ok 0.37s
+  [1/4 warmup] 6f: ok 0.74s
+  [1/4 warmup] 7a: ok 0.47s
+  [1/4 warmup] 7b: ok 0.40s
+  [1/4 warmup] 7c: ok 0.92s
+  [1/4 warmup] 8a: ok 0.32s
+  [1/4 warmup] 8b: ok 0.32s
+  [1/4 warmup] 8c: ok 1.27s
+  [1/4 warmup] 8d: ok 0.92s
+  [1/4 warmup] 9a: ok 0.48s
+  [1/4 warmup] 9b: ok 0.40s
+  [1/4 warmup] 9c: ok 0.49s
+  [1/4 warmup] 9d: ok 0.83s
+  [1/4 warmup] 10a: ok 0.40s
+  [1/4 warmup] 10b: ok 0.38s
+  [1/4 warmup] 10c: ok 0.74s
+  [1/4 warmup] 11a: ok 0.08s
+  [1/4 warmup] 11b: ok 1.28s
+  [1/4 warmup] 11c: ok 0.07s
+  [1/4 warmup] 11d: ok 0.07s
+  [1/4 warmup] 12a: ok 0.10s
+  [1/4 warmup] 12b: ok 0.03s
+  [1/4 warmup] 12c: ok 0.28s
+  [1/4 warmup] 13a: ok 0.53s
+  [1/4 warmup] 13b: ok 0.24s
+  [1/4 warmup] 13c: ok 0.23s
+  [1/4 warmup] 13d: ok 0.75s
+  [1/4 warmup] 14a: ok 0.11s
+  [1/4 warmup] 14b: ok 0.08s
+  [1/4 warmup] 14c: ok 0.18s
+  [1/4 warmup] 15a: ok 0.16s
+  [1/4 warmup] 15b: ok 0.11s
+  [1/4 warmup] 15c: ok 0.53s
+  [1/4 warmup] 15d: ok 0.56s
+  [1/4 warmup] 16a: ok 0.39s
+  [1/4 warmup] 16b: ok 1.50s
+  [1/4 warmup] 16c: ok 0.62s
+  [1/4 warmup] 16d: ok 0.72s
+  [1/4 warmup] 17a: ok 1.13s
+  [1/4 warmup] 17b: ok 0.81s
+  [1/4 warmup] 17c: ok 0.75s
+  [1/4 warmup] 17d: ok 0.77s
+  [1/4 warmup] 17e: ok 1.19s
+  [1/4 warmup] 17f: ok 1.07s
+  [1/4 warmup] 18a: ok 0.67s
+  [1/4 warmup] 18b: ok 0.48s
+  [1/4 warmup] 18c: ok 0.94s
+  [1/4 warmup] 19a: ok 0.48s
+  [1/4 warmup] 19b: ok 0.40s
+  [1/4 warmup] 19c: ok 0.50s
+  [1/4 warmup] 19d: ok 1.61s
+  [1/4 warmup] 20a: ok 0.75s
+  [1/4 warmup] 20b: ok 0.62s
+  [1/4 warmup] 20c: ok 0.57s
+  [1/4 warmup] 21a: ok 1.28s
+  [1/4 warmup] 21b: ok 0.20s
+  [1/4 warmup] 21c: ok 0.11s
+  [1/4 warmup] 22a: ok 0.14s
+  [1/4 warmup] 22b: ok 0.10s
+  [1/4 warmup] 22c: ok 0.60s
+  [1/4 warmup] 22d: ok 0.50s
+  [1/4 warmup] 23a: ok 0.15s
+  [1/4 warmup] 23b: ok 0.08s
+  [1/4 warmup] 23c: ok 0.18s
+  [1/4 warmup] 24a: ok 0.49s
+  [1/4 warmup] 24b: ok 0.49s
+  [1/4 warmup] 25a: ok 0.65s
+  [1/4 warmup] 25b: ok 0.50s
+  [1/4 warmup] 25c: ok 0.68s
+  [1/4 warmup] 26a: ok 0.53s
+  [1/4 warmup] 26b: ok 0.41s
+  [1/4 warmup] 26c: ok 0.58s
+  [1/4 warmup] 27a: ok 0.35s
+  [1/4 warmup] 27b: ok 0.08s
+  [1/4 warmup] 27c: ok 0.42s
+  [1/4 warmup] 28a: ok 0.79s
+  [1/4 warmup] 28b: ok 0.13s
+  [1/4 warmup] 28c: ok 0.31s
+  [1/4 warmup] 29a: ok 0.60s
+  [1/4 warmup] 29b: ok 0.48s
+  [1/4 warmup] 29c: ok 0.63s
+  [1/4 warmup] 30a: ok 0.57s
+  [1/4 warmup] 30b: ok 0.53s
+  [1/4 warmup] 30c: ok 0.63s
+  [1/4 warmup] 31a: ok 0.72s
+  [1/4 warmup] 31b: ok 0.53s
+  [1/4 warmup] 31c: ok 1.20s
+  [1/4 warmup] 32a: ok 0.06s
+  [1/4 warmup] 32b: ok 0.07s
+  [1/4 warmup] 33a: ok 0.04s
+  [1/4 warmup] 33b: ok 0.04s
+  [1/4 warmup] 33c: ok 0.03s
+  [2/4 measured] 1a: ok 0.02s
+  [2/4 measured] 1b: ok 0.02s
+  [2/4 measured] 1c: ok 0.03s
+  [2/4 measured] 1d: ok 0.02s
+  [2/4 measured] 2a: ok 0.12s
+  [2/4 measured] 2b: ok 0.14s
+  [2/4 measured] 2c: ok 0.13s
+  [2/4 measured] 2d: ok 0.17s
+  [2/4 measured] 3a: ok 0.09s
+  [2/4 measured] 3b: ok 0.08s
+  [2/4 measured] 3c: ok 0.11s
+  [2/4 measured] 4a: ok 0.07s
+  [2/4 measured] 4b: ok 0.07s
+  [2/4 measured] 4c: ok 0.08s
+  [2/4 measured] 5a: ok 0.05s
+  [2/4 measured] 5b: ok 0.05s
+  [2/4 measured] 5c: ok 0.07s
+  [2/4 measured] 6a: ok 0.37s
+  [2/4 measured] 6b: ok 0.40s
+  [2/4 measured] 6c: ok 0.37s
+  [2/4 measured] 6d: ok 0.75s
+  [2/4 measured] 6e: ok 0.38s
+  [2/4 measured] 6f: ok 0.77s
+  [2/4 measured] 7a: ok 0.46s
+  [2/4 measured] 7b: ok 0.40s
+  [2/4 measured] 7c: ok 0.85s
+  [2/4 measured] 8a: ok 0.33s
+  [2/4 measured] 8b: ok 0.31s
+  [2/4 measured] 8c: ok 1.21s
+  [2/4 measured] 8d: ok 0.88s
+  [2/4 measured] 9a: ok 0.47s
+  [2/4 measured] 9b: ok 0.39s
+  [2/4 measured] 9c: ok 0.48s
+  [2/4 measured] 9d: ok 0.76s
+  [2/4 measured] 10a: ok 0.40s
+  [2/4 measured] 10b: ok 0.39s
+  [2/4 measured] 10c: ok 0.75s
+  [2/4 measured] 11a: ok 0.08s
+  [2/4 measured] 11b: ok 1.17s
+  [2/4 measured] 11c: ok 0.07s
+  [2/4 measured] 11d: ok 0.07s
+  [2/4 measured] 12a: ok 0.09s
+  [2/4 measured] 12b: ok 0.02s
+  [2/4 measured] 12c: ok 0.27s
+  [2/4 measured] 13a: ok 0.51s
+  [2/4 measured] 13b: ok 0.23s
+  [2/4 measured] 13c: ok 0.22s
+  [2/4 measured] 13d: ok 0.74s
+  [2/4 measured] 14a: ok 0.11s
+  [2/4 measured] 14b: ok 0.08s
+  [2/4 measured] 14c: ok 0.17s
+  [2/4 measured] 15a: ok 0.17s
+  [2/4 measured] 15b: ok 0.12s
+  [2/4 measured] 15c: ok 0.55s
+  [2/4 measured] 15d: ok 0.56s
+  [2/4 measured] 16a: ok 0.39s
+  [2/4 measured] 16b: ok 1.46s
+  [2/4 measured] 16c: ok 0.62s
+  [2/4 measured] 16d: ok 0.70s
+  [2/4 measured] 17a: ok 1.11s
+  [2/4 measured] 17b: ok 0.78s
+  [2/4 measured] 17c: ok 0.75s
+  [2/4 measured] 17d: ok 0.77s
+  [2/4 measured] 17e: ok 1.04s
+  [2/4 measured] 17f: ok 1.06s
+  [2/4 measured] 18a: ok 0.66s
+  [2/4 measured] 18b: ok 0.47s
+  [2/4 measured] 18c: ok 0.92s
+  [2/4 measured] 19a: ok 0.48s
+  [2/4 measured] 19b: ok 0.40s
+  [2/4 measured] 19c: ok 0.50s
+  [2/4 measured] 19d: ok 1.64s
+  [2/4 measured] 20a: ok 0.71s
+  [2/4 measured] 20b: ok 0.61s
+  [2/4 measured] 20c: ok 0.55s
+  [2/4 measured] 21a: ok 1.26s
+  [2/4 measured] 21b: ok 0.19s
+  [2/4 measured] 21c: ok 0.10s
+  [2/4 measured] 22a: ok 0.14s
+  [2/4 measured] 22b: ok 0.10s
+  [2/4 measured] 22c: ok 0.59s
+  [2/4 measured] 22d: ok 0.49s
+  [2/4 measured] 23a: ok 0.15s
+  [2/4 measured] 23b: ok 0.08s
+  [2/4 measured] 23c: ok 0.18s
+  [2/4 measured] 24a: ok 0.49s
+  [2/4 measured] 24b: ok 0.49s
+  [2/4 measured] 25a: ok 0.67s
+  [2/4 measured] 25b: ok 0.50s
+  [2/4 measured] 25c: ok 0.68s
+  [2/4 measured] 26a: ok 0.51s
+  [2/4 measured] 26b: ok 0.40s
+  [2/4 measured] 26c: ok 0.59s
+  [2/4 measured] 27a: ok 0.32s
+  [2/4 measured] 27b: ok 0.07s
+  [2/4 measured] 27c: ok 0.39s
+  [2/4 measured] 28a: ok 0.78s
+  [2/4 measured] 28b: ok 0.13s
+  [2/4 measured] 28c: ok 0.30s
+  [2/4 measured] 29a: ok 0.69s
+  [2/4 measured] 29b: ok 0.57s
+  [2/4 measured] 29c: ok 0.80s
+  [2/4 measured] 30a: ok 0.57s
+  [2/4 measured] 30b: ok 0.52s
+  [2/4 measured] 30c: ok 0.62s
+  [2/4 measured] 31a: ok 0.70s
+  [2/4 measured] 31b: ok 0.51s
+  [2/4 measured] 31c: ok 1.12s
+  [2/4 measured] 32a: ok 0.06s
+  [2/4 measured] 32b: ok 0.07s
+  [2/4 measured] 33a: ok 0.04s
+  [2/4 measured] 33b: ok 0.04s
+  [2/4 measured] 33c: ok 0.03s
+  [3/4 measured] 1a: ok 0.03s
+  [3/4 measured] 1b: ok 0.02s
+  [3/4 measured] 1c: ok 0.03s
+  [3/4 measured] 1d: ok 0.02s
+  [3/4 measured] 2a: ok 0.13s
+  [3/4 measured] 2b: ok 0.12s
+  [3/4 measured] 2c: ok 0.12s
+  [3/4 measured] 2d: ok 0.15s
+  [3/4 measured] 3a: ok 0.09s
+  [3/4 measured] 3b: ok 0.07s
+  [3/4 measured] 3c: ok 0.11s
+  [3/4 measured] 4a: ok 0.07s
+  [3/4 measured] 4b: ok 0.06s
+  [3/4 measured] 4c: ok 0.07s
+  [3/4 measured] 5a: ok 0.05s
+  [3/4 measured] 5b: ok 0.05s
+  [3/4 measured] 5c: ok 0.07s
+  [3/4 measured] 6a: ok 0.36s
+  [3/4 measured] 6b: ok 0.39s
+  [3/4 measured] 6c: ok 0.36s
+  [3/4 measured] 6d: ok 0.74s
+  [3/4 measured] 6e: ok 0.37s
+  [3/4 measured] 6f: ok 0.75s
+  [3/4 measured] 7a: ok 0.47s
+  [3/4 measured] 7b: ok 0.39s
+  [3/4 measured] 7c: ok 0.89s
+  [3/4 measured] 8a: ok 0.32s
+  [3/4 measured] 8b: ok 0.33s
+  [3/4 measured] 8c: ok 1.25s
+  [3/4 measured] 8d: ok 0.88s
+  [3/4 measured] 9a: ok 0.47s
+  [3/4 measured] 9b: ok 0.39s
+  [3/4 measured] 9c: ok 0.49s
+  [3/4 measured] 9d: ok 0.82s
+  [3/4 measured] 10a: ok 0.41s
+  [3/4 measured] 10b: ok 0.38s
+  [3/4 measured] 10c: ok 0.77s
+  [3/4 measured] 11a: ok 0.08s
+  [3/4 measured] 11b: ok 1.24s
+  [3/4 measured] 11c: ok 0.07s
+  [3/4 measured] 11d: ok 0.07s
+  [3/4 measured] 12a: ok 0.12s
+  [3/4 measured] 12b: ok 0.03s
+  [3/4 measured] 12c: ok 0.44s
+  [3/4 measured] 13a: ok 0.65s
+  [3/4 measured] 13b: ok 0.23s
+  [3/4 measured] 13c: ok 0.22s
+  [3/4 measured] 13d: ok 0.74s
+  [3/4 measured] 14a: ok 0.11s
+  [3/4 measured] 14b: ok 0.09s
+  [3/4 measured] 14c: ok 0.18s
+  [3/4 measured] 15a: ok 0.17s
+  [3/4 measured] 15b: ok 0.12s
+  [3/4 measured] 15c: ok 0.58s
+  [3/4 measured] 15d: ok 0.61s
+  [3/4 measured] 16a: ok 0.39s
+  [3/4 measured] 16b: ok 1.94s
+  [3/4 measured] 16c: ok 0.70s
+  [3/4 measured] 16d: ok 0.81s
+  [3/4 measured] 17a: ok 1.27s
+  [3/4 measured] 17b: ok 0.83s
+  [3/4 measured] 17c: ok 0.94s
+  [3/4 measured] 17d: ok 0.89s
+  [3/4 measured] 17e: ok 1.09s
+  [3/4 measured] 17f: ok 1.03s
+  [3/4 measured] 18a: ok 0.66s
+  [3/4 measured] 18b: ok 0.47s
+  [3/4 measured] 18c: ok 0.98s
+  [3/4 measured] 19a: ok 0.47s
+  [3/4 measured] 19b: ok 0.41s
+  [3/4 measured] 19c: ok 0.50s
+  [3/4 measured] 19d: ok 1.64s
+  [3/4 measured] 20a: ok 0.75s
+  [3/4 measured] 20b: ok 0.93s
+  [3/4 measured] 20c: ok 0.60s
+  [3/4 measured] 21a: ok 1.30s
+  [3/4 measured] 21b: ok 0.21s
+  [3/4 measured] 21c: ok 0.12s
+  [3/4 measured] 22a: ok 0.15s
+  [3/4 measured] 22b: ok 0.11s
+  [3/4 measured] 22c: ok 0.61s
+  [3/4 measured] 22d: ok 0.51s
+  [3/4 measured] 23a: ok 0.15s
+  [3/4 measured] 23b: ok 0.08s
+  [3/4 measured] 23c: ok 0.19s
+  [3/4 measured] 24a: ok 0.50s
+  [3/4 measured] 24b: ok 0.50s
+  [3/4 measured] 25a: ok 0.67s
+  [3/4 measured] 25b: ok 0.50s
+  [3/4 measured] 25c: ok 0.67s
+  [3/4 measured] 26a: ok 0.52s
+  [3/4 measured] 26b: ok 0.39s
+  [3/4 measured] 26c: ok 0.58s
+  [3/4 measured] 27a: ok 0.34s
+  [3/4 measured] 27b: ok 0.07s
+  [3/4 measured] 27c: ok 0.39s
+  [3/4 measured] 28a: ok 0.76s
+  [3/4 measured] 28b: ok 0.13s
+  [3/4 measured] 28c: ok 0.30s
+  [3/4 measured] 29a: ok 0.48s
+  [3/4 measured] 29b: ok 0.68s
+  [3/4 measured] 29c: ok 0.81s
+  [3/4 measured] 30a: ok 0.58s
+  [3/4 measured] 30b: ok 0.53s
+  [3/4 measured] 30c: ok 0.64s
+  [3/4 measured] 31a: ok 0.72s
+  [3/4 measured] 31b: ok 0.51s
+  [3/4 measured] 31c: ok 1.17s
+  [3/4 measured] 32a: ok 0.06s
+  [3/4 measured] 32b: ok 0.07s
+  [3/4 measured] 33a: ok 0.04s
+  [3/4 measured] 33b: ok 0.04s
+  [3/4 measured] 33c: ok 0.03s
+  [4/4 measured] 1a: ok 0.03s
+  [4/4 measured] 1b: ok 0.02s
+  [4/4 measured] 1c: ok 0.03s
+  [4/4 measured] 1d: ok 0.02s
+  [4/4 measured] 2a: ok 0.12s
+  [4/4 measured] 2b: ok 0.12s
+  [4/4 measured] 2c: ok 0.12s
+  [4/4 measured] 2d: ok 0.15s
+  [4/4 measured] 3a: ok 0.09s
+  [4/4 measured] 3b: ok 0.08s
+  [4/4 measured] 3c: ok 0.11s
+  [4/4 measured] 4a: ok 0.07s
+  [4/4 measured] 4b: ok 0.06s
+  [4/4 measured] 4c: ok 0.07s
+  [4/4 measured] 5a: ok 0.05s
+  [4/4 measured] 5b: ok 0.05s
+  [4/4 measured] 5c: ok 0.07s
+  [4/4 measured] 6a: ok 0.36s
+  [4/4 measured] 6b: ok 0.39s
+  [4/4 measured] 6c: ok 0.36s
+  [4/4 measured] 6d: ok 0.75s
+  [4/4 measured] 6e: ok 0.37s
+  [4/4 measured] 6f: ok 0.74s
+  [4/4 measured] 7a: ok 0.45s
+  [4/4 measured] 7b: ok 0.40s
+  [4/4 measured] 7c: ok 0.84s
+  [4/4 measured] 8a: ok 0.33s
+  [4/4 measured] 8b: ok 0.31s
+  [4/4 measured] 8c: ok 1.32s
+  [4/4 measured] 8d: ok 0.90s
+  [4/4 measured] 9a: ok 0.48s
+  [4/4 measured] 9b: ok 0.39s
+  [4/4 measured] 9c: ok 0.49s
+  [4/4 measured] 9d: ok 0.80s
+  [4/4 measured] 10a: ok 0.41s
+  [4/4 measured] 10b: ok 0.38s
+  [4/4 measured] 10c: ok 0.74s
+  [4/4 measured] 11a: ok 0.08s
+  [4/4 measured] 11b: ok 1.15s
+  [4/4 measured] 11c: ok 0.07s
+  [4/4 measured] 11d: ok 0.07s
+  [4/4 measured] 12a: ok 0.09s
+  [4/4 measured] 12b: ok 0.03s
+  [4/4 measured] 12c: ok 0.28s
+  [4/4 measured] 13a: ok 0.53s
+  [4/4 measured] 13b: ok 0.24s
+  [4/4 measured] 13c: ok 0.24s
+  [4/4 measured] 13d: ok 0.71s
+  [4/4 measured] 14a: ok 0.11s
+  [4/4 measured] 14b: ok 0.08s
+  [4/4 measured] 14c: ok 0.17s
+  [4/4 measured] 15a: ok 0.16s
+  [4/4 measured] 15b: ok 0.11s
+  [4/4 measured] 15c: ok 0.53s
+  [4/4 measured] 15d: ok 0.57s
+  [4/4 measured] 16a: ok 0.39s
+  [4/4 measured] 16b: ok 1.44s
+  [4/4 measured] 16c: ok 0.62s
+  [4/4 measured] 16d: ok 0.71s
+  [4/4 measured] 17a: ok 1.11s
+  [4/4 measured] 17b: ok 0.80s
+  [4/4 measured] 17c: ok 0.74s
+  [4/4 measured] 17d: ok 0.77s
+  [4/4 measured] 17e: ok 1.06s
+  [4/4 measured] 17f: ok 1.04s
+  [4/4 measured] 18a: ok 0.65s
+  [4/4 measured] 18b: ok 0.48s
+  [4/4 measured] 18c: ok 0.95s
+  [4/4 measured] 19a: ok 0.48s
+  [4/4 measured] 19b: ok 0.41s
+  [4/4 measured] 19c: ok 0.50s
+  [4/4 measured] 19d: ok 1.64s
+  [4/4 measured] 20a: ok 0.62s
+  [4/4 measured] 20b: ok 0.62s
+  [4/4 measured] 20c: ok 0.55s
+  [4/4 measured] 21a: ok 1.27s
+  [4/4 measured] 21b: ok 0.19s
+  [4/4 measured] 21c: ok 0.11s
+  [4/4 measured] 22a: ok 0.14s
+  [4/4 measured] 22b: ok 0.10s
+  [4/4 measured] 22c: ok 0.59s
+  [4/4 measured] 22d: ok 0.50s
+  [4/4 measured] 23a: ok 0.15s
+  [4/4 measured] 23b: ok 0.08s
+  [4/4 measured] 23c: ok 0.18s
+  [4/4 measured] 24a: ok 0.49s
+  [4/4 measured] 24b: ok 0.48s
+  [4/4 measured] 25a: ok 0.66s
+  [4/4 measured] 25b: ok 0.50s
+  [4/4 measured] 25c: ok 0.68s
+  [4/4 measured] 26a: ok 0.53s
+  [4/4 measured] 26b: ok 0.40s
+  [4/4 measured] 26c: ok 0.58s
+  [4/4 measured] 27a: ok 0.33s
+  [4/4 measured] 27b: ok 0.07s
+  [4/4 measured] 27c: ok 0.40s
+  [4/4 measured] 28a: ok 0.76s
+  [4/4 measured] 28b: ok 0.13s
+  [4/4 measured] 28c: ok 0.30s
+  [4/4 measured] 29a: ok 0.51s
+  [4/4 measured] 29b: ok 0.58s
+  [4/4 measured] 29c: ok 0.60s
+  [4/4 measured] 30a: ok 0.57s
+  [4/4 measured] 30b: ok 0.53s
+  [4/4 measured] 30c: ok 0.61s
+  [4/4 measured] 31a: ok 0.72s
+  [4/4 measured] 31b: ok 0.52s
+  [4/4 measured] 31c: ok 1.14s
+  [4/4 measured] 32a: ok 0.06s
+  [4/4 measured] 32b: ok 0.07s
+  [4/4 measured] 33a: ok 0.04s
+  [4/4 measured] 33b: ok 0.04s
+  [4/4 measured] 33c: ok 0.04s
+{
+  "database": "job",
+  "label": "feedback-b10",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    49.21,
+    51.632,
+    48.893
+  ],
+  "repeat_spread_percent": 5.57,
+  "stable": false,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 49.228,
+  "p50_seconds": 0.3967,
+  "p95_seconds": 1.1408,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 277479424
+}
+Warning: measured repeats differ by 5.57% of their median, above the 5% limit.
+Results: results/20261123-122912_job_feedback-b10
+=== job/greedy-b50
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  keyword_keyword_id_idx: 0.0s, 0.005 GB
+  movie_keyword_keyword_id_movie_id_idx: 0.7s, 0.095 GB
+  cast_info_movie_id_idx: 3.7s, 0.279 GB
+  movie_link_movie_id_idx: 0.0s, 0.000 GB
+  aka_name_person_id_name_idx: 0.1s, 0.034 GB
+  complete_cast_movie_id_status_id_idx: 0.0s, 0.003 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.2s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  movie_keyword_movie_id_idx: 0.4s, 0.039 GB
+  company_name_country_code_id_idx: 0.1s, 0.007 GB
+  cast_info_role_id_idx: 2.5s, 0.234 GB
+  title_title_idx: 0.4s, 0.066 GB
+  movie_companies_company_id_idx: 0.3s, 0.021 GB
+  company_name_name_idx: 0.1s, 0.008 GB
+  movie_info_idx_info_idx: 0.2s, 0.013 GB
+  cast_info_person_id_idx: 2.6s, 0.305 GB
+Built 19 indexes in 13.0s, 1.349 GB
+  [1/4 warmup] 1a: ok 0.03s
+  [1/4 warmup] 1b: ok 0.02s
+  [1/4 warmup] 1c: ok 0.03s
+  [1/4 warmup] 1d: ok 0.02s
+  [1/4 warmup] 2a: ok 0.23s
+  [1/4 warmup] 2b: ok 0.20s
+  [1/4 warmup] 2c: ok 0.07s
+  [1/4 warmup] 2d: ok 0.30s
+  [1/4 warmup] 3a: ok 0.10s
+  [1/4 warmup] 3b: ok 0.05s
+  [1/4 warmup] 3c: ok 0.17s
+  [1/4 warmup] 4a: ok 0.05s
+  [1/4 warmup] 4b: ok 0.03s
+  [1/4 warmup] 4c: ok 0.05s
+  [1/4 warmup] 5a: ok 0.05s
+  [1/4 warmup] 5b: ok 0.05s
+  [1/4 warmup] 5c: ok 0.07s
+  [1/4 warmup] 6a: ok 0.01s
+  [1/4 warmup] 6b: ok 0.07s
+  [1/4 warmup] 6c: ok 0.00s
+  [1/4 warmup] 6d: ok 2.71s
+  [1/4 warmup] 6e: ok 0.01s
+  [1/4 warmup] 6f: ok 2.55s
+  [1/4 warmup] 7a: ok 0.49s
+  [1/4 warmup] 7b: ok 0.17s
+  [1/4 warmup] 7c: ok 0.66s
+  [1/4 warmup] 8a: ok 0.49s
+  [1/4 warmup] 8b: ok 0.01s
+  [1/4 warmup] 8c: ok 1.31s
+  [1/4 warmup] 8d: ok 0.47s
+  [1/4 warmup] 9a: ok 0.10s
+  [1/4 warmup] 9b: ok 0.52s
+  [1/4 warmup] 9c: ok 0.13s
+  [1/4 warmup] 9d: ok 1.62s
+  [1/4 warmup] 10a: ok 0.17s
+  [1/4 warmup] 10b: ok 0.10s
+  [1/4 warmup] 10c: ok 2.39s
+  [1/4 warmup] 11a: ok 0.01s
+  [1/4 warmup] 11b: ok 0.01s
+  [1/4 warmup] 11c: ok 0.04s
+  [1/4 warmup] 11d: ok 0.03s
+  [1/4 warmup] 12a: ok 0.09s
+  [1/4 warmup] 12b: ok 0.03s
+  [1/4 warmup] 12c: ok 0.30s
+  [1/4 warmup] 13a: ok 0.43s
+  [1/4 warmup] 13b: ok 0.23s
+  [1/4 warmup] 13c: ok 0.01s
+  [1/4 warmup] 13d: ok 0.73s
+  [1/4 warmup] 14a: ok 0.13s
+  [1/4 warmup] 14b: ok 0.05s
+  [1/4 warmup] 14c: ok 0.34s
+  [1/4 warmup] 15a: ok 0.12s
+  [1/4 warmup] 15b: ok 0.02s
+  [1/4 warmup] 15c: ok 0.37s
+  [1/4 warmup] 15d: ok 0.21s
+  [1/4 warmup] 16a: ok 0.08s
+  [1/4 warmup] 16b: ok 6.92s
+  [1/4 warmup] 16c: ok 0.68s
+  [1/4 warmup] 16d: ok 0.57s
+  [1/4 warmup] 17a: ok 5.06s
+  [1/4 warmup] 17b: ok 3.27s
+  [1/4 warmup] 17c: ok 3.24s
+  [1/4 warmup] 17d: ok 3.43s
+  [1/4 warmup] 17e: ok 5.06s
+  [1/4 warmup] 17f: ok 4.19s
+  [1/4 warmup] 18a: ok 1.43s
+  [1/4 warmup] 18b: ok 0.09s
+  [1/4 warmup] 18c: ok 1.89s
+  [1/4 warmup] 19a: ok 0.10s
+  [1/4 warmup] 19b: ok 0.06s
+  [1/4 warmup] 19c: ok 0.14s
+  [1/4 warmup] 19d: ok 5.44s
+  [1/4 warmup] 20a: ok 1.21s
+  [1/4 warmup] 20b: ok 0.92s
+  [1/4 warmup] 20c: ok 0.55s
+  [1/4 warmup] 21a: ok 0.02s
+  [1/4 warmup] 21b: ok 0.02s
+  [1/4 warmup] 21c: ok 0.02s
+  [1/4 warmup] 22a: ok 0.19s
+  [1/4 warmup] 22b: ok 0.12s
+  [1/4 warmup] 22c: ok 0.85s
+  [1/4 warmup] 22d: ok 0.43s
+  [1/4 warmup] 23a: ok 0.08s
+  [1/4 warmup] 23b: ok 0.04s
+  [1/4 warmup] 23c: ok 0.11s
+  [1/4 warmup] 24a: ok 0.30s
+  [1/4 warmup] 24b: ok 0.04s
+  [1/4 warmup] 25a: ok 1.37s
+  [1/4 warmup] 25b: ok 0.01s
+  [1/4 warmup] 25c: ok 4.06s
+  [1/4 warmup] 26a: ok 0.62s
+  [1/4 warmup] 26b: ok 0.10s
+  [1/4 warmup] 26c: ok 0.61s
+  [1/4 warmup] 27a: ok 0.05s
+  [1/4 warmup] 27b: ok 0.05s
+  [1/4 warmup] 27c: ok 0.05s
+  [1/4 warmup] 28a: ok 0.33s
+  [1/4 warmup] 28b: ok 0.57s
+  [1/4 warmup] 28c: ok 0.16s
+  [1/4 warmup] 29a: ok 0.06s
+  [1/4 warmup] 29b: ok 0.05s
+  [1/4 warmup] 29c: ok 0.13s
+  [1/4 warmup] 30a: ok 0.67s
+  [1/4 warmup] 30b: ok 0.17s
+  [1/4 warmup] 30c: ok 1.50s
+  [1/4 warmup] 31a: ok 3.19s
+  [1/4 warmup] 31b: ok 0.16s
+  [1/4 warmup] 31c: ok 4.46s
+  [1/4 warmup] 32a: ok 0.00s
+  [1/4 warmup] 32b: ok 0.04s
+  [1/4 warmup] 33a: ok 0.04s
+  [1/4 warmup] 33b: ok 0.08s
+  [1/4 warmup] 33c: ok 0.04s
+  [2/4 measured] 1a: ok 0.03s
+  [2/4 measured] 1b: ok 0.02s
+  [2/4 measured] 1c: ok 0.03s
+  [2/4 measured] 1d: ok 0.02s
+  [2/4 measured] 2a: ok 0.20s
+  [2/4 measured] 2b: ok 0.20s
+  [2/4 measured] 2c: ok 0.07s
+  [2/4 measured] 2d: ok 0.29s
+  [2/4 measured] 3a: ok 0.09s
+  [2/4 measured] 3b: ok 0.05s
+  [2/4 measured] 3c: ok 0.16s
+  [2/4 measured] 4a: ok 0.05s
+  [2/4 measured] 4b: ok 0.03s
+  [2/4 measured] 4c: ok 0.05s
+  [2/4 measured] 5a: ok 0.05s
+  [2/4 measured] 5b: ok 0.05s
+  [2/4 measured] 5c: ok 0.07s
+  [2/4 measured] 6a: ok 0.01s
+  [2/4 measured] 6b: ok 0.07s
+  [2/4 measured] 6c: ok 0.00s
+  [2/4 measured] 6d: ok 2.43s
+  [2/4 measured] 6e: ok 0.01s
+  [2/4 measured] 6f: ok 2.37s
+  [2/4 measured] 7a: ok 0.54s
+  [2/4 measured] 7b: ok 0.17s
+  [2/4 measured] 7c: ok 0.65s
+  [2/4 measured] 8a: ok 0.54s
+  [2/4 measured] 8b: ok 0.01s
+  [2/4 measured] 8c: ok 1.39s
+  [2/4 measured] 8d: ok 0.47s
+  [2/4 measured] 9a: ok 0.10s
+  [2/4 measured] 9b: ok 0.49s
+  [2/4 measured] 9c: ok 0.14s
+  [2/4 measured] 9d: ok 1.72s
+  [2/4 measured] 10a: ok 0.16s
+  [2/4 measured] 10b: ok 0.09s
+  [2/4 measured] 10c: ok 2.45s
+  [2/4 measured] 11a: ok 0.01s
+  [2/4 measured] 11b: ok 0.01s
+  [2/4 measured] 11c: ok 0.04s
+  [2/4 measured] 11d: ok 0.04s
+  [2/4 measured] 12a: ok 0.10s
+  [2/4 measured] 12b: ok 0.03s
+  [2/4 measured] 12c: ok 0.33s
+  [2/4 measured] 13a: ok 0.42s
+  [2/4 measured] 13b: ok 0.24s
+  [2/4 measured] 13c: ok 0.01s
+  [2/4 measured] 13d: ok 0.75s
+  [2/4 measured] 14a: ok 0.14s
+  [2/4 measured] 14b: ok 0.05s
+  [2/4 measured] 14c: ok 0.33s
+  [2/4 measured] 15a: ok 0.12s
+  [2/4 measured] 15b: ok 0.02s
+  [2/4 measured] 15c: ok 0.39s
+  [2/4 measured] 15d: ok 0.22s
+  [2/4 measured] 16a: ok 0.09s
+  [2/4 measured] 16b: ok 6.95s
+  [2/4 measured] 16c: ok 0.67s
+  [2/4 measured] 16d: ok 0.56s
+  [2/4 measured] 17a: ok 5.51s
+  [2/4 measured] 17b: ok 3.56s
+  [2/4 measured] 17c: ok 3.77s
+  [2/4 measured] 17d: ok 3.63s
+  [2/4 measured] 17e: ok 5.29s
+  [2/4 measured] 17f: ok 4.50s
+  [2/4 measured] 18a: ok 1.57s
+  [2/4 measured] 18b: ok 0.09s
+  [2/4 measured] 18c: ok 1.94s
+  [2/4 measured] 19a: ok 0.10s
+  [2/4 measured] 19b: ok 0.06s
+  [2/4 measured] 19c: ok 0.15s
+  [2/4 measured] 19d: ok 5.83s
+  [2/4 measured] 20a: ok 1.29s
+  [2/4 measured] 20b: ok 1.02s
+  [2/4 measured] 20c: ok 0.60s
+  [2/4 measured] 21a: ok 0.02s
+  [2/4 measured] 21b: ok 0.02s
+  [2/4 measured] 21c: ok 0.02s
+  [2/4 measured] 22a: ok 0.19s
+  [2/4 measured] 22b: ok 0.11s
+  [2/4 measured] 22c: ok 0.85s
+  [2/4 measured] 22d: ok 0.47s
+  [2/4 measured] 23a: ok 0.08s
+  [2/4 measured] 23b: ok 0.04s
+  [2/4 measured] 23c: ok 0.13s
+  [2/4 measured] 24a: ok 0.35s
+  [2/4 measured] 24b: ok 0.04s
+  [2/4 measured] 25a: ok 1.54s
+  [2/4 measured] 25b: ok 0.01s
+  [2/4 measured] 25c: ok 3.89s
+  [2/4 measured] 26a: ok 0.62s
+  [2/4 measured] 26b: ok 0.12s
+  [2/4 measured] 26c: ok 0.68s
+  [2/4 measured] 27a: ok 0.05s
+  [2/4 measured] 27b: ok 0.05s
+  [2/4 measured] 27c: ok 0.05s
+  [2/4 measured] 28a: ok 0.35s
+  [2/4 measured] 28b: ok 0.62s
+  [2/4 measured] 28c: ok 0.17s
+  [2/4 measured] 29a: ok 0.06s
+  [2/4 measured] 29b: ok 0.05s
+  [2/4 measured] 29c: ok 0.13s
+  [2/4 measured] 30a: ok 0.62s
+  [2/4 measured] 30b: ok 0.19s
+  [2/4 measured] 30c: ok 1.89s
+  [2/4 measured] 31a: ok 3.35s
+  [2/4 measured] 31b: ok 0.20s
+  [2/4 measured] 31c: ok 5.13s
+  [2/4 measured] 32a: ok 0.00s
+  [2/4 measured] 32b: ok 0.04s
+  [2/4 measured] 33a: ok 0.04s
+  [2/4 measured] 33b: ok 0.09s
+  [2/4 measured] 33c: ok 0.05s
+  [3/4 measured] 1a: ok 0.03s
+  [3/4 measured] 1b: ok 0.03s
+  [3/4 measured] 1c: ok 0.03s
+  [3/4 measured] 1d: ok 0.02s
+  [3/4 measured] 2a: ok 0.21s
+  [3/4 measured] 2b: ok 0.21s
+  [3/4 measured] 2c: ok 0.09s
+  [3/4 measured] 2d: ok 0.30s
+  [3/4 measured] 3a: ok 0.09s
+  [3/4 measured] 3b: ok 0.06s
+  [3/4 measured] 3c: ok 0.19s
+  [3/4 measured] 4a: ok 0.05s
+  [3/4 measured] 4b: ok 0.03s
+  [3/4 measured] 4c: ok 0.06s
+  [3/4 measured] 5a: ok 0.06s
+  [3/4 measured] 5b: ok 0.05s
+  [3/4 measured] 5c: ok 0.08s
+  [3/4 measured] 6a: ok 0.01s
+  [3/4 measured] 6b: ok 0.08s
+  [3/4 measured] 6c: ok 0.00s
+  [3/4 measured] 6d: ok 2.78s
+  [3/4 measured] 6e: ok 0.01s
+  [3/4 measured] 6f: ok 2.87s
+  [3/4 measured] 7a: ok 0.56s
+  [3/4 measured] 7b: ok 0.17s
+  [3/4 measured] 7c: ok 0.76s
+  [3/4 measured] 8a: ok 0.49s
+  [3/4 measured] 8b: ok 0.01s
+  [3/4 measured] 8c: ok 1.40s
+  [3/4 measured] 8d: ok 0.50s
+  [3/4 measured] 9a: ok 0.10s
+  [3/4 measured] 9b: ok 0.54s
+  [3/4 measured] 9c: ok 0.13s
+  [3/4 measured] 9d: ok 1.75s
+  [3/4 measured] 10a: ok 0.18s
+  [3/4 measured] 10b: ok 0.10s
+  [3/4 measured] 10c: ok 2.48s
+  [3/4 measured] 11a: ok 0.01s
+  [3/4 measured] 11b: ok 0.01s
+  [3/4 measured] 11c: ok 0.04s
+  [3/4 measured] 11d: ok 0.03s
+  [3/4 measured] 12a: ok 0.09s
+  [3/4 measured] 12b: ok 0.03s
+  [3/4 measured] 12c: ok 0.32s
+  [3/4 measured] 13a: ok 0.45s
+  [3/4 measured] 13b: ok 0.24s
+  [3/4 measured] 13c: ok 0.01s
+  [3/4 measured] 13d: ok 0.74s
+  [3/4 measured] 14a: ok 0.15s
+  [3/4 measured] 14b: ok 0.05s
+  [3/4 measured] 14c: ok 0.36s
+  [3/4 measured] 15a: ok 0.12s
+  [3/4 measured] 15b: ok 0.02s
+  [3/4 measured] 15c: ok 0.42s
+  [3/4 measured] 15d: ok 0.20s
+  [3/4 measured] 16a: ok 0.08s
+  [3/4 measured] 16b: ok 7.76s
+  [3/4 measured] 16c: ok 0.71s
+  [3/4 measured] 16d: ok 0.57s
+  [3/4 measured] 17a: ok 5.42s
+  [3/4 measured] 17b: ok 3.72s
+  [3/4 measured] 17c: ok 3.89s
+  [3/4 measured] 17d: ok 3.61s
+  [3/4 measured] 17e: ok 5.27s
+  [3/4 measured] 17f: ok 4.50s
+  [3/4 measured] 18a: ok 1.51s
+  [3/4 measured] 18b: ok 0.10s
+  [3/4 measured] 18c: ok 1.91s
+  [3/4 measured] 19a: ok 0.11s
+  [3/4 measured] 19b: ok 0.06s
+  [3/4 measured] 19c: ok 0.15s
+  [3/4 measured] 19d: ok 5.79s
+  [3/4 measured] 20a: ok 1.43s
+  [3/4 measured] 20b: ok 1.03s
+  [3/4 measured] 20c: ok 0.61s
+  [3/4 measured] 21a: ok 0.02s
+  [3/4 measured] 21b: ok 0.02s
+  [3/4 measured] 21c: ok 0.02s
+  [3/4 measured] 22a: ok 0.21s
+  [3/4 measured] 22b: ok 0.12s
+  [3/4 measured] 22c: ok 0.89s
+  [3/4 measured] 22d: ok 0.46s
+  [3/4 measured] 23a: ok 0.08s
+  [3/4 measured] 23b: ok 0.05s
+  [3/4 measured] 23c: ok 0.12s
+  [3/4 measured] 24a: ok 0.31s
+  [3/4 measured] 24b: ok 0.04s
+  [3/4 measured] 25a: ok 1.50s
+  [3/4 measured] 25b: ok 0.01s
+  [3/4 measured] 25c: ok 4.06s
+  [3/4 measured] 26a: ok 0.60s
+  [3/4 measured] 26b: ok 0.10s
+  [3/4 measured] 26c: ok 0.62s
+  [3/4 measured] 27a: ok 0.05s
+  [3/4 measured] 27b: ok 0.05s
+  [3/4 measured] 27c: ok 0.05s
+  [3/4 measured] 28a: ok 0.34s
+  [3/4 measured] 28b: ok 0.60s
+  [3/4 measured] 28c: ok 0.16s
+  [3/4 measured] 29a: ok 0.06s
+  [3/4 measured] 29b: ok 0.05s
+  [3/4 measured] 29c: ok 0.13s
+  [3/4 measured] 30a: ok 0.75s
+  [3/4 measured] 30b: ok 0.17s
+  [3/4 measured] 30c: ok 1.56s
+  [3/4 measured] 31a: ok 2.96s
+  [3/4 measured] 31b: ok 0.16s
+  [3/4 measured] 31c: ok 4.37s
+  [3/4 measured] 32a: ok 0.00s
+  [3/4 measured] 32b: ok 0.04s
+  [3/4 measured] 33a: ok 0.04s
+  [3/4 measured] 33b: ok 0.08s
+  [3/4 measured] 33c: ok 0.04s
+  [4/4 measured] 1a: ok 0.03s
+  [4/4 measured] 1b: ok 0.02s
+  [4/4 measured] 1c: ok 0.03s
+  [4/4 measured] 1d: ok 0.02s
+  [4/4 measured] 2a: ok 0.21s
+  [4/4 measured] 2b: ok 0.19s
+  [4/4 measured] 2c: ok 0.08s
+  [4/4 measured] 2d: ok 0.29s
+  [4/4 measured] 3a: ok 0.09s
+  [4/4 measured] 3b: ok 0.05s
+  [4/4 measured] 3c: ok 0.15s
+  [4/4 measured] 4a: ok 0.05s
+  [4/4 measured] 4b: ok 0.03s
+  [4/4 measured] 4c: ok 0.06s
+  [4/4 measured] 5a: ok 0.05s
+  [4/4 measured] 5b: ok 0.05s
+  [4/4 measured] 5c: ok 0.07s
+  [4/4 measured] 6a: ok 0.01s
+  [4/4 measured] 6b: ok 0.07s
+  [4/4 measured] 6c: ok 0.00s
+  [4/4 measured] 6d: ok 2.45s
+  [4/4 measured] 6e: ok 0.01s
+  [4/4 measured] 6f: ok 2.41s
+  [4/4 measured] 7a: ok 0.51s
+  [4/4 measured] 7b: ok 0.17s
+  [4/4 measured] 7c: ok 0.64s
+  [4/4 measured] 8a: ok 0.47s
+  [4/4 measured] 8b: ok 0.01s
+  [4/4 measured] 8c: ok 1.31s
+  [4/4 measured] 8d: ok 0.46s
+  [4/4 measured] 9a: ok 0.09s
+  [4/4 measured] 9b: ok 0.49s
+  [4/4 measured] 9c: ok 0.13s
+  [4/4 measured] 9d: ok 1.59s
+  [4/4 measured] 10a: ok 0.16s
+  [4/4 measured] 10b: ok 0.09s
+  [4/4 measured] 10c: ok 2.31s
+  [4/4 measured] 11a: ok 0.01s
+  [4/4 measured] 11b: ok 0.01s
+  [4/4 measured] 11c: ok 0.04s
+  [4/4 measured] 11d: ok 0.03s
+  [4/4 measured] 12a: ok 0.08s
+  [4/4 measured] 12b: ok 0.03s
+  [4/4 measured] 12c: ok 0.28s
+  [4/4 measured] 13a: ok 0.44s
+  [4/4 measured] 13b: ok 0.23s
+  [4/4 measured] 13c: ok 0.01s
+  [4/4 measured] 13d: ok 0.71s
+  [4/4 measured] 14a: ok 0.13s
+  [4/4 measured] 14b: ok 0.05s
+  [4/4 measured] 14c: ok 0.30s
+  [4/4 measured] 15a: ok 0.12s
+  [4/4 measured] 15b: ok 0.01s
+  [4/4 measured] 15c: ok 0.36s
+  [4/4 measured] 15d: ok 0.20s
+  [4/4 measured] 16a: ok 0.08s
+  [4/4 measured] 16b: ok 6.89s
+  [4/4 measured] 16c: ok 0.66s
+  [4/4 measured] 16d: ok 0.54s
+  [4/4 measured] 17a: ok 4.99s
+  [4/4 measured] 17b: ok 3.11s
+  [4/4 measured] 17c: ok 3.21s
+  [4/4 measured] 17d: ok 3.17s
+  [4/4 measured] 17e: ok 4.92s
+  [4/4 measured] 17f: ok 4.04s
+  [4/4 measured] 18a: ok 1.38s
+  [4/4 measured] 18b: ok 0.08s
+  [4/4 measured] 18c: ok 1.82s
+  [4/4 measured] 19a: ok 0.10s
+  [4/4 measured] 19b: ok 0.06s
+  [4/4 measured] 19c: ok 0.14s
+  [4/4 measured] 19d: ok 5.41s
+  [4/4 measured] 20a: ok 1.19s
+  [4/4 measured] 20b: ok 0.89s
+  [4/4 measured] 20c: ok 0.52s
+  [4/4 measured] 21a: ok 0.02s
+  [4/4 measured] 21b: ok 0.02s
+  [4/4 measured] 21c: ok 0.02s
+  [4/4 measured] 22a: ok 0.20s
+  [4/4 measured] 22b: ok 0.12s
+  [4/4 measured] 22c: ok 0.84s
+  [4/4 measured] 22d: ok 0.43s
+  [4/4 measured] 23a: ok 0.08s
+  [4/4 measured] 23b: ok 0.04s
+  [4/4 measured] 23c: ok 0.11s
+  [4/4 measured] 24a: ok 0.29s
+  [4/4 measured] 24b: ok 0.04s
+  [4/4 measured] 25a: ok 1.38s
+  [4/4 measured] 25b: ok 0.01s
+  [4/4 measured] 25c: ok 3.82s
+  [4/4 measured] 26a: ok 0.61s
+  [4/4 measured] 26b: ok 0.10s
+  [4/4 measured] 26c: ok 0.58s
+  [4/4 measured] 27a: ok 0.04s
+  [4/4 measured] 27b: ok 0.05s
+  [4/4 measured] 27c: ok 0.05s
+  [4/4 measured] 28a: ok 0.32s
+  [4/4 measured] 28b: ok 0.56s
+  [4/4 measured] 28c: ok 0.16s
+  [4/4 measured] 29a: ok 0.06s
+  [4/4 measured] 29b: ok 0.05s
+  [4/4 measured] 29c: ok 0.13s
+  [4/4 measured] 30a: ok 0.62s
+  [4/4 measured] 30b: ok 0.17s
+  [4/4 measured] 30c: ok 1.51s
+  [4/4 measured] 31a: ok 2.96s
+  [4/4 measured] 31b: ok 0.16s
+  [4/4 measured] 31c: ok 4.44s
+  [4/4 measured] 32a: ok 0.00s
+  [4/4 measured] 32b: ok 0.04s
+  [4/4 measured] 33a: ok 0.04s
+  [4/4 measured] 33b: ok 0.09s
+  [4/4 measured] 33c: ok 0.04s
+{
+  "database": "job",
+  "label": "greedy-b50",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    88.013,
+    88.863,
+    81.231
+  ],
+  "repeat_spread_percent": 8.67,
+  "stable": false,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 85.978,
+  "p50_seconds": 0.1353,
+  "p95_seconds": 4.4391,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 1448419328
+}
+Warning: measured repeats differ by 8.67% of their median, above the 5% limit.
+Results: results/20261123-123246_job_greedy-b50
+=== job/feedback-b50
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  movie_keyword_keyword_id_idx: 0.5s, 0.032 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  cast_info_person_id_idx: 2.6s, 0.305 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  person_info_note_idx: 0.3s, 0.021 GB
+  cast_info_note_idx: 3.8s, 0.267 GB
+  movie_info_idx_info_idx: 0.2s, 0.013 GB
+  cast_info_person_role_id_idx: 3.0s, 0.286 GB
+Built 11 indexes in 12.2s, 1.148 GB
+  [1/4 warmup] 1a: ok 0.03s
+  [1/4 warmup] 1b: ok 0.02s
+  [1/4 warmup] 1c: ok 0.03s
+  [1/4 warmup] 1d: ok 0.02s
+  [1/4 warmup] 2a: ok 0.26s
+  [1/4 warmup] 2b: ok 0.23s
+  [1/4 warmup] 2c: ok 0.22s
+  [1/4 warmup] 2d: ok 0.32s
+  [1/4 warmup] 3a: ok 0.12s
+  [1/4 warmup] 3b: ok 0.07s
+  [1/4 warmup] 3c: ok 0.19s
+  [1/4 warmup] 4a: ok 0.07s
+  [1/4 warmup] 4b: ok 0.04s
+  [1/4 warmup] 4c: ok 0.07s
+  [1/4 warmup] 5a: ok 0.05s
+  [1/4 warmup] 5b: ok 0.05s
+  [1/4 warmup] 5c: ok 0.07s
+  [1/4 warmup] 6a: ok 0.08s
+  [1/4 warmup] 6b: ok 0.16s
+  [1/4 warmup] 6c: ok 0.08s
+  [1/4 warmup] 6d: ok 0.15s
+  [1/4 warmup] 6e: ok 0.08s
+  [1/4 warmup] 6f: ok 0.82s
+  [1/4 warmup] 7a: ok 0.01s
+  [1/4 warmup] 7b: ok 0.01s
+  [1/4 warmup] 7c: ok 0.64s
+  [1/4 warmup] 8a: ok 0.04s
+  [1/4 warmup] 8b: ok 0.04s
+  [1/4 warmup] 8c: ok 1.28s
+  [1/4 warmup] 8d: ok 0.93s
+  [1/4 warmup] 9a: ok 0.10s
+  [1/4 warmup] 9b: ok 0.10s
+  [1/4 warmup] 9c: ok 0.16s
+  [1/4 warmup] 9d: ok 0.50s
+  [1/4 warmup] 10a: ok 0.42s
+  [1/4 warmup] 10b: ok 0.40s
+  [1/4 warmup] 10c: ok 0.78s
+  [1/4 warmup] 11a: ok 1.34s
+  [1/4 warmup] 11b: ok 0.05s
+  [1/4 warmup] 11c: ok 0.07s
+  [1/4 warmup] 11d: ok 0.07s
+  [1/4 warmup] 12a: ok 0.09s
+  [1/4 warmup] 12b: ok 0.03s
+  [1/4 warmup] 12c: ok 0.29s
+  [1/4 warmup] 13a: ok 0.51s
+  [1/4 warmup] 13b: ok 0.24s
+  [1/4 warmup] 13c: ok 0.23s
+  [1/4 warmup] 13d: ok 0.73s
+  [1/4 warmup] 14a: ok 0.20s
+  [1/4 warmup] 14b: ok 0.08s
+  [1/4 warmup] 14c: ok 0.34s
+  [1/4 warmup] 15a: ok 0.17s
+  [1/4 warmup] 15b: ok 0.11s
+  [1/4 warmup] 15c: ok 0.55s
+  [1/4 warmup] 15d: ok 0.58s
+  [1/4 warmup] 16a: ok 0.48s
+  [1/4 warmup] 16b: ok 1.96s
+  [1/4 warmup] 16c: ok 0.66s
+  [1/4 warmup] 16d: ok 0.64s
+  [1/4 warmup] 17a: ok 1.07s
+  [1/4 warmup] 17b: ok 0.78s
+  [1/4 warmup] 17c: ok 0.28s
+  [1/4 warmup] 17d: ok 0.80s
+  [1/4 warmup] 17e: ok 1.40s
+  [1/4 warmup] 17f: ok 1.11s
+  [1/4 warmup] 18a: ok 0.12s
+  [1/4 warmup] 18b: ok 0.10s
+  [1/4 warmup] 18c: ok 0.60s
+  [1/4 warmup] 19a: ok 0.10s
+  [1/4 warmup] 19b: ok 0.10s
+  [1/4 warmup] 19c: ok 0.14s
+  [1/4 warmup] 19d: ok 1.28s
+  [1/4 warmup] 20a: ok 0.21s
+  [1/4 warmup] 20b: ok 0.11s
+  [1/4 warmup] 20c: ok 0.51s
+  [1/4 warmup] 21a: ok 1.35s
+  [1/4 warmup] 21b: ok 0.24s
+  [1/4 warmup] 21c: ok 0.03s
+  [1/4 warmup] 22a: ok 0.25s
+  [1/4 warmup] 22b: ok 0.18s
+  [1/4 warmup] 22c: ok 0.83s
+  [1/4 warmup] 22d: ok 0.44s
+  [1/4 warmup] 23a: ok 0.15s
+  [1/4 warmup] 23b: ok 0.05s
+  [1/4 warmup] 23c: ok 0.19s
+  [1/4 warmup] 24a: ok 0.17s
+  [1/4 warmup] 24b: ok 0.19s
+  [1/4 warmup] 25a: ok 0.31s
+  [1/4 warmup] 25b: ok 0.18s
+  [1/4 warmup] 25c: ok 0.38s
+  [1/4 warmup] 26a: ok 0.54s
+  [1/4 warmup] 26b: ok 0.40s
+  [1/4 warmup] 26c: ok 0.67s
+  [1/4 warmup] 27a: ok 0.05s
+  [1/4 warmup] 27b: ok 0.05s
+  [1/4 warmup] 27c: ok 0.05s
+  [1/4 warmup] 28a: ok 0.45s
+  [1/4 warmup] 28b: ok 0.15s
+  [1/4 warmup] 28c: ok 0.85s
+  [1/4 warmup] 29a: ok 0.29s
+  [1/4 warmup] 29b: ok 0.17s
+  [1/4 warmup] 29c: ok 0.39s
+  [1/4 warmup] 30a: ok 1.27s
+  [1/4 warmup] 30b: ok 0.39s
+  [1/4 warmup] 30c: ok 0.64s
+  [1/4 warmup] 31a: ok 0.42s
+  [1/4 warmup] 31b: ok 0.23s
+  [1/4 warmup] 31c: ok 0.73s
+  [1/4 warmup] 32a: ok 0.01s
+  [1/4 warmup] 32b: ok 0.06s
+  [1/4 warmup] 33a: ok 0.04s
+  [1/4 warmup] 33b: ok 0.03s
+  [1/4 warmup] 33c: ok 0.04s
+  [2/4 measured] 1a: ok 0.03s
+  [2/4 measured] 1b: ok 0.03s
+  [2/4 measured] 1c: ok 0.03s
+  [2/4 measured] 1d: ok 0.03s
+  [2/4 measured] 2a: ok 0.26s
+  [2/4 measured] 2b: ok 0.25s
+  [2/4 measured] 2c: ok 0.24s
+  [2/4 measured] 2d: ok 0.31s
+  [2/4 measured] 3a: ok 0.11s
+  [2/4 measured] 3b: ok 0.07s
+  [2/4 measured] 3c: ok 0.18s
+  [2/4 measured] 4a: ok 0.06s
+  [2/4 measured] 4b: ok 0.05s
+  [2/4 measured] 4c: ok 0.08s
+  [2/4 measured] 5a: ok 0.05s
+  [2/4 measured] 5b: ok 0.05s
+  [2/4 measured] 5c: ok 0.07s
+  [2/4 measured] 6a: ok 0.08s
+  [2/4 measured] 6b: ok 0.15s
+  [2/4 measured] 6c: ok 0.08s
+  [2/4 measured] 6d: ok 0.17s
+  [2/4 measured] 6e: ok 0.08s
+  [2/4 measured] 6f: ok 0.85s
+  [2/4 measured] 7a: ok 0.01s
+  [2/4 measured] 7b: ok 0.01s
+  [2/4 measured] 7c: ok 0.67s
+  [2/4 measured] 8a: ok 0.04s
+  [2/4 measured] 8b: ok 0.03s
+  [2/4 measured] 8c: ok 1.26s
+  [2/4 measured] 8d: ok 0.91s
+  [2/4 measured] 9a: ok 0.10s
+  [2/4 measured] 9b: ok 0.10s
+  [2/4 measured] 9c: ok 0.16s
+  [2/4 measured] 9d: ok 0.51s
+  [2/4 measured] 10a: ok 0.42s
+  [2/4 measured] 10b: ok 0.40s
+  [2/4 measured] 10c: ok 0.81s
+  [2/4 measured] 11a: ok 1.35s
+  [2/4 measured] 11b: ok 0.05s
+  [2/4 measured] 11c: ok 0.07s
+  [2/4 measured] 11d: ok 0.07s
+  [2/4 measured] 12a: ok 0.08s
+  [2/4 measured] 12b: ok 0.03s
+  [2/4 measured] 12c: ok 0.32s
+  [2/4 measured] 13a: ok 0.59s
+  [2/4 measured] 13b: ok 0.24s
+  [2/4 measured] 13c: ok 0.23s
+  [2/4 measured] 13d: ok 0.71s
+  [2/4 measured] 14a: ok 0.18s
+  [2/4 measured] 14b: ok 0.08s
+  [2/4 measured] 14c: ok 0.34s
+  [2/4 measured] 15a: ok 0.16s
+  [2/4 measured] 15b: ok 0.11s
+  [2/4 measured] 15c: ok 0.52s
+  [2/4 measured] 15d: ok 0.58s
+  [2/4 measured] 16a: ok 0.48s
+  [2/4 measured] 16b: ok 1.84s
+  [2/4 measured] 16c: ok 0.64s
+  [2/4 measured] 16d: ok 0.65s
+  [2/4 measured] 17a: ok 1.07s
+  [2/4 measured] 17b: ok 0.78s
+  [2/4 measured] 17c: ok 0.28s
+  [2/4 measured] 17d: ok 0.77s
+  [2/4 measured] 17e: ok 1.34s
+  [2/4 measured] 17f: ok 1.12s
+  [2/4 measured] 18a: ok 0.12s
+  [2/4 measured] 18b: ok 0.10s
+  [2/4 measured] 18c: ok 0.57s
+  [2/4 measured] 19a: ok 0.10s
+  [2/4 measured] 19b: ok 0.10s
+  [2/4 measured] 19c: ok 0.14s
+  [2/4 measured] 19d: ok 1.29s
+  [2/4 measured] 20a: ok 0.20s
+  [2/4 measured] 20b: ok 0.11s
+  [2/4 measured] 20c: ok 0.51s
+  [2/4 measured] 21a: ok 1.34s
+  [2/4 measured] 21b: ok 0.23s
+  [2/4 measured] 21c: ok 0.03s
+  [2/4 measured] 22a: ok 0.24s
+  [2/4 measured] 22b: ok 0.16s
+  [2/4 measured] 22c: ok 0.83s
+  [2/4 measured] 22d: ok 0.43s
+  [2/4 measured] 23a: ok 0.15s
+  [2/4 measured] 23b: ok 0.05s
+  [2/4 measured] 23c: ok 0.18s
+  [2/4 measured] 24a: ok 0.17s
+  [2/4 measured] 24b: ok 0.20s
+  [2/4 measured] 25a: ok 0.32s
+  [2/4 measured] 25b: ok 0.18s
+  [2/4 measured] 25c: ok 0.37s
+  [2/4 measured] 26a: ok 0.54s
+  [2/4 measured] 26b: ok 0.41s
+  [2/4 measured] 26c: ok 0.67s
+  [2/4 measured] 27a: ok 0.05s
+  [2/4 measured] 27b: ok 0.05s
+  [2/4 measured] 27c: ok 0.04s
+  [2/4 measured] 28a: ok 0.44s
+  [2/4 measured] 28b: ok 0.15s
+  [2/4 measured] 28c: ok 0.85s
+  [2/4 measured] 29a: ok 0.29s
+  [2/4 measured] 29b: ok 0.17s
+  [2/4 measured] 29c: ok 0.40s
+  [2/4 measured] 30a: ok 1.22s
+  [2/4 measured] 30b: ok 0.39s
+  [2/4 measured] 30c: ok 0.63s
+  [2/4 measured] 31a: ok 0.42s
+  [2/4 measured] 31b: ok 0.21s
+  [2/4 measured] 31c: ok 0.72s
+  [2/4 measured] 32a: ok 0.01s
+  [2/4 measured] 32b: ok 0.06s
+  [2/4 measured] 33a: ok 0.04s
+  [2/4 measured] 33b: ok 0.03s
+  [2/4 measured] 33c: ok 0.04s
+  [3/4 measured] 1a: ok 0.03s
+  [3/4 measured] 1b: ok 0.02s
+  [3/4 measured] 1c: ok 0.03s
+  [3/4 measured] 1d: ok 0.02s
+  [3/4 measured] 2a: ok 0.24s
+  [3/4 measured] 2b: ok 0.23s
+  [3/4 measured] 2c: ok 0.23s
+  [3/4 measured] 2d: ok 0.30s
+  [3/4 measured] 3a: ok 0.12s
+  [3/4 measured] 3b: ok 0.08s
+  [3/4 measured] 3c: ok 0.18s
+  [3/4 measured] 4a: ok 0.07s
+  [3/4 measured] 4b: ok 0.04s
+  [3/4 measured] 4c: ok 0.07s
+  [3/4 measured] 5a: ok 0.05s
+  [3/4 measured] 5b: ok 0.05s
+  [3/4 measured] 5c: ok 0.07s
+  [3/4 measured] 6a: ok 0.08s
+  [3/4 measured] 6b: ok 0.15s
+  [3/4 measured] 6c: ok 0.08s
+  [3/4 measured] 6d: ok 0.15s
+  [3/4 measured] 6e: ok 0.08s
+  [3/4 measured] 6f: ok 0.82s
+  [3/4 measured] 7a: ok 0.01s
+  [3/4 measured] 7b: ok 0.01s
+  [3/4 measured] 7c: ok 0.62s
+  [3/4 measured] 8a: ok 0.04s
+  [3/4 measured] 8b: ok 0.04s
+  [3/4 measured] 8c: ok 1.24s
+  [3/4 measured] 8d: ok 0.89s
+  [3/4 measured] 9a: ok 0.10s
+  [3/4 measured] 9b: ok 0.09s
+  [3/4 measured] 9c: ok 0.16s
+  [3/4 measured] 9d: ok 0.59s
+  [3/4 measured] 10a: ok 0.43s
+  [3/4 measured] 10b: ok 0.40s
+  [3/4 measured] 10c: ok 0.84s
+  [3/4 measured] 11a: ok 1.37s
+  [3/4 measured] 11b: ok 0.06s
+  [3/4 measured] 11c: ok 0.08s
+  [3/4 measured] 11d: ok 0.07s
+  [3/4 measured] 12a: ok 0.08s
+  [3/4 measured] 12b: ok 0.03s
+  [3/4 measured] 12c: ok 0.29s
+  [3/4 measured] 13a: ok 0.50s
+  [3/4 measured] 13b: ok 0.23s
+  [3/4 measured] 13c: ok 0.22s
+  [3/4 measured] 13d: ok 0.71s
+  [3/4 measured] 14a: ok 0.18s
+  [3/4 measured] 14b: ok 0.08s
+  [3/4 measured] 14c: ok 0.31s
+  [3/4 measured] 15a: ok 0.16s
+  [3/4 measured] 15b: ok 0.11s
+  [3/4 measured] 15c: ok 0.54s
+  [3/4 measured] 15d: ok 0.56s
+  [3/4 measured] 16a: ok 0.48s
+  [3/4 measured] 16b: ok 2.06s
+  [3/4 measured] 16c: ok 0.66s
+  [3/4 measured] 16d: ok 0.64s
+  [3/4 measured] 17a: ok 1.14s
+  [3/4 measured] 17b: ok 0.78s
+  [3/4 measured] 17c: ok 0.28s
+  [3/4 measured] 17d: ok 0.77s
+  [3/4 measured] 17e: ok 1.41s
+  [3/4 measured] 17f: ok 1.22s
+  [3/4 measured] 18a: ok 0.13s
+  [3/4 measured] 18b: ok 0.11s
+  [3/4 measured] 18c: ok 0.65s
+  [3/4 measured] 19a: ok 0.11s
+  [3/4 measured] 19b: ok 0.10s
+  [3/4 measured] 19c: ok 0.14s
+  [3/4 measured] 19d: ok 1.40s
+  [3/4 measured] 20a: ok 0.21s
+  [3/4 measured] 20b: ok 0.14s
+  [3/4 measured] 20c: ok 0.54s
+  [3/4 measured] 21a: ok 1.37s
+  [3/4 measured] 21b: ok 0.24s
+  [3/4 measured] 21c: ok 0.03s
+  [3/4 measured] 22a: ok 0.27s
+  [3/4 measured] 22b: ok 0.18s
+  [3/4 measured] 22c: ok 0.87s
+  [3/4 measured] 22d: ok 0.44s
+  [3/4 measured] 23a: ok 0.14s
+  [3/4 measured] 23b: ok 0.05s
+  [3/4 measured] 23c: ok 0.19s
+  [3/4 measured] 24a: ok 0.17s
+  [3/4 measured] 24b: ok 0.21s
+  [3/4 measured] 25a: ok 0.32s
+  [3/4 measured] 25b: ok 0.18s
+  [3/4 measured] 25c: ok 0.38s
+  [3/4 measured] 26a: ok 0.54s
+  [3/4 measured] 26b: ok 0.40s
+  [3/4 measured] 26c: ok 0.68s
+  [3/4 measured] 27a: ok 0.05s
+  [3/4 measured] 27b: ok 0.06s
+  [3/4 measured] 27c: ok 0.05s
+  [3/4 measured] 28a: ok 0.46s
+  [3/4 measured] 28b: ok 0.16s
+  [3/4 measured] 28c: ok 0.87s
+  [3/4 measured] 29a: ok 0.31s
+  [3/4 measured] 29b: ok 0.18s
+  [3/4 measured] 29c: ok 0.44s
+  [3/4 measured] 30a: ok 1.16s
+  [3/4 measured] 30b: ok 0.44s
+  [3/4 measured] 30c: ok 0.74s
+  [3/4 measured] 31a: ok 0.45s
+  [3/4 measured] 31b: ok 0.24s
+  [3/4 measured] 31c: ok 0.82s
+  [3/4 measured] 32a: ok 0.01s
+  [3/4 measured] 32b: ok 0.07s
+  [3/4 measured] 33a: ok 0.04s
+  [3/4 measured] 33b: ok 0.04s
+  [3/4 measured] 33c: ok 0.04s
+  [4/4 measured] 1a: ok 0.03s
+  [4/4 measured] 1b: ok 0.02s
+  [4/4 measured] 1c: ok 0.03s
+  [4/4 measured] 1d: ok 0.03s
+  [4/4 measured] 2a: ok 0.28s
+  [4/4 measured] 2b: ok 0.25s
+  [4/4 measured] 2c: ok 0.25s
+  [4/4 measured] 2d: ok 0.36s
+  [4/4 measured] 3a: ok 0.12s
+  [4/4 measured] 3b: ok 0.09s
+  [4/4 measured] 3c: ok 0.21s
+  [4/4 measured] 4a: ok 0.07s
+  [4/4 measured] 4b: ok 0.05s
+  [4/4 measured] 4c: ok 0.07s
+  [4/4 measured] 5a: ok 0.06s
+  [4/4 measured] 5b: ok 0.05s
+  [4/4 measured] 5c: ok 0.08s
+  [4/4 measured] 6a: ok 0.09s
+  [4/4 measured] 6b: ok 0.17s
+  [4/4 measured] 6c: ok 0.09s
+  [4/4 measured] 6d: ok 0.16s
+  [4/4 measured] 6e: ok 0.09s
+  [4/4 measured] 6f: ok 0.91s
+  [4/4 measured] 7a: ok 0.01s
+  [4/4 measured] 7b: ok 0.01s
+  [4/4 measured] 7c: ok 0.73s
+  [4/4 measured] 8a: ok 0.05s
+  [4/4 measured] 8b: ok 0.04s
+  [4/4 measured] 8c: ok 1.41s
+  [4/4 measured] 8d: ok 1.00s
+  [4/4 measured] 9a: ok 0.10s
+  [4/4 measured] 9b: ok 0.10s
+  [4/4 measured] 9c: ok 0.17s
+  [4/4 measured] 9d: ok 0.60s
+  [4/4 measured] 10a: ok 0.44s
+  [4/4 measured] 10b: ok 0.42s
+  [4/4 measured] 10c: ok 0.87s
+  [4/4 measured] 11a: ok 1.40s
+  [4/4 measured] 11b: ok 0.06s
+  [4/4 measured] 11c: ok 0.08s
+  [4/4 measured] 11d: ok 0.07s
+  [4/4 measured] 12a: ok 0.09s
+  [4/4 measured] 12b: ok 0.03s
+  [4/4 measured] 12c: ok 0.31s
+  [4/4 measured] 13a: ok 0.56s
+  [4/4 measured] 13b: ok 0.26s
+  [4/4 measured] 13c: ok 0.24s
+  [4/4 measured] 13d: ok 0.76s
+  [4/4 measured] 14a: ok 0.21s
+  [4/4 measured] 14b: ok 0.09s
+  [4/4 measured] 14c: ok 0.34s
+  [4/4 measured] 15a: ok 0.17s
+  [4/4 measured] 15b: ok 0.12s
+  [4/4 measured] 15c: ok 0.59s
+  [4/4 measured] 15d: ok 0.63s
+  [4/4 measured] 16a: ok 0.50s
+  [4/4 measured] 16b: ok 2.19s
+  [4/4 measured] 16c: ok 0.69s
+  [4/4 measured] 16d: ok 0.67s
+  [4/4 measured] 17a: ok 1.23s
+  [4/4 measured] 17b: ok 0.89s
+  [4/4 measured] 17c: ok 0.31s
+  [4/4 measured] 17d: ok 0.92s
+  [4/4 measured] 17e: ok 1.74s
+  [4/4 measured] 17f: ok 1.44s
+  [4/4 measured] 18a: ok 0.14s
+  [4/4 measured] 18b: ok 0.12s
+  [4/4 measured] 18c: ok 0.72s
+  [4/4 measured] 19a: ok 0.11s
+  [4/4 measured] 19b: ok 0.11s
+  [4/4 measured] 19c: ok 0.16s
+  [4/4 measured] 19d: ok 1.65s
+  [4/4 measured] 20a: ok 0.22s
+  [4/4 measured] 20b: ok 0.15s
+  [4/4 measured] 20c: ok 0.55s
+  [4/4 measured] 21a: ok 1.39s
+  [4/4 measured] 21b: ok 0.24s
+  [4/4 measured] 21c: ok 0.03s
+  [4/4 measured] 22a: ok 0.26s
+  [4/4 measured] 22b: ok 0.19s
+  [4/4 measured] 22c: ok 0.90s
+  [4/4 measured] 22d: ok 0.47s
+  [4/4 measured] 23a: ok 0.15s
+  [4/4 measured] 23b: ok 0.05s
+  [4/4 measured] 23c: ok 0.20s
+  [4/4 measured] 24a: ok 0.17s
+  [4/4 measured] 24b: ok 0.20s
+  [4/4 measured] 25a: ok 0.34s
+  [4/4 measured] 25b: ok 0.19s
+  [4/4 measured] 25c: ok 0.39s
+  [4/4 measured] 26a: ok 0.56s
+  [4/4 measured] 26b: ok 0.43s
+  [4/4 measured] 26c: ok 0.75s
+  [4/4 measured] 27a: ok 0.05s
+  [4/4 measured] 27b: ok 0.05s
+  [4/4 measured] 27c: ok 0.05s
+  [4/4 measured] 28a: ok 0.49s
+  [4/4 measured] 28b: ok 0.17s
+  [4/4 measured] 28c: ok 0.88s
+  [4/4 measured] 29a: ok 0.34s
+  [4/4 measured] 29b: ok 0.19s
+  [4/4 measured] 29c: ok 0.43s
+  [4/4 measured] 30a: ok 1.16s
+  [4/4 measured] 30b: ok 0.41s
+  [4/4 measured] 30c: ok 0.65s
+  [4/4 measured] 31a: ok 0.45s
+  [4/4 measured] 31b: ok 0.25s
+  [4/4 measured] 31c: ok 0.78s
+  [4/4 measured] 32a: ok 0.01s
+  [4/4 measured] 32b: ok 0.07s
+  [4/4 measured] 33a: ok 0.04s
+  [4/4 measured] 33b: ok 0.04s
+  [4/4 measured] 33c: ok 0.04s
+{
+  "database": "job",
+  "label": "feedback-b50",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    39.384,
+    40.449,
+    43.392
+  ],
+  "repeat_spread_percent": 9.91,
+  "stable": false,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 40.67,
+  "p50_seconds": 0.1934,
+  "p95_seconds": 1.2572,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 1232330752
+}
+Warning: measured repeats differ by 9.91% of their median, above the 5% limit.
+Results: results/20261123-123842_job_feedback-b50
+=== job/maintenance
+  [1/3] insert 0.73s, delete 0.02s, vacuum 0.57s
+  [2/3] insert 0.18s, delete 0.02s, vacuum 0.44s
+  [3/3] insert 0.17s, delete 0.01s, vacuum 0.44s
+{
+  "database": "job_maint",
+  "label": "baseline",
+  "sampled_keys": 59922,
+  "added_index_bytes": 0,
+  "median_insert_seconds": 0.175,
+  "median_delete_seconds": 0.015,
+  "median_vacuum_seconds": 0.444
+}
+Results: results/20261123-124136_job_maint_refresh_baseline
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.5s, 0.142 GB
+  keyword_keyword_id_idx: 0.0s, 0.005 GB
+  movie_keyword_keyword_id_movie_id_idx: 0.7s, 0.095 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  complete_cast_movie_id_status_id_idx: 0.0s, 0.003 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.3s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+Built 9 indexes in 3.2s, 0.358 GB
+  [1/3] insert 0.47s, delete 0.02s, vacuum 0.54s
+  [2/3] insert 0.21s, delete 0.02s, vacuum 0.53s
+  [3/3] insert 0.22s, delete 0.02s, vacuum 0.52s
+{
+  "database": "job_maint",
+  "label": "greedy-b10",
+  "sampled_keys": 59922,
+  "added_index_bytes": 384606208,
+  "median_insert_seconds": 0.223,
+  "median_delete_seconds": 0.015,
+  "median_vacuum_seconds": 0.529
+}
+Results: results/20261123-124143_job_maint_refresh_greedy-b10
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.3s, 0.142 GB
+  complete_cast_movie_id_idx: 0.0s, 0.003 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.3s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+Built 7 indexes in 2.1s, 0.258 GB
+  [1/3] insert 0.39s, delete 0.02s, vacuum 0.57s
+  [2/3] insert 0.23s, delete 0.02s, vacuum 0.55s
+  [3/3] insert 0.22s, delete 0.02s, vacuum 0.51s
+{
+  "database": "job_maint",
+  "label": "feedback-b10",
+  "sampled_keys": 59922,
+  "added_index_bytes": 277479424,
+  "median_insert_seconds": 0.229,
+  "median_delete_seconds": 0.016,
+  "median_vacuum_seconds": 0.548
+}
+Results: results/20261123-124148_job_maint_refresh_feedback-b10
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.3s, 0.142 GB
+  keyword_keyword_id_idx: 0.0s, 0.005 GB
+  movie_keyword_keyword_id_movie_id_idx: 0.7s, 0.095 GB
+  cast_info_movie_id_idx: 3.6s, 0.279 GB
+  movie_link_movie_id_idx: 0.0s, 0.000 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  complete_cast_movie_id_status_id_idx: 0.0s, 0.003 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.2s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  movie_keyword_movie_id_idx: 0.4s, 0.039 GB
+  company_name_country_code_id_idx: 0.1s, 0.007 GB
+  title_title_idx: 0.5s, 0.066 GB
+  company_name_name_idx: 0.1s, 0.008 GB
+  movie_info_idx_info_idx: 0.3s, 0.013 GB
+Built 16 indexes in 7.6s, 0.770 GB
+  [1/3] insert 0.87s, delete 0.02s, vacuum 0.53s
+  [2/3] insert 0.27s, delete 0.01s, vacuum 0.55s
+  [3/3] insert 0.30s, delete 0.02s, vacuum 0.55s
+{
+  "database": "job_maint",
+  "label": "greedy-b25",
+  "sampled_keys": 59922,
+  "added_index_bytes": 827195392,
+  "median_insert_seconds": 0.298,
+  "median_delete_seconds": 0.015,
+  "median_vacuum_seconds": 0.548
+}
+Results: results/20261123-124200_job_maint_refresh_greedy-b25
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  movie_keyword_keyword_id_idx: 0.5s, 0.032 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  cast_info_person_id_idx: 2.6s, 0.305 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  movie_keyword_movie_id_idx: 0.4s, 0.039 GB
+  person_info_note_idx: 0.3s, 0.021 GB
+  movie_companies_company_id_idx: 0.3s, 0.021 GB
+  title_title_idx: 0.4s, 0.066 GB
+  cast_info_person_role_id_idx: 2.7s, 0.286 GB
+  person_info_person_id_idx: 0.3s, 0.031 GB
+Built 13 indexes in 9.2s, 1.025 GB
+  [1/3] insert 0.84s, delete 0.01s, vacuum 0.54s
+  [2/3] insert 0.29s, delete 0.02s, vacuum 0.55s
+  [3/3] insert 0.30s, delete 0.02s, vacuum 0.53s
+{
+  "database": "job_maint",
+  "label": "feedback-b25",
+  "sampled_keys": 59922,
+  "added_index_bytes": 1100677120,
+  "median_insert_seconds": 0.296,
+  "median_delete_seconds": 0.015,
+  "median_vacuum_seconds": 0.537
+}
+Results: results/20261123-124213_job_maint_refresh_feedback-b25
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.2s, 0.142 GB
+  keyword_keyword_id_idx: 0.0s, 0.005 GB
+  movie_keyword_keyword_id_movie_id_idx: 0.7s, 0.095 GB
+  cast_info_movie_id_idx: 3.5s, 0.279 GB
+  movie_link_movie_id_idx: 0.0s, 0.000 GB
+  aka_name_person_id_name_idx: 0.1s, 0.034 GB
+  complete_cast_movie_id_status_id_idx: 0.0s, 0.003 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  person_info_person_id_idx: 0.3s, 0.031 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  movie_keyword_movie_id_idx: 0.4s, 0.039 GB
+  company_name_country_code_id_idx: 0.1s, 0.007 GB
+  cast_info_role_id_idx: 2.1s, 0.234 GB
+  title_title_idx: 0.4s, 0.066 GB
+  movie_companies_company_id_idx: 0.3s, 0.021 GB
+  company_name_name_idx: 0.0s, 0.008 GB
+  movie_info_idx_info_idx: 0.3s, 0.013 GB
+  cast_info_person_id_idx: 2.7s, 0.305 GB
+Built 19 indexes in 12.6s, 1.349 GB
+  [1/3] insert 1.11s, delete 0.02s, vacuum 0.58s
+  [2/3] insert 0.37s, delete 0.02s, vacuum 0.56s
+  [3/3] insert 0.37s, delete 0.02s, vacuum 0.57s
+{
+  "database": "job_maint",
+  "label": "greedy-b50",
+  "sampled_keys": 59922,
+  "added_index_bytes": 1448419328,
+  "median_insert_seconds": 0.372,
+  "median_delete_seconds": 0.016,
+  "median_vacuum_seconds": 0.566
+}
+Results: results/20261123-124230_job_maint_refresh_greedy-b50
+  movie_companies_movie_id_idx: 0.3s, 0.039 GB
+  movie_info_movie_id_idx: 1.3s, 0.142 GB
+  movie_keyword_keyword_id_idx: 0.5s, 0.032 GB
+  aka_name_person_id_idx: 0.1s, 0.016 GB
+  movie_info_idx_movie_id_idx: 0.1s, 0.021 GB
+  cast_info_person_id_idx: 2.6s, 0.305 GB
+  aka_title_movie_id_idx: 0.1s, 0.006 GB
+  person_info_note_idx: 0.3s, 0.021 GB
+  cast_info_note_idx: 3.8s, 0.267 GB
+  movie_info_idx_info_idx: 0.3s, 0.013 GB
+  cast_info_person_role_id_idx: 2.7s, 0.286 GB
+Built 11 indexes in 12.0s, 1.148 GB
+  [1/3] insert 0.84s, delete 0.01s, vacuum 0.54s
+  [2/3] insert 0.36s, delete 0.02s, vacuum 0.59s
+  [3/3] insert 0.35s, delete 0.02s, vacuum 0.55s
+{
+  "database": "job_maint",
+  "label": "feedback-b50",
+  "sampled_keys": 59922,
+  "added_index_bytes": 1232330752,
+  "median_insert_seconds": 0.357,
+  "median_delete_seconds": 0.015,
+  "median_vacuum_seconds": 0.545
+}
+Results: results/20261123-124247_job_maint_refresh_feedback-b50
+=== tpch_sf10/greedy-b25
+  lineitem_l_partkey_l_suppkey_idx: 10.3s, 0.567 GB
+  partsupp_ps_suppkey_idx: 1.0s, 0.051 GB
+  orders_o_custkey_idx: 2.7s, 0.117 GB
+  lineitem_l_suppkey_idx: 8.2s, 0.397 GB
+  orders_o_orderdate_idx: 1.8s, 0.098 GB
+Built 5 indexes in 24.0s, 1.230 GB
+  [1/4 warmup] q01: ok 5.70s
+  [1/4 warmup] q02: ok 2.00s
+  [1/4 warmup] q03: ok 2.81s
+  [1/4 warmup] q04: ok 2.93s
+  [1/4 warmup] q05: ok 2.91s
+  [1/4 warmup] q06: ok 1.48s
+  [1/4 warmup] q07: ok 7.99s
+  [1/4 warmup] q08: ok 2.77s
+  [1/4 warmup] q09: ok 7.02s
+  [1/4 warmup] q10: ok 2.39s
+  [1/4 warmup] q11: ok 1.49s
+  [1/4 warmup] q12: ok 1.87s
+  [1/4 warmup] q13: ok 12.31s
+  [1/4 warmup] q14: ok 1.32s
+  [1/4 warmup] q15: ok 1.53s
+  [1/4 warmup] q16: ok 0.90s
+  [1/4 warmup] q17: ok 6.00s
+  [1/4 warmup] q18: ok 20.31s
+  [1/4 warmup] q19: ok 0.50s
+  [1/4 warmup] q20: ok 11.74s
+  [1/4 warmup] q21: ok 3.65s
+  [1/4 warmup] q22: ok 0.24s
+  [2/4 measured] q01: ok 5.61s
+  [2/4 measured] q02: ok 2.49s
+  [2/4 measured] q03: ok 2.25s
+  [2/4 measured] q04: ok 1.38s
+  [2/4 measured] q05: ok 2.24s
+  [2/4 measured] q06: ok 1.26s
+  [2/4 measured] q07: ok 7.66s
+  [2/4 measured] q08: ok 2.04s
+  [2/4 measured] q09: ok 6.56s
+  [2/4 measured] q10: ok 2.38s
+  [2/4 measured] q11: ok 1.18s
+  [2/4 measured] q12: ok 1.92s
+  [2/4 measured] q13: ok 12.61s
+  [2/4 measured] q14: ok 1.45s
+  [2/4 measured] q15: ok 1.86s
+  [2/4 measured] q16: ok 1.05s
+  [2/4 measured] q17: ok 6.96s
+  [2/4 measured] q18: ok 20.84s
+  [2/4 measured] q19: ok 0.86s
+  [2/4 measured] q20: ok 18.30s
+  [2/4 measured] q21: ok 4.50s
+  [2/4 measured] q22: ok 0.25s
+  [3/4 measured] q01: ok 5.90s
+  [3/4 measured] q02: ok 2.67s
+  [3/4 measured] q03: ok 2.39s
+  [3/4 measured] q04: ok 1.44s
+  [3/4 measured] q05: ok 2.39s
+  [3/4 measured] q06: ok 1.36s
+  [3/4 measured] q07: ok 7.97s
+  [3/4 measured] q08: ok 2.45s
+  [3/4 measured] q09: ok 6.84s
+  [3/4 measured] q10: ok 2.36s
+  [3/4 measured] q11: ok 1.41s
+  [3/4 measured] q12: ok 1.93s
+  [3/4 measured] q13: ok 12.92s
+  [3/4 measured] q14: ok 1.38s
+  [3/4 measured] q15: ok 1.62s
+  [3/4 measured] q16: ok 0.94s
+  [3/4 measured] q17: ok 6.72s
+  [3/4 measured] q18: ok 19.46s
+  [3/4 measured] q19: ok 0.48s
+  [3/4 measured] q20: ok 12.82s
+  [3/4 measured] q21: ok 3.79s
+  [3/4 measured] q22: ok 0.23s
+  [4/4 measured] q01: ok 5.67s
+  [4/4 measured] q02: ok 2.43s
+  [4/4 measured] q03: ok 2.28s
+  [4/4 measured] q04: ok 1.33s
+  [4/4 measured] q05: ok 2.31s
+  [4/4 measured] q06: ok 1.31s
+  [4/4 measured] q07: ok 7.91s
+  [4/4 measured] q08: ok 2.05s
+  [4/4 measured] q09: ok 6.95s
+  [4/4 measured] q10: ok 2.40s
+  [4/4 measured] q11: ok 1.18s
+  [4/4 measured] q12: ok 1.88s
+  [4/4 measured] q13: ok 12.95s
+  [4/4 measured] q14: ok 1.38s
+  [4/4 measured] q15: ok 1.54s
+  [4/4 measured] q16: ok 0.91s
+  [4/4 measured] q17: ok 6.39s
+  [4/4 measured] q18: ok 19.25s
+  [4/4 measured] q19: ok 0.46s
+  [4/4 measured] q20: ok 12.98s
+  [4/4 measured] q21: ok 4.20s
+  [4/4 measured] q22: ok 0.26s
+{
+  "database": "tpch_sf10",
+  "label": "greedy-b25",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    105.656,
+    99.483,
+    98.032
+  ],
+  "repeat_spread_percent": 7.66,
+  "stable": false,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 98.679,
+  "p50_seconds": 2.2773,
+  "p95_seconds": 12.9783,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 1320730624
+}
+Warning: measured repeats differ by 7.66% of their median, above the 5% limit.
+Results: results/20261123-124311_tpch_sf10_greedy-b25
+=== tpch_sf10/feedback-b25
+  lineitem_l_partkey_l_quantity_idx: 11.9s, 1.763 GB
+Built 1 indexes in 11.9s, 1.763 GB
+  [1/4 warmup] q01: ok 6.13s
+  [1/4 warmup] q02: ok 2.19s
+  [1/4 warmup] q03: ok 2.32s
+  [1/4 warmup] q04: ok 1.07s
+  [1/4 warmup] q05: ok 1.06s
+  [1/4 warmup] q06: ok 1.30s
+  [1/4 warmup] q07: ok 2.09s
+  [1/4 warmup] q08: ok 1.22s
+  [1/4 warmup] q09: ok 7.73s
+  [1/4 warmup] q10: ok 4.08s
+  [1/4 warmup] q11: ok 0.63s
+  [1/4 warmup] q12: ok 1.95s
+  [1/4 warmup] q13: ok 13.02s
+  [1/4 warmup] q14: ok 1.42s
+  [1/4 warmup] q15: ok 1.57s
+  [1/4 warmup] q16: ok 0.92s
+  [1/4 warmup] q17: ok 0.10s
+  [1/4 warmup] q18: ok 18.13s
+  [1/4 warmup] q19: ok 0.49s
+  [1/4 warmup] q20: ok 6.76s
+  [1/4 warmup] q21: ok 3.62s
+  [1/4 warmup] q22: ok 0.50s
+  [2/4 measured] q01: ok 5.72s
+  [2/4 measured] q02: ok 2.11s
+  [2/4 measured] q03: ok 2.17s
+  [2/4 measured] q04: ok 1.00s
+  [2/4 measured] q05: ok 0.99s
+  [2/4 measured] q06: ok 1.27s
+  [2/4 measured] q07: ok 2.06s
+  [2/4 measured] q08: ok 1.52s
+  [2/4 measured] q09: ok 7.45s
+  [2/4 measured] q10: ok 3.80s
+  [2/4 measured] q11: ok 0.63s
+  [2/4 measured] q12: ok 2.07s
+  [2/4 measured] q13: ok 13.37s
+  [2/4 measured] q14: ok 1.82s
+  [2/4 measured] q15: ok 1.62s
+  [2/4 measured] q16: ok 0.98s
+  [2/4 measured] q17: ok 0.15s
+  [2/4 measured] q18: ok 19.90s
+  [2/4 measured] q19: ok 0.51s
+  [2/4 measured] q20: ok 6.05s
+  [2/4 measured] q21: ok 4.07s
+  [2/4 measured] q22: ok 0.58s
+  [3/4 measured] q01: ok 5.73s
+  [3/4 measured] q02: ok 2.12s
+  [3/4 measured] q03: ok 2.13s
+  [3/4 measured] q04: ok 0.98s
+  [3/4 measured] q05: ok 1.07s
+  [3/4 measured] q06: ok 1.27s
+  [3/4 measured] q07: ok 2.12s
+  [3/4 measured] q08: ok 1.47s
+  [3/4 measured] q09: ok 8.62s
+  [3/4 measured] q10: ok 4.29s
+  [3/4 measured] q11: ok 0.59s
+  [3/4 measured] q12: ok 1.96s
+  [3/4 measured] q13: ok 13.65s
+  [3/4 measured] q14: ok 1.45s
+  [3/4 measured] q15: ok 1.57s
+  [3/4 measured] q16: ok 0.94s
+  [3/4 measured] q17: ok 0.14s
+  [3/4 measured] q18: ok 19.70s
+  [3/4 measured] q19: ok 0.51s
+  [3/4 measured] q20: ok 6.43s
+  [3/4 measured] q21: ok 4.37s
+  [3/4 measured] q22: ok 0.51s
+  [4/4 measured] q01: ok 5.63s
+  [4/4 measured] q02: ok 2.24s
+  [4/4 measured] q03: ok 2.12s
+  [4/4 measured] q04: ok 0.96s
+  [4/4 measured] q05: ok 0.97s
+  [4/4 measured] q06: ok 1.25s
+  [4/4 measured] q07: ok 1.98s
+  [4/4 measured] q08: ok 1.44s
+  [4/4 measured] q09: ok 7.41s
+  [4/4 measured] q10: ok 3.76s
+  [4/4 measured] q11: ok 0.57s
+  [4/4 measured] q12: ok 1.90s
+  [4/4 measured] q13: ok 13.62s
+  [4/4 measured] q14: ok 1.49s
+  [4/4 measured] q15: ok 1.63s
+  [4/4 measured] q16: ok 0.95s
+  [4/4 measured] q17: ok 0.12s
+  [4/4 measured] q18: ok 19.70s
+  [4/4 measured] q19: ok 0.42s
+  [4/4 measured] q20: ok 5.53s
+  [4/4 measured] q21: ok 3.80s
+  [4/4 measured] q22: ok 0.61s
+{
+  "database": "tpch_sf10",
+  "label": "feedback-b25",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    79.852,
+    81.626,
+    78.08
+  ],
+  "repeat_spread_percent": 4.44,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 79.288,
+  "p50_seconds": 1.6192,
+  "p95_seconds": 13.6175,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 1892671488
+}
+Results: results/20261123-125007_tpch_sf10_feedback-b25
+=== tpch_sf10/greedy-b50
+  lineitem_l_partkey_l_suppkey_idx: 8.9s, 0.567 GB
+  partsupp_ps_suppkey_idx: 1.0s, 0.051 GB
+  orders_o_custkey_idx: 1.6s, 0.117 GB
+  lineitem_l_suppkey_l_shipdate_idx: 9.9s, 1.222 GB
+  lineitem_l_shipdate_idx: 8.0s, 0.388 GB
+  orders_o_orderdate_idx: 1.7s, 0.098 GB
+  lineitem_l_receiptdate_idx: 8.0s, 0.388 GB
+Built 7 indexes in 39.2s, 2.832 GB
+  [1/4 warmup] q01: ok 5.65s
+  [1/4 warmup] q02: ok 1.81s
+  [1/4 warmup] q03: ok 2.23s
+  [1/4 warmup] q04: ok 1.36s
+  [1/4 warmup] q05: ok 2.28s
+  [1/4 warmup] q06: ok 2.31s
+  [1/4 warmup] q07: ok 4.52s
+  [1/4 warmup] q08: ok 1.54s
+  [1/4 warmup] q09: ok 7.16s
+  [1/4 warmup] q10: ok 2.51s
+  [1/4 warmup] q11: ok 1.31s
+  [1/4 warmup] q12: ok 3.00s
+  [1/4 warmup] q13: ok 13.55s
+  [1/4 warmup] q14: ok 0.93s
+  [1/4 warmup] q15: ok 3.80s
+  [1/4 warmup] q16: ok 0.98s
+  [1/4 warmup] q17: ok 5.97s
+  [1/4 warmup] q18: ok 17.47s
+  [1/4 warmup] q19: ok 0.38s
+  [1/4 warmup] q20: ok 10.80s
+  [1/4 warmup] q21: ok 3.44s
+  [1/4 warmup] q22: ok 0.23s
+  [2/4 measured] q01: ok 5.54s
+  [2/4 measured] q02: ok 2.31s
+  [2/4 measured] q03: ok 2.04s
+  [2/4 measured] q04: ok 1.22s
+  [2/4 measured] q05: ok 1.98s
+  [2/4 measured] q06: ok 2.10s
+  [2/4 measured] q07: ok 4.13s
+  [2/4 measured] q08: ok 1.23s
+  [2/4 measured] q09: ok 6.07s
+  [2/4 measured] q10: ok 2.26s
+  [2/4 measured] q11: ok 1.15s
+  [2/4 measured] q12: ok 2.63s
+  [2/4 measured] q13: ok 11.80s
+  [2/4 measured] q14: ok 0.84s
+  [2/4 measured] q15: ok 3.57s
+  [2/4 measured] q16: ok 0.90s
+  [2/4 measured] q17: ok 5.92s
+  [2/4 measured] q18: ok 17.04s
+  [2/4 measured] q19: ok 0.50s
+  [2/4 measured] q20: ok 13.59s
+  [2/4 measured] q21: ok 3.33s
+  [2/4 measured] q22: ok 0.22s
+  [3/4 measured] q01: ok 5.52s
+  [3/4 measured] q02: ok 2.23s
+  [3/4 measured] q03: ok 2.03s
+  [3/4 measured] q04: ok 1.20s
+  [3/4 measured] q05: ok 2.00s
+  [3/4 measured] q06: ok 2.13s
+  [3/4 measured] q07: ok 3.96s
+  [3/4 measured] q08: ok 1.21s
+  [3/4 measured] q09: ok 6.00s
+  [3/4 measured] q10: ok 2.24s
+  [3/4 measured] q11: ok 1.17s
+  [3/4 measured] q12: ok 2.52s
+  [3/4 measured] q13: ok 11.55s
+  [3/4 measured] q14: ok 0.84s
+  [3/4 measured] q15: ok 3.55s
+  [3/4 measured] q16: ok 0.91s
+  [3/4 measured] q17: ok 5.82s
+  [3/4 measured] q18: ok 16.26s
+  [3/4 measured] q19: ok 0.35s
+  [3/4 measured] q20: ok 17.30s
+  [3/4 measured] q21: ok 3.90s
+  [3/4 measured] q22: ok 0.26s
+  [4/4 measured] q01: ok 5.66s
+  [4/4 measured] q02: ok 2.39s
+  [4/4 measured] q03: ok 2.23s
+  [4/4 measured] q04: ok 1.36s
+  [4/4 measured] q05: ok 2.17s
+  [4/4 measured] q06: ok 2.33s
+  [4/4 measured] q07: ok 4.69s
+  [4/4 measured] q08: ok 1.56s
+  [4/4 measured] q09: ok 6.95s
+  [4/4 measured] q10: ok 2.34s
+  [4/4 measured] q11: ok 1.24s
+  [4/4 measured] q12: ok 2.86s
+  [4/4 measured] q13: ok 12.84s
+  [4/4 measured] q14: ok 0.85s
+  [4/4 measured] q15: ok 3.75s
+  [4/4 measured] q16: ok 0.91s
+  [4/4 measured] q17: ok 6.11s
+  [4/4 measured] q18: ok 17.93s
+  [4/4 measured] q19: ok 0.57s
+  [4/4 measured] q20: ok 16.50s
+  [4/4 measured] q21: ok 4.11s
+  [4/4 measured] q22: ok 0.25s
+{
+  "database": "tpch_sf10",
+  "label": "greedy-b50",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    90.345,
+    92.965,
+    99.591
+  ],
+  "repeat_spread_percent": 9.95,
+  "stable": false,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 93.936,
+  "p50_seconds": 2.2554,
+  "p95_seconds": 16.501,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 3040624640
+}
+Warning: measured repeats differ by 9.95% of their median, above the 5% limit.
+Results: results/20261123-125604_tpch_sf10_greedy-b50
+=== tpch_sf10/feedback-b50
+  lineitem_l_partkey_l_suppkey_idx: 8.8s, 0.567 GB
+  orders_o_orderdate_idx: 1.7s, 0.098 GB
+Built 2 indexes in 10.6s, 0.665 GB
+  [1/4 warmup] q01: ok 5.87s
+  [1/4 warmup] q02: ok 2.02s
+  [1/4 warmup] q03: ok 2.21s
+  [1/4 warmup] q04: ok 1.26s
+  [1/4 warmup] q05: ok 1.53s
+  [1/4 warmup] q06: ok 1.21s
+  [1/4 warmup] q07: ok 1.89s
+  [1/4 warmup] q08: ok 1.13s
+  [1/4 warmup] q09: ok 6.30s
+  [1/4 warmup] q10: ok 2.47s
+  [1/4 warmup] q11: ok 0.53s
+  [1/4 warmup] q12: ok 1.94s
+  [1/4 warmup] q13: ok 13.70s
+  [1/4 warmup] q14: ok 1.42s
+  [1/4 warmup] q15: ok 1.60s
+  [1/4 warmup] q16: ok 0.94s
+  [1/4 warmup] q17: ok 6.89s
+  [1/4 warmup] q18: ok 17.29s
+  [1/4 warmup] q19: ok 0.42s
+  [1/4 warmup] q20: ok 4.39s
+  [1/4 warmup] q21: ok 3.69s
+  [1/4 warmup] q22: ok 0.59s
+  [2/4 measured] q01: ok 5.71s
+  [2/4 measured] q02: ok 2.27s
+  [2/4 measured] q03: ok 2.32s
+  [2/4 measured] q04: ok 1.30s
+  [2/4 measured] q05: ok 1.66s
+  [2/4 measured] q06: ok 1.22s
+  [2/4 measured] q07: ok 1.89s
+  [2/4 measured] q08: ok 1.21s
+  [2/4 measured] q09: ok 6.85s
+  [2/4 measured] q10: ok 2.45s
+  [2/4 measured] q11: ok 0.53s
+  [2/4 measured] q12: ok 1.93s
+  [2/4 measured] q13: ok 12.85s
+  [2/4 measured] q14: ok 1.37s
+  [2/4 measured] q15: ok 1.53s
+  [2/4 measured] q16: ok 0.90s
+  [2/4 measured] q17: ok 6.11s
+  [2/4 measured] q18: ok 17.80s
+  [2/4 measured] q19: ok 0.43s
+  [2/4 measured] q20: ok 4.16s
+  [2/4 measured] q21: ok 3.54s
+  [2/4 measured] q22: ok 0.51s
+  [3/4 measured] q01: ok 5.61s
+  [3/4 measured] q02: ok 2.27s
+  [3/4 measured] q03: ok 2.33s
+  [3/4 measured] q04: ok 1.35s
+  [3/4 measured] q05: ok 1.71s
+  [3/4 measured] q06: ok 1.26s
+  [3/4 measured] q07: ok 1.99s
+  [3/4 measured] q08: ok 1.21s
+  [3/4 measured] q09: ok 6.81s
+  [3/4 measured] q10: ok 2.43s
+  [3/4 measured] q11: ok 0.53s
+  [3/4 measured] q12: ok 1.91s
+  [3/4 measured] q13: ok 12.97s
+  [3/4 measured] q14: ok 1.38s
+  [3/4 measured] q15: ok 1.55s
+  [3/4 measured] q16: ok 0.89s
+  [3/4 measured] q17: ok 6.25s
+  [3/4 measured] q18: ok 17.12s
+  [3/4 measured] q19: ok 0.35s
+  [3/4 measured] q20: ok 4.00s
+  [3/4 measured] q21: ok 3.42s
+  [3/4 measured] q22: ok 0.51s
+  [4/4 measured] q01: ok 5.65s
+  [4/4 measured] q02: ok 2.43s
+  [4/4 measured] q03: ok 2.32s
+  [4/4 measured] q04: ok 1.35s
+  [4/4 measured] q05: ok 1.63s
+  [4/4 measured] q06: ok 1.22s
+  [4/4 measured] q07: ok 1.80s
+  [4/4 measured] q08: ok 1.17s
+  [4/4 measured] q09: ok 6.10s
+  [4/4 measured] q10: ok 2.28s
+  [4/4 measured] q11: ok 0.52s
+  [4/4 measured] q12: ok 1.88s
+  [4/4 measured] q13: ok 12.40s
+  [4/4 measured] q14: ok 1.34s
+  [4/4 measured] q15: ok 1.53s
+  [4/4 measured] q16: ok 0.91s
+  [4/4 measured] q17: ok 6.18s
+  [4/4 measured] q18: ok 16.97s
+  [4/4 measured] q19: ok 0.34s
+  [4/4 measured] q20: ok 3.98s
+  [4/4 measured] q21: ok 3.63s
+  [4/4 measured] q22: ok 0.59s
+{
+  "database": "tpch_sf10",
+  "label": "feedback-b50",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    78.543,
+    77.839,
+    76.21
+  ],
+  "repeat_spread_percent": 3.0,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 77.607,
+  "p50_seconds": 1.8945,
+  "p95_seconds": 12.8524,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 713728000
+}
+Results: results/20261123-130232_tpch_sf10_feedback-b50
+=== tpch_sf10/baseline-check
+  [1/4 warmup] q01: ok 5.68s
+  [1/4 warmup] q02: ok 2.37s
+  [1/4 warmup] q03: ok 2.35s
+  [1/4 warmup] q04: ok 1.03s
+  [1/4 warmup] q05: ok 1.14s
+  [1/4 warmup] q06: ok 1.30s
+  [1/4 warmup] q07: ok 2.10s
+  [1/4 warmup] q08: ok 1.54s
+  [1/4 warmup] q09: ok 42.93s
+  [1/4 warmup] q10: ok 3.48s
+  [1/4 warmup] q11: ok 0.42s
+  [1/4 warmup] q12: ok 1.78s
+  [1/4 warmup] q13: ok 12.15s
+  [1/4 warmup] q14: ok 1.23s
+  [1/4 warmup] q15: ok 1.45s
+  [1/4 warmup] q16: ok 0.92s
+  [1/4 warmup] q18: ok 17.22s
+  [1/4 warmup] q19: ok 1.68s
+  [1/4 warmup] q21: ok 3.42s
+  [1/4 warmup] q22: ok 0.55s
+  [2/4 measured] q01: ok 5.66s
+  [2/4 measured] q02: ok 2.29s
+  [2/4 measured] q03: ok 2.13s
+  [2/4 measured] q04: ok 0.94s
+  [2/4 measured] q05: ok 1.03s
+  [2/4 measured] q06: ok 1.26s
+  [2/4 measured] q07: ok 2.00s
+  [2/4 measured] q08: ok 1.51s
+  [2/4 measured] q09: ok 50.41s
+  [2/4 measured] q10: ok 3.55s
+  [2/4 measured] q11: ok 0.42s
+  [2/4 measured] q12: ok 1.78s
+  [2/4 measured] q13: ok 13.22s
+  [2/4 measured] q14: ok 1.29s
+  [2/4 measured] q15: ok 1.48s
+  [2/4 measured] q16: ok 0.91s
+  [2/4 measured] q18: ok 18.15s
+  [2/4 measured] q19: ok 1.90s
+  [2/4 measured] q21: ok 3.77s
+  [2/4 measured] q22: ok 0.54s
+  [3/4 measured] q01: ok 6.76s
+  [3/4 measured] q02: ok 2.58s
+  [3/4 measured] q03: ok 2.46s
+  [3/4 measured] q04: ok 1.10s
+  [3/4 measured] q05: ok 1.26s
+  [3/4 measured] q06: ok 1.45s
+  [3/4 measured] q07: ok 2.34s
+  [3/4 measured] q08: ok 1.98s
+  [3/4 measured] q09: ok 44.95s
+  [3/4 measured] q10: ok 4.77s
+  [3/4 measured] q11: ok 0.43s
+  [3/4 measured] q12: ok 2.10s
+  [3/4 measured] q13: ok 12.80s
+  [3/4 measured] q14: ok 1.40s
+  [3/4 measured] q15: ok 1.70s
+  [3/4 measured] q16: ok 0.99s
+  [3/4 measured] q18: ok 17.77s
+  [3/4 measured] q19: ok 1.97s
+  [3/4 measured] q21: ok 4.35s
+  [3/4 measured] q22: ok 0.78s
+  [4/4 measured] q01: ok 7.91s
+  [4/4 measured] q02: ok 2.41s
+  [4/4 measured] q03: ok 2.30s
+  [4/4 measured] q04: ok 1.02s
+  [4/4 measured] q05: ok 1.07s
+  [4/4 measured] q06: ok 1.43s
+  [4/4 measured] q07: ok 2.23s
+  [4/4 measured] q08: ok 1.67s
+  [4/4 measured] q09: ok 44.99s
+  [4/4 measured] q10: ok 4.00s
+  [4/4 measured] q11: ok 0.42s
+  [4/4 measured] q12: ok 1.92s
+  [4/4 measured] q13: ok 13.25s
+  [4/4 measured] q14: ok 1.27s
+  [4/4 measured] q15: ok 1.62s
+  [4/4 measured] q16: ok 0.90s
+  [4/4 measured] q18: ok 17.71s
+  [4/4 measured] q19: ok 1.89s
+  [4/4 measured] q21: ok 4.26s
+  [4/4 measured] q22: ok 0.83s
+{
+  "database": "tpch_sf10",
+  "label": "baseline-check",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    114.23,
+    113.952,
+    113.108
+  ],
+  "repeat_spread_percent": 0.98,
+  "stable": true,
+  "queries": 20,
+  "completed": 20,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 111.979,
+  "p50_seconds": 1.899,
+  "p95_seconds": 17.7724,
+  "result_mismatches": [],
+  "results_verified": 20,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}
+Results: results/20261123-130744_tpch_sf10_baseline-check
+tpch_sf10/baseline-check: +8.43% against the first baseline
+{"baseline_drift_percent": {"tpch_sf10": 8.43, "job": -1.42}}
+tpch_sf10  baseline  b0       703.3s  x1.0    timeouts 2  slower 0   0.00 GB  advice 0s
+tpch_sf10  greedy    b10       99.1s  x7.097  timeouts 0  slower 1   0.47 GB  advice 3s
+tpch_sf10  feedback  b10       79.6s  x8.84   timeouts 0  slower 0   0.42 GB  advice 616s
+tpch_sf10  greedy    b25       98.7s  x7.127  timeouts 0  slower 4   1.23 GB  advice 3s
+tpch_sf10  feedback  b25       79.3s  x8.87   timeouts 0  slower 0   1.76 GB  advice 895s
+tpch_sf10  greedy    b50       93.9s  x7.487  timeouts 0  slower 6   2.83 GB  advice 3s
+tpch_sf10  feedback  b50       77.6s  x9.062  timeouts 0  slower 1   0.67 GB  advice 728s
+job        baseline  b0        99.7s  x1.0    timeouts 0  slower 0   0.00 GB  advice 0s
+job        greedy    b10       46.8s  x2.132  timeouts 0  slower 1   0.36 GB  advice 59s
+job        feedback  b10       49.2s  x2.025  timeouts 0  slower 0   0.26 GB  advice 471s
+job        greedy    b25       92.0s  x1.083  timeouts 0  slower 21  0.77 GB  advice 111s
+job        feedback  b25       54.1s  x1.843  timeouts 0  slower 2   1.02 GB  advice 728s
+job        greedy    b50       86.0s  x1.159  timeouts 0  slower 19  1.35 GB  advice 157s
+job        feedback  b50       40.7s  x2.451  timeouts 0  slower 1   1.15 GB  advice 809s
+Results: results/experiments/main/remeasure
+finished 2026-11-23 13:15:10 +0000 exit 0

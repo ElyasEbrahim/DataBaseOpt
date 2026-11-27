@@ -1,0 +1,8 @@
+recorded 2026-11-24 12:33:28 +0800 just before the one-session run
+cpu idle percent: 95.84
+processes over 20% of one core: none
+Safari: closed
+Google Chrome: open
+Antigravity: closed
+Activity Monitor: open
+the user chose to keep any open apps running

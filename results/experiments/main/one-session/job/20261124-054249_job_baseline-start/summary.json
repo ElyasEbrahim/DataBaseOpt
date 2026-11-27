@@ -1,0 +1,24 @@
+{
+  "database": "job",
+  "label": "baseline-start",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    95.421,
+    95.047,
+    98.406
+  ],
+  "repeat_spread_percent": 3.52,
+  "stable": true,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 95.687,
+  "p50_seconds": 0.6322,
+  "p95_seconds": 1.5618,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}

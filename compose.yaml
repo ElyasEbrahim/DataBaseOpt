@@ -1,0 +1,60 @@
+name: dbopt
+
+services:
+  postgres:
+    build: ./docker/postgres
+    image: dbopt-postgres:17.12-hypopg1.4.5
+    container_name: dbopt-postgres
+    command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf"]
+    environment:
+      POSTGRES_USER: dbopt
+      POSTGRES_DB: dbopt
+      # Reachable only on the internal "db" network. No port is published.
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    # Fixed resources for every experiment. Only `./reproduce quick` lowers them, on a machine
+    # too small for these, through the DBOPT_* variables. The report's results used the defaults.
+    cpuset: "${DBOPT_DB_CPUS:-0-7}"
+    mem_limit: ${DBOPT_DB_MEMORY:-24g}
+    memswap_limit: ${DBOPT_DB_MEMORY:-24g}
+    shm_size: 8g
+    stop_grace_period: 2m
+    networks: [db]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - raw:/raw
+      - ./docker/postgres/postgresql.conf:/etc/postgresql/postgresql.conf:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dbopt -d dbopt"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  tools:
+    build: ./docker/tools
+    image: dbopt-tools:py3.12-duckdb1.5.6
+    profiles: [tools]
+    # Kept off the database CPUs so the client does not disturb timings.
+    cpuset: "${DBOPT_TOOLS_CPUS:-8-11}"
+    mem_limit: ${DBOPT_TOOLS_MEMORY:-5g}
+    memswap_limit: ${DBOPT_TOOLS_MEMORY:-5g}
+    environment:
+      PGHOST: postgres
+      PGUSER: dbopt
+    working_dir: /workspace
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [db, egress]
+    volumes:
+      - .:/workspace
+      - raw:/raw
+
+networks:
+  db:
+    internal: true
+  egress: {}
+
+volumes:
+  pgdata:
+  raw:

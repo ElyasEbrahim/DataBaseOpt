@@ -1,0 +1,25 @@
+{
+  "database": "tpch_sf1",
+  "label": "check-warmup-timeout",
+  "warmup_repeats": 1,
+  "measured_repeats": 2,
+  "repeat_totals_seconds": [
+    0.142,
+    0.144
+  ],
+  "repeat_spread_percent": 1.4,
+  "stable": true,
+  "queries": 2,
+  "completed": 1,
+  "timed_out": [
+    "q17"
+  ],
+  "errors": [],
+  "workload_seconds_completed_queries": 0.143,
+  "p50_seconds": 0.1428,
+  "p95_seconds": 0.1428,
+  "result_mismatches": [],
+  "results_verified": 1,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}

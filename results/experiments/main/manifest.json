@@ -1,0 +1,132 @@
+{
+  "settings": {
+    "databases": [
+      "tpch_sf10",
+      "job"
+    ],
+    "budgets": [
+      10.0,
+      25.0,
+      50.0
+    ],
+    "methods": [
+      "greedy",
+      "feedback"
+    ],
+    "timeout": 300
+  },
+  "tpch_sf10/baseline-start": {
+    "run": "20261123-082321_tpch_sf10_baseline-start"
+  },
+  "tpch_sf10/greedy-b10": {
+    "recommend": "20261123-084034_tpch_sf10_recommend_greedy_b10",
+    "build": "20261123-084042_tpch_sf10_indexes_greedy-b10",
+    "run": "20261123-084042_tpch_sf10_greedy-b10",
+    "config": "greedy-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b10": {
+    "recommend": "20261123-085740_tpch_sf10_recommend_feedback_b10",
+    "build": "20261123-085747_tpch_sf10_indexes_feedback-b10",
+    "run": "20261123-085747_tpch_sf10_feedback-b10",
+    "config": "feedback-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/greedy-b25": {
+    "recommend": "20261123-090311_tpch_sf10_recommend_greedy_b25",
+    "build": "20261123-090332_tpch_sf10_indexes_greedy-b25",
+    "run": "20261123-090332_tpch_sf10_greedy-b25",
+    "config": "greedy-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b25": {
+    "recommend": "20261123-093337_tpch_sf10_recommend_feedback_b25",
+    "build": "20261123-093348_tpch_sf10_indexes_feedback-b25",
+    "run": "20261123-093348_tpch_sf10_feedback-b25",
+    "config": "feedback-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/greedy-b50": {
+    "recommend": "20261123-093843_tpch_sf10_recommend_greedy_b50",
+    "build": "20261123-093921_tpch_sf10_indexes_greedy-b50",
+    "run": "20261123-093921_tpch_sf10_greedy-b50",
+    "config": "greedy-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/feedback-b50": {
+    "recommend": "20261123-095712_tpch_sf10_recommend_feedback_b50",
+    "build": "20261123-095722_tpch_sf10_indexes_feedback-b50",
+    "run": "20261123-095722_tpch_sf10_feedback-b50",
+    "config": "feedback-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/baseline-end": {
+    "run": "20261123-100215_tpch_sf10_baseline-end"
+  },
+  "tpch_sf10/maintenance": {
+    "baseline": "20261123-101910_tpch_sf10_maint_refresh_baseline",
+    "greedy-b10": "20261123-101937_tpch_sf10_maint_refresh_greedy-b10",
+    "feedback-b10": "20261123-102001_tpch_sf10_maint_refresh_feedback-b10",
+    "greedy-b25": "20261123-102049_tpch_sf10_maint_refresh_greedy-b25",
+    "feedback-b25": "20261123-102120_tpch_sf10_maint_refresh_feedback-b25",
+    "greedy-b50": "20261123-102216_tpch_sf10_maint_refresh_greedy-b50",
+    "feedback-b50": "20261123-102241_tpch_sf10_maint_refresh_feedback-b50"
+  },
+  "job/baseline-start": {
+    "run": "20261123-102241_job_baseline-start"
+  },
+  "job/greedy-b10": {
+    "recommend": "20261123-103027_job_recommend_greedy_b10",
+    "build": "20261123-103030_job_indexes_greedy-b10",
+    "run": "20261123-103030_job_greedy-b10",
+    "config": "greedy-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b10": {
+    "recommend": "20261123-104235_job_recommend_feedback_b10",
+    "build": "20261123-104237_job_indexes_feedback-b10",
+    "run": "20261123-104237_job_feedback-b10",
+    "config": "feedback-b10.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/greedy-b25": {
+    "recommend": "20261123-104808_job_recommend_greedy_b25",
+    "build": "20261123-104816_job_indexes_greedy-b25",
+    "run": "20261123-104816_job_greedy-b25",
+    "config": "greedy-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b25": {
+    "recommend": "20261123-110637_job_recommend_feedback_b25",
+    "build": "20261123-110647_job_indexes_feedback-b25",
+    "run": "20261123-110647_job_feedback-b25",
+    "config": "feedback-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/greedy-b50": {
+    "recommend": "20261123-111302_job_recommend_greedy_b50",
+    "build": "20261123-111315_job_indexes_greedy-b50",
+    "run": "20261123-111315_job_greedy-b50",
+    "config": "greedy-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/feedback-b50": {
+    "recommend": "20261123-113234_job_recommend_feedback_b50",
+    "build": "20261123-113247_job_indexes_feedback-b50",
+    "run": "20261123-113247_job_feedback-b50",
+    "config": "feedback-b50.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "job/baseline-end": {
+    "run": "20261123-113613_job_baseline-end"
+  },
+  "job/maintenance": {
+    "baseline": "20261123-114344_job_maint_refresh_baseline",
+    "greedy-b10": "20261123-114351_job_maint_refresh_greedy-b10",
+    "feedback-b10": "20261123-114357_job_maint_refresh_feedback-b10",
+    "greedy-b25": "20261123-114408_job_maint_refresh_greedy-b25",
+    "feedback-b25": "20261123-114422_job_maint_refresh_feedback-b25",
+    "greedy-b50": "20261123-114439_job_maint_refresh_greedy-b50",
+    "feedback-b50": "20261123-114455_job_maint_refresh_feedback-b50"
+  }
+}

@@ -1,0 +1,7 @@
+{"db": "tpch_sf10", "folder": "20261122-113409_tpch_sf10_stability", "queries_in_totals": 20, "unfinished": [], "wrong_results": [], "totals_seconds": [115.0, 103.1, 101.3, 99.8, 99.3], "warmup_vs_warm_median": 1.144, "warm_spread_percent": 3.75, "spread_with_warmup_percent": 15.48, "noisiest_warm_queries": ["q09 39.32-41.19s", "q18 16.69-17.90s", "q13 11.93-12.65s"], "passed": true}
+{"db": "job", "folder": "20261122-114248_job_stability", "queries_in_totals": 113, "unfinished": [], "wrong_results": [], "totals_seconds": [104.1, 100.4, 98.0, 98.7, 97.6], "warmup_vs_warm_median": 1.058, "warm_spread_percent": 2.82, "spread_with_warmup_percent": 6.55, "noisiest_warm_queries": ["27c 17.32-19.51s", "29c 1.22-1.91s", "31a 0.95-1.38s"], "passed": true}
+{"db": "tpch_sf30", "folder": "20261122-115109_tpch_sf30_stability", "queries_in_totals": 20, "unfinished": [], "wrong_results": [], "totals_seconds": [360.9, 382.5, 384.6, 378.5, 383.3], "warmup_vs_warm_median": 0.942, "warm_spread_percent": 1.59, "spread_with_warmup_percent": 6.19, "noisiest_warm_queries": ["q18 74.74-77.98s", "q08 20.07-22.10s", "q21 25.60-27.46s"], "passed": true}
+restarts=0 oom_killed=false
+oom_kill 0
+
+[exited with code 0]

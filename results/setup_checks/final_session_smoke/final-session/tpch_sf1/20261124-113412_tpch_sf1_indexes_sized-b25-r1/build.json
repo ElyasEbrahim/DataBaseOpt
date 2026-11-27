@@ -1,0 +1,89 @@
+{
+  "database": "tpch_sf1",
+  "config": "sized-b25-r1.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 60907520,
+      "constraint": false,
+      "build_seconds": 0.761
+    },
+    {
+      "name": "partsupp_ps_suppkey_idx",
+      "table": "partsupp",
+      "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)",
+      "bytes": 5505024,
+      "constraint": false,
+      "build_seconds": 0.08
+    },
+    {
+      "name": "orders_o_custkey_o_orderdate_o_orderkey_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_custkey_o_orderdate_o_orderkey_idx ON public.orders USING btree (o_custkey, o_orderdate, o_orderkey)",
+      "bytes": 47276032,
+      "constraint": false,
+      "build_seconds": 0.216
+    },
+    {
+      "name": "part_p_size_idx",
+      "table": "part",
+      "definition": "CREATE INDEX part_p_size_idx ON public.part USING btree (p_size)",
+      "bytes": 1425408,
+      "constraint": false,
+      "build_seconds": 0.029
+    },
+    {
+      "name": "lineitem_l_suppkey_l_shipdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_suppkey_l_shipdate_idx ON public.lineitem USING btree (l_suppkey, l_shipdate)",
+      "bytes": 131301376,
+      "constraint": false,
+      "build_seconds": 0.873
+    },
+    {
+      "name": "part_p_name_idx",
+      "table": "part",
+      "definition": "CREATE INDEX part_p_name_idx ON public.part USING btree (p_name)",
+      "bytes": 11157504,
+      "constraint": false,
+      "build_seconds": 0.041
+    },
+    {
+      "name": "part_p_brand_p_container_idx",
+      "table": "part",
+      "definition": "CREATE INDEX part_p_brand_p_container_idx ON public.part USING btree (p_brand, p_container)",
+      "bytes": 8159232,
+      "constraint": false,
+      "build_seconds": 0.085
+    },
+    {
+      "name": "lineitem_l_shipdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_shipdate_idx ON public.lineitem USING btree (l_shipdate)",
+      "bytes": 42696704,
+      "constraint": false,
+      "build_seconds": 0.648
+    },
+    {
+      "name": "orders_o_orderdate_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_orderdate_idx ON public.orders USING btree (o_orderdate)",
+      "bytes": 10887168,
+      "constraint": false,
+      "build_seconds": 0.163
+    },
+    {
+      "name": "lineitem_l_receiptdate_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_receiptdate_idx ON public.lineitem USING btree (l_receiptdate)",
+      "bytes": 42696704,
+      "constraint": false,
+      "build_seconds": 0.651
+    }
+  ],
+  "build_seconds": 3.547,
+  "index_bytes": 362012672
+}

@@ -1,0 +1,5 @@
+recorded 2026-11-24 11:00:16 +0800 just before the third pass
+cpu idle percent: 86.6
+coreaudiod percent of one core: 70.4
+corespeechd percent of one core: 34.5
+browsers, Antigravity, or Activity Monitor running: 0

@@ -1,0 +1,11 @@
+# Local settings and generated files
+.claude/
+.DS_Store
+__pycache__/
+report/out/
+# Each recommendation overwrites its file here. The experiments keep their own copies in results/.
+configs/generated/
+
+# Kept on the author's machine only: the course handout and the superseded report version
+DBOpt.pdf
+report/archive/

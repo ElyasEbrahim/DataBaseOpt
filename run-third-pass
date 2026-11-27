@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Repeats the measurements that overlapped another open application, in its own Docker
+# container, so closing this app does not stop it. Close other applications first. Run this
+# again after an interruption to resume from the last finished step.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+
+name=dbopt-third-pass
+running=$(docker ps --filter label=com.docker.compose.project=dbopt --filter label=com.docker.compose.service=tools --format '{{.Names}}')
+if [ -n "$running" ]; then
+  echo "A benchmark is already running: $running"
+  exit 0
+fi
+
+docker compose up -d --wait postgres
+# An interrupted run can leave a query running, which would disturb the next timings.
+docker exec dbopt-postgres psql -U dbopt -d dbopt -Atq -c "SELECT count(pg_terminate_backend(pid, 10000)) FROM pg_stat_activity WHERE backend_type = 'client backend' AND pid <> pg_backend_pid() AND (datname LIKE 'tpch_%' OR datname LIKE 'job%')" > /dev/null
+
+docker rm "$name" > /dev/null 2>&1 || true
+mkdir -p results/experiments/main/third-pass
+docker compose run --detach --name "$name" tools sh -c '
+  log=results/experiments/main/third-pass/run.log
+  echo "started $(date "+%Y-%m-%d %H:%M:%S %z") in detached container" >> "$log"
+  python -m dbopt third-pass --name main >> "$log" 2>&1
+  code=$?
+  echo "finished $(date "+%Y-%m-%d %H:%M:%S %z") exit $code" >> "$log"
+  exit $code
+'
+echo "Started $name. Progress is in results/experiments/main/third-pass/run.log."

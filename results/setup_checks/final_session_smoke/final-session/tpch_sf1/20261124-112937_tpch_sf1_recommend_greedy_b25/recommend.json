@@ -1,0 +1,104 @@
+{
+  "database": "tpch_sf1",
+  "method": "greedy",
+  "budget_percent": 25.0,
+  "budget_bytes": 408204716,
+  "database_bytes": 1632818867,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 0.908,
+  "whatif_plans": 557,
+  "whatif_cache_hits": 7649,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey, o_orderdate)",
+    "part(p_size)",
+    "lineitem(l_suppkey)",
+    "part(p_name)",
+    "part(p_brand)"
+  ],
+  "selected_bytes_as_known": 400080896,
+  "config": "configs/generated/tpch_sf1_greedy_b25.sql",
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "estimated_workload_cost": 3603352.5,
+      "estimated_bytes": 139370496
+    },
+    {
+      "index": "lineitem(l_partkey, l_suppkey)",
+      "replaces": "lineitem(l_partkey)",
+      "estimated_workload_cost": 2633571.1,
+      "estimated_bytes": 174211072
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "estimated_workload_cost": 2584573.9,
+      "estimated_bytes": 18579456
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "estimated_workload_cost": 2531590.6,
+      "estimated_bytes": 34832384
+    },
+    {
+      "index": "part(p_size)",
+      "replaces": null,
+      "estimated_workload_cost": 2528392.9,
+      "estimated_bytes": 4644864
+    },
+    {
+      "index": "lineitem(l_suppkey)",
+      "replaces": null,
+      "estimated_workload_cost": 2443046.5,
+      "estimated_bytes": 139370496
+    },
+    {
+      "index": "part(p_name)",
+      "replaces": null,
+      "estimated_workload_cost": 2436455.6,
+      "estimated_bytes": 13058048
+    },
+    {
+      "index": "part(p_brand)",
+      "replaces": null,
+      "estimated_workload_cost": 2433097.9,
+      "estimated_bytes": 6676480
+    },
+    {
+      "index": "orders(o_custkey, o_orderdate)",
+      "replaces": "orders(o_custkey)",
+      "estimated_workload_cost": 2429382.4,
+      "estimated_bytes": 43540480
+    }
+  ],
+  "folder": "20261124-112937_tpch_sf1_recommend_greedy_b25"
+}

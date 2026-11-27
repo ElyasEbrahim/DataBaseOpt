@@ -1,0 +1,4159 @@
+{
+ "timeout_seconds": 300.0,
+ "databases": {
+  "tpch_sf10": {
+   "label": "TPC-H SF10",
+   "queries": 22,
+   "finishers": 20,
+   "held_out_queries": 0,
+   "drift_percent": -5.92,
+   "baseline": {
+    "start": {
+     "total": 703.14,
+     "finishers": 103.14,
+     "tuning": 703.14,
+     "held_out": 0,
+     "time": "21:30",
+     "repeats": [
+      102.47,
+      103.245,
+      103.756
+     ],
+     "spread_percent": 1.25,
+     "stable": true,
+     "timed_out": [
+      "q17",
+      "q20"
+     ],
+     "mismatches": 0,
+     "verified": 20
+    },
+    "end": {
+     "total": 697.03,
+     "finishers": 97.03,
+     "tuning": 697.03,
+     "held_out": 0,
+     "time": "23:11",
+     "repeats": [
+      97.093,
+      97.228,
+      96.892
+     ],
+     "spread_percent": 0.35,
+     "stable": true,
+     "timed_out": [
+      "q17",
+      "q20"
+     ],
+     "mismatches": 0,
+     "verified": 20
+    }
+   },
+   "environment": {
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "hypopg": "1.4.5",
+    "memory_limit_bytes": 25769803776,
+    "cpus": "0-7",
+    "settings": {
+     "autovacuum": "off",
+     "effective_cache_size": "18GB",
+     "effective_io_concurrency": "200",
+     "hash_mem_multiplier": "2",
+     "jit": "off",
+     "maintenance_work_mem": "2GB",
+     "max_parallel_workers": "8",
+     "max_parallel_workers_per_gather": "4",
+     "random_page_cost": "4",
+     "shared_buffers": "6GB",
+     "wal_level": "minimal",
+     "work_mem": "128MB"
+    }
+   },
+   "configs": {
+    "greedy-b10-r1": {
+     "method": "greedy",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 1626120773,
+     "database_bytes": 16261207731,
+     "workload_seconds": 95.81,
+     "finishers_seconds": 67.85,
+     "tuning_seconds": 95.81,
+     "held_out_seconds": 0,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "q11",
+       "before": 0.3983,
+       "after": 1.131
+      }
+     ],
+     "index_count": 2,
+     "index_bytes": 505200640,
+     "estimated_bytes": 1578934272,
+     "build_seconds": 7.988,
+     "recommendation_seconds": 4.03,
+     "whatif_plans": 182,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 0,
+     "kept": 2,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey",
+       "bytes": 450371584
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.3907,
+      "q20": 21.5675
+     },
+     "time": "22:09",
+     "q01": [
+      5.6002,
+      5.5604,
+      5.5574
+     ],
+     "repeats": [
+      94.422,
+      95.682,
+      96.629
+     ],
+     "spread_percent": 2.31,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "sized-b10-r1": {
+     "method": "sized",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 1626120773,
+     "database_bytes": 16261207731,
+     "workload_seconds": 94.79,
+     "finishers_seconds": 66.23,
+     "tuning_seconds": 94.79,
+     "held_out_seconds": 0,
+     "slower_queries": 2,
+     "worst_regressions": [
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.9566
+      },
+      {
+       "query": "q11",
+       "before": 0.3983,
+       "after": 1.1192
+      }
+     ],
+     "index_count": 3,
+     "index_bytes": 631283712,
+     "estimated_bytes": 631283712,
+     "build_seconds": 9.77,
+     "recommendation_seconds": 11.972,
+     "whatif_plans": 257,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 3,
+     "kept": 3,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 0.139,
+      "build": 9.425
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey",
+       "bytes": 450371584
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      },
+      {
+       "table": "orders",
+       "columns": "o_custkey",
+       "bytes": 126083072
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.1704,
+      "q20": 22.399
+     },
+     "time": "23:05",
+     "q01": [
+      5.5208,
+      5.5344,
+      5.5337
+     ],
+     "repeats": [
+      96.512,
+      95.272,
+      92.434
+     ],
+     "spread_percent": 4.28,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b10-r1": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 1626120773,
+     "database_bytes": 16261207731,
+     "workload_seconds": 75.42,
+     "finishers_seconds": 65.73,
+     "tuning_seconds": 75.42,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 450371584,
+     "estimated_bytes": 450371584,
+     "build_seconds": 6.964,
+     "recommendation_seconds": 604.707,
+     "whatif_plans": 159,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 3,
+     "kept": 1,
+     "early_stops": 1,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "baseline": 538.933,
+      "whatif": 0.084,
+      "build": 9.303,
+      "execute": 54.159
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey",
+       "bytes": 450371584
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.3433,
+      "q20": 3.3542
+     },
+     "time": "21:57",
+     "q01": [
+      5.5343,
+      5.5492,
+      5.5533
+     ],
+     "repeats": [
+      74.935,
+      76.6,
+      76.533
+     ],
+     "spread_percent": 2.18,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b10-r2": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 2,
+     "budget_bytes": 1626124049,
+     "database_bytes": 16261240499,
+     "workload_seconds": 74.07,
+     "finishers_seconds": 64.65,
+     "tuning_seconds": 74.07,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 450371584,
+     "estimated_bytes": 450371584,
+     "build_seconds": 7.079,
+     "recommendation_seconds": 618.541,
+     "whatif_plans": 159,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 3,
+     "kept": 1,
+     "early_stops": 1,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "baseline": 549.521,
+      "whatif": 0.088,
+      "build": 9.399,
+      "execute": 57.022
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey",
+       "bytes": 450371584
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.2001,
+      "q20": 3.2221
+     },
+     "time": "22:26",
+     "q01": [
+      5.5431,
+      5.5367,
+      5.5294
+     ],
+     "repeats": [
+      74.333,
+      74.598,
+      73.855
+     ],
+     "spread_percent": 1.0,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b10-r3": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 3,
+     "budget_bytes": 1626125688,
+     "database_bytes": 16261256883,
+     "workload_seconds": 78.36,
+     "finishers_seconds": 68.5,
+     "tuning_seconds": 78.36,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 450371584,
+     "estimated_bytes": 450371584,
+     "build_seconds": 6.864,
+     "recommendation_seconds": 614.786,
+     "whatif_plans": 159,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 3,
+     "kept": 1,
+     "early_stops": 1,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "baseline": 546.804,
+      "whatif": 0.089,
+      "build": 9.352,
+      "execute": 55.191
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey",
+       "bytes": 450371584
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.5229,
+      "q20": 3.3395
+     },
+     "time": "22:16",
+     "q01": [
+      5.5885,
+      5.6458,
+      5.5879
+     ],
+     "repeats": [
+      76.609,
+      77.679,
+      78.337
+     ],
+     "spread_percent": 2.22,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "greedy-b25-r1": {
+     "method": "greedy",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 4065301932,
+     "database_bytes": 16261207731,
+     "workload_seconds": 88.78,
+     "finishers_seconds": 73.46,
+     "tuning_seconds": 88.78,
+     "held_out_seconds": 0,
+     "slower_queries": 3,
+     "worst_regressions": [
+      {
+       "query": "q07",
+       "before": 1.9734500000000001,
+       "after": 7.2638
+      },
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.9229
+      },
+      {
+       "query": "q11",
+       "before": 0.3983,
+       "after": 1.1425
+      }
+     ],
+     "index_count": 5,
+     "index_bytes": 1320730624,
+     "estimated_bytes": 4017094656,
+     "build_seconds": 20.222,
+     "recommendation_seconds": 2.758,
+     "whatif_plans": 480,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 0,
+     "kept": 5,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      },
+      {
+       "table": "orders",
+       "columns": "o_custkey",
+       "bytes": 126083072
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_suppkey",
+       "bytes": 426090496
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.34,
+      "q20": 8.9862
+     },
+     "time": "22:03",
+     "q01": [
+      5.5355,
+      6.002,
+      5.5407
+     ],
+     "repeats": [
+      97.864,
+      91.999,
+      88.657
+     ],
+     "spread_percent": 10.01,
+     "stable": false,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "sized-b25-r1": {
+     "method": "sized",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 4065301932,
+     "database_bytes": 16261207731,
+     "workload_seconds": 81.89,
+     "finishers_seconds": 69.27,
+     "tuning_seconds": 81.89,
+     "held_out_seconds": 0,
+     "slower_queries": 6,
+     "worst_regressions": [
+      {
+       "query": "q15",
+       "before": 1.49285,
+       "after": 3.5056
+      },
+      {
+       "query": "q07",
+       "before": 1.9734500000000001,
+       "after": 3.6774
+      },
+      {
+       "query": "q06",
+       "before": 1.22105,
+       "after": 2.1213
+      }
+     ],
+     "index_count": 7,
+     "index_bytes": 3040624640,
+     "estimated_bytes": 3040624640,
+     "build_seconds": 37.64,
+     "recommendation_seconds": 54.976,
+     "whatif_plans": 887,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 9,
+     "kept": 9,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 0.597,
+      "build": 51.86
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      },
+      {
+       "table": "orders",
+       "columns": "o_custkey",
+       "bytes": 126083072
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_suppkey, l_shipdate",
+       "bytes": 1312268288
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_shipdate",
+       "bytes": 416858112
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_receiptdate",
+       "bytes": 416858112
+      }
+     ],
+     "q17_q20": {
+      "q17": 5.8102,
+      "q20": 6.8052
+     },
+     "time": "22:44",
+     "q01": [
+      5.5276,
+      5.5242,
+      5.5364
+     ],
+     "repeats": [
+      81.834,
+      81.706,
+      82.187
+     ],
+     "spread_percent": 0.59,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b25-r1": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 4065303980,
+     "database_bytes": 16261215923,
+     "workload_seconds": 68.66,
+     "finishers_seconds": 64.66,
+     "tuning_seconds": 68.66,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 1892671488,
+     "estimated_bytes": 1892671488,
+     "build_seconds": 12.797,
+     "recommendation_seconds": 860.72,
+     "whatif_plans": 241,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 10,
+     "kept": 2,
+     "early_stops": 2,
+     "close_decisions": 1,
+     "rejected_small_gains": [
+      {
+       "index": "lineitem(l_partkey, l_suppkey)",
+       "saved": 0.393,
+       "required": 0.704
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 538.513,
+      "whatif": 0.133,
+      "build": 99.507,
+      "execute": 219.615
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_quantity",
+       "bytes": 1892671488
+      }
+     ],
+     "q17_q20": {
+      "q17": 0.1059,
+      "q20": 3.894
+     },
+     "time": "23:00",
+     "q01": [
+      5.5303,
+      5.5344,
+      5.5331
+     ],
+     "repeats": [
+      68.96,
+      68.619,
+      68.745
+     ],
+     "spread_percent": 0.5,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b25-r2": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 2,
+     "budget_bytes": 4065310124,
+     "database_bytes": 16261240499,
+     "workload_seconds": 71.98,
+     "finishers_seconds": 62.88,
+     "tuning_seconds": 71.98,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 2,
+     "index_bytes": 713728000,
+     "estimated_bytes": 713728000,
+     "build_seconds": 10.294,
+     "recommendation_seconds": 739.544,
+     "whatif_plans": 319,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 9,
+     "kept": 3,
+     "early_stops": 2,
+     "close_decisions": 3,
+     "rejected_small_gains": [
+      {
+       "index": "part(p_name)",
+       "saved": 0.188,
+       "required": 0.345
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 544.081,
+      "whatif": 0.187,
+      "build": 42.576,
+      "execute": 149.9
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.2086,
+      "q20": 2.8878
+     },
+     "time": "22:55",
+     "q01": [
+      5.5276,
+      5.5353,
+      5.5265
+     ],
+     "repeats": [
+      72.099,
+      72.387,
+      71.893
+     ],
+     "spread_percent": 0.69,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b25-r3": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 3,
+     "budget_bytes": 4065314220,
+     "database_bytes": 16261256883,
+     "workload_seconds": 69.92,
+     "finishers_seconds": 65.79,
+     "tuning_seconds": 69.92,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 1892671488,
+     "estimated_bytes": 1892671488,
+     "build_seconds": 11.372,
+     "recommendation_seconds": 865.754,
+     "whatif_plans": 241,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 10,
+     "kept": 2,
+     "early_stops": 2,
+     "close_decisions": 2,
+     "rejected_small_gains": [
+      {
+       "index": "partsupp(ps_suppkey)",
+       "saved": 0.015,
+       "required": 0.36
+      },
+      {
+       "index": "lineitem(l_partkey, l_suppkey)",
+       "saved": 0.73,
+       "required": 0.74
+      },
+      {
+       "index": "lineitem(l_partkey, l_shipdate)",
+       "saved": 0.492,
+       "required": 0.74
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 543.976,
+      "whatif": 0.137,
+      "build": 102.317,
+      "execute": 216.103
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_quantity",
+       "bytes": 1892671488
+      }
+     ],
+     "q17_q20": {
+      "q17": 0.1075,
+      "q20": 4.0232
+     },
+     "time": "22:21",
+     "q01": [
+      5.6701,
+      5.601,
+      5.5329
+     ],
+     "repeats": [
+      72.238,
+      69.895,
+      68.005
+     ],
+     "spread_percent": 6.06,
+     "stable": false,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "greedy-b50-r1": {
+     "method": "greedy",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 8130612057,
+     "database_bytes": 16261224115,
+     "workload_seconds": 87.09,
+     "finishers_seconds": 69.07,
+     "tuning_seconds": 87.09,
+     "held_out_seconds": 0,
+     "slower_queries": 6,
+     "worst_regressions": [
+      {
+       "query": "q15",
+       "before": 1.49285,
+       "after": 3.5434
+      },
+      {
+       "query": "q07",
+       "before": 1.9734500000000001,
+       "after": 3.6642
+      },
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.8467
+      }
+     ],
+     "index_count": 7,
+     "index_bytes": 3040624640,
+     "estimated_bytes": 7151665152,
+     "build_seconds": 37.519,
+     "recommendation_seconds": 3.012,
+     "whatif_plans": 924,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 0,
+     "kept": 7,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      },
+      {
+       "table": "orders",
+       "columns": "o_custkey",
+       "bytes": 126083072
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_suppkey, l_shipdate",
+       "bytes": 1312268288
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_shipdate",
+       "bytes": 416858112
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_receiptdate",
+       "bytes": 416858112
+      }
+     ],
+     "q17_q20": {
+      "q17": 5.8723,
+      "q20": 12.1464
+     },
+     "time": "22:38",
+     "q01": [
+      5.5227,
+      5.5291,
+      5.5245
+     ],
+     "repeats": [
+      90.445,
+      86.728,
+      83.249
+     ],
+     "spread_percent": 8.3,
+     "stable": false,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "sized-b50-r1": {
+     "method": "sized",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 8130612057,
+     "database_bytes": 16261224115,
+     "workload_seconds": 84.12,
+     "finishers_seconds": 69.91,
+     "tuning_seconds": 84.12,
+     "held_out_seconds": 0,
+     "slower_queries": 6,
+     "worst_regressions": [
+      {
+       "query": "q15",
+       "before": 1.49285,
+       "after": 3.5575
+      },
+      {
+       "query": "q07",
+       "before": 1.9734500000000001,
+       "after": 3.6665
+      },
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.8484
+      }
+     ],
+     "index_count": 7,
+     "index_bytes": 3040624640,
+     "estimated_bytes": 3040624640,
+     "build_seconds": 37.709,
+     "recommendation_seconds": 54.108,
+     "whatif_plans": 949,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 9,
+     "kept": 9,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 0.628,
+      "build": 51.086
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "partsupp",
+       "columns": "ps_suppkey",
+       "bytes": 54829056
+      },
+      {
+       "table": "orders",
+       "columns": "o_custkey",
+       "bytes": 126083072
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_suppkey, l_shipdate",
+       "bytes": 1312268288
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_shipdate",
+       "bytes": 416858112
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      },
+      {
+       "table": "lineitem",
+       "columns": "l_receiptdate",
+       "bytes": 416858112
+      }
+     ],
+     "q17_q20": {
+      "q17": 5.8469,
+      "q20": 8.3581
+     },
+     "time": "22:32",
+     "q01": [
+      5.5238,
+      5.5268,
+      5.5257
+     ],
+     "repeats": [
+      84.041,
+      87.553,
+      83.666
+     ],
+     "spread_percent": 4.63,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b50-r1": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 8130612057,
+     "database_bytes": 16261224115,
+     "workload_seconds": 76.42,
+     "finishers_seconds": 65.82,
+     "tuning_seconds": 76.42,
+     "held_out_seconds": 0,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.4602
+      }
+     ],
+     "index_count": 2,
+     "index_bytes": 713728000,
+     "estimated_bytes": 713728000,
+     "build_seconds": 10.313,
+     "recommendation_seconds": 737.132,
+     "whatif_plans": 319,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 9,
+     "kept": 3,
+     "early_stops": 2,
+     "close_decisions": 3,
+     "rejected_small_gains": [
+      {
+       "index": "part(p_name)",
+       "saved": 0.168,
+       "required": 0.35
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 542.012,
+      "whatif": 0.189,
+      "build": 43.01,
+      "execute": 149.458
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.24,
+      "q20": 4.3555
+     },
+     "time": "21:52",
+     "q01": [
+      5.7171,
+      5.5295,
+      5.5328
+     ],
+     "repeats": [
+      76.112,
+      82.708,
+      76.958
+     ],
+     "spread_percent": 8.57,
+     "stable": false,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b50-r2": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 2,
+     "budget_bytes": 8130620249,
+     "database_bytes": 16261240499,
+     "workload_seconds": 68.82,
+     "finishers_seconds": 64.7,
+     "tuning_seconds": 68.82,
+     "held_out_seconds": 0,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 1,
+     "index_bytes": 1892671488,
+     "estimated_bytes": 1892671488,
+     "build_seconds": 11.294,
+     "recommendation_seconds": 902.206,
+     "whatif_plans": 248,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 11,
+     "kept": 2,
+     "early_stops": 3,
+     "close_decisions": 2,
+     "rejected_small_gains": [
+      {
+       "index": "lineitem(l_partkey, l_suppkey)",
+       "saved": 0.482,
+       "required": 0.714
+      },
+      {
+       "index": "lineitem(l_partkey, l_shipdate)",
+       "saved": 0.12,
+       "required": 0.714
+      },
+      {
+       "index": "lineitem(l_partkey, l_quantity, l_shipmode)",
+       "saved": 0.03,
+       "required": 0.469
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 537.768,
+      "whatif": 0.142,
+      "build": 124.889,
+      "execute": 236.042
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_quantity",
+       "bytes": 1892671488
+      }
+     ],
+     "q17_q20": {
+      "q17": 0.1085,
+      "q20": 4.004
+     },
+     "time": "22:50",
+     "q01": [
+      5.5363,
+      5.539,
+      5.535
+     ],
+     "repeats": [
+      68.78,
+      68.633,
+      69.698
+     ],
+     "spread_percent": 1.55,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    },
+    "feedback-b50-r3": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 3,
+     "budget_bytes": 8130628441,
+     "database_bytes": 16261256883,
+     "workload_seconds": 78.57,
+     "finishers_seconds": 69.08,
+     "tuning_seconds": 78.57,
+     "held_out_seconds": 0,
+     "slower_queries": 2,
+     "worst_regressions": [
+      {
+       "query": "q01",
+       "before": 5.513999999999999,
+       "after": 6.6172
+      },
+      {
+       "query": "q05",
+       "before": 0.94265,
+       "after": 1.5195
+      }
+     ],
+     "index_count": 2,
+     "index_bytes": 713728000,
+     "estimated_bytes": 713728000,
+     "build_seconds": 10.361,
+     "recommendation_seconds": 739.151,
+     "whatif_plans": 319,
+     "llm_tokens": 0,
+     "candidates": 38,
+     "tuning_queries": 22,
+     "trials": 9,
+     "kept": 3,
+     "early_stops": 2,
+     "close_decisions": 2,
+     "rejected_small_gains": [
+      {
+       "index": "part(p_name)",
+       "saved": 0.145,
+       "required": 0.359
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 546.447,
+      "whatif": 0.192,
+      "build": 42.927,
+      "execute": 146.857
+     },
+     "indexes": [
+      {
+       "table": "lineitem",
+       "columns": "l_partkey, l_suppkey",
+       "bytes": 608681984
+      },
+      {
+       "table": "orders",
+       "columns": "o_orderdate",
+       "bytes": 105046016
+      }
+     ],
+     "q17_q20": {
+      "q17": 6.3068,
+      "q20": 3.1884
+     },
+     "time": "21:47",
+     "q01": [
+      7.6743,
+      6.6172,
+      6.5658
+     ],
+     "repeats": [
+      77.675,
+      82.319,
+      77.956
+     ],
+     "spread_percent": 5.96,
+     "stable": false,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 22
+    }
+   },
+   "maintenance": {
+    "baseline": {
+     "insert": 2.932,
+     "delete": 0.019,
+     "vacuum": 0.642,
+     "rows_inserted": 75566
+    },
+    "greedy-b10-r1": {
+     "insert": 3.145,
+     "delete": 0.018,
+     "vacuum": 0.958,
+     "rows_inserted": 75566
+    },
+    "sized-b10-r1": {
+     "insert": 3.143,
+     "delete": 0.018,
+     "vacuum": 0.999,
+     "rows_inserted": 75566
+    },
+    "feedback-b10-r1": {
+     "insert": 3.128,
+     "delete": 0.018,
+     "vacuum": 0.945,
+     "rows_inserted": 75566
+    },
+    "feedback-b10-r2": {
+     "insert": 3.084,
+     "delete": 0.018,
+     "vacuum": 0.956,
+     "rows_inserted": 75566
+    },
+    "feedback-b10-r3": {
+     "insert": 3.101,
+     "delete": 0.018,
+     "vacuum": 0.968,
+     "rows_inserted": 75566
+    },
+    "greedy-b25-r1": {
+     "insert": 3.313,
+     "delete": 0.018,
+     "vacuum": 1.196,
+     "rows_inserted": 75566
+    },
+    "sized-b25-r1": {
+     "insert": 3.644,
+     "delete": 0.027,
+     "vacuum": 1.453,
+     "rows_inserted": 75566
+    },
+    "feedback-b25-r1": {
+     "insert": 3.323,
+     "delete": 0.018,
+     "vacuum": 1.412,
+     "rows_inserted": 75566
+    },
+    "feedback-b25-r2": {
+     "insert": 3.217,
+     "delete": 0.028,
+     "vacuum": 1.184,
+     "rows_inserted": 75566
+    },
+    "feedback-b25-r3": {
+     "insert": 3.271,
+     "delete": 0.026,
+     "vacuum": 1.424,
+     "rows_inserted": 75566
+    },
+    "greedy-b50-r1": {
+     "insert": 3.709,
+     "delete": 0.018,
+     "vacuum": 1.465,
+     "rows_inserted": 75566
+    },
+    "sized-b50-r1": {
+     "insert": 3.776,
+     "delete": 0.018,
+     "vacuum": 1.471,
+     "rows_inserted": 75566
+    },
+    "feedback-b50-r1": {
+     "insert": 3.193,
+     "delete": 0.018,
+     "vacuum": 1.18,
+     "rows_inserted": 75566
+    },
+    "feedback-b50-r2": {
+     "insert": 3.25,
+     "delete": 0.027,
+     "vacuum": 1.398,
+     "rows_inserted": 75566
+    },
+    "feedback-b50-r3": {
+     "insert": 3.211,
+     "delete": 0.018,
+     "vacuum": 1.157,
+     "rows_inserted": 75566
+    }
+   },
+   "comparisons": {
+    "sized-b10-r1": {
+     "ratio": 0.9894143224988962,
+     "noise_interval": [
+      0.9591915199163713,
+      1.0220121015995012
+     ],
+     "mix_interval": [
+      0.9561378564430973,
+      1.0302451192551088
+     ],
+     "geomean_ratio": 0.97798204695152,
+     "geomean_interval": [
+      0.8716835091274331,
+      1.078376197538412
+     ],
+     "wilcoxon_p": 0.1676512708771409,
+     "wilcoxon_n": 22,
+     "faster": 1,
+     "slower": 2,
+     "every_repeat_faster": false,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b10-r1": {
+     "ratio": 0.7872364409495171,
+     "noise_interval": [
+      0.7814434973509776,
+      0.8095166231691191
+     ],
+     "mix_interval": [
+      0.5132709785524106,
+      0.9866635878945047
+     ],
+     "geomean_ratio": 0.8745522384601024,
+     "geomean_interval": [
+      0.7153054613620983,
+      0.9934850988923212
+     ],
+     "wilcoxon_p": 0.03924880796096686,
+     "wilcoxon_n": 22,
+     "faster": 3,
+     "slower": 0,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b10-r2": {
+     "ratio": 0.7731479500295901,
+     "noise_interval": [
+      0.7661135604597777,
+      0.7872625241375821
+     ],
+     "mix_interval": [
+      0.5156312744565252,
+      0.9686428248174785
+     ],
+     "geomean_ratio": 0.8594809129231596,
+     "geomean_interval": [
+      0.7076230810206025,
+      0.9762850563669433
+     ],
+     "wilcoxon_p": 0.0013844833456411801,
+     "wilcoxon_n": 22,
+     "faster": 4,
+     "slower": 0,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b10-r3": {
+     "ratio": 0.8178891896038669,
+     "noise_interval": [
+      0.7958079117262901,
+      0.826808816990281
+     ],
+     "mix_interval": [
+      0.544135358794048,
+      1.0246216153969834
+     ],
+     "geomean_ratio": 0.9043177034762887,
+     "geomean_interval": [
+      0.736418891218244,
+      1.0279105940242494
+     ],
+     "wilcoxon_p": 0.14853614643738036,
+     "wilcoxon_n": 22,
+     "faster": 2,
+     "slower": 0,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "sized-b25-r1": {
+     "ratio": 0.9223205506391348,
+     "noise_interval": [
+      0.8267424096799975,
+      0.925646467650328
+     ],
+     "mix_interval": [
+      0.8249390216482839,
+      1.0341157429307521
+     ],
+     "geomean_ratio": 0.9640624549467162,
+     "geomean_interval": [
+      0.8551556115939554,
+      1.0934659321276239
+     ],
+     "wilcoxon_p": 0.12304482776906911,
+     "wilcoxon_n": 22,
+     "faster": 4,
+     "slower": 4,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b25-r1": {
+     "ratio": 0.7733625728030132,
+     "noise_interval": [
+      0.692986576775281,
+      0.7783677934407203
+     ],
+     "mix_interval": [
+      0.567459070385975,
+      0.9440180713158253
+     ],
+     "geomean_ratio": 0.706979923777127,
+     "geomean_interval": [
+      0.4561396807852959,
+      0.9667902462276216
+     ],
+     "wilcoxon_p": 0.007397125156982448,
+     "wilcoxon_n": 22,
+     "faster": 8,
+     "slower": 2,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b25-r2": {
+     "ratio": 0.8107375081799556,
+     "noise_interval": [
+      0.7266833707561425,
+      0.8149221218718831
+     ],
+     "mix_interval": [
+      0.6439631373772791,
+      0.9386234840757112
+     ],
+     "geomean_ratio": 0.8250190982527763,
+     "geomean_interval": [
+      0.6847517785943401,
+      0.9729400126426284
+     ],
+     "wilcoxon_p": 0.00048291680931931107,
+     "wilcoxon_n": 22,
+     "faster": 7,
+     "slower": 1,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b25-r3": {
+     "ratio": 0.7875182605894524,
+     "noise_interval": [
+      0.7021593537317528,
+      0.7968084314605525
+     ],
+     "mix_interval": [
+      0.5876322898554213,
+      0.9644695066286426
+     ],
+     "geomean_ratio": 0.7216832228408956,
+     "geomean_interval": [
+      0.46588338814123526,
+      0.9842946180489187
+     ],
+     "wilcoxon_p": 0.015576468116855454,
+     "wilcoxon_n": 22,
+     "faster": 8,
+     "slower": 3,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "sized-b50-r1": {
+     "ratio": 0.9658680420799299,
+     "noise_interval": [
+      0.9188101343818501,
+      1.0539571962514915
+     ],
+     "mix_interval": [
+      0.8774231652590492,
+      1.0242630435373392
+     ],
+     "geomean_ratio": 0.9794234302847589,
+     "geomean_interval": [
+      0.943037189817077,
+      1.0026772134713007
+     ],
+     "wilcoxon_p": 0.23047393117047538,
+     "wilcoxon_n": 21,
+     "faster": 1,
+     "slower": 0,
+     "every_repeat_faster": false,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b50-r1": {
+     "ratio": 0.877439104205467,
+     "noise_interval": [
+      0.8339203074577112,
+      0.9987079590444673
+     ],
+     "mix_interval": [
+      0.6734674344572236,
+      1.0261186390518193
+     ],
+     "geomean_ratio": 0.8691601375564874,
+     "geomean_interval": [
+      0.7237690242728474,
+      1.0457170176850314
+     ],
+     "wilcoxon_p": 0.32207523283525596,
+     "wilcoxon_n": 22,
+     "faster": 9,
+     "slower": 2,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b50-r2": {
+     "ratio": 0.7901698675184922,
+     "noise_interval": [
+      0.7564025553804034,
+      0.8412107503385117
+     ],
+     "mix_interval": [
+      0.563570939617743,
+      0.9744830990603865
+     ],
+     "geomean_ratio": 0.7156125417925013,
+     "geomean_interval": [
+      0.46606114516331437,
+      0.9837548393359437
+     ],
+     "wilcoxon_p": 0.057532856885374246,
+     "wilcoxon_n": 22,
+     "faster": 11,
+     "slower": 4,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    },
+    "feedback-b50-r3": {
+     "ratio": 0.9021740378498911,
+     "noise_interval": [
+      0.8606347300614041,
+      0.9732717634450366
+     ],
+     "mix_interval": [
+      0.6769847334658681,
+      1.0667131644943826
+     ],
+     "geomean_ratio": 0.8965101149270405,
+     "geomean_interval": [
+      0.735479808006766,
+      1.0830164860467826
+     ],
+     "wilcoxon_p": 0.44549752117368835,
+     "wilcoxon_n": 22,
+     "faster": 9,
+     "slower": 5,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 22
+    }
+   },
+   "groups": {
+    "10": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "25": [
+     [
+      1,
+      3
+     ],
+     [
+      2
+     ]
+    ],
+    "50": [
+     [
+      1,
+      3
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "drift_analysis": {
+    "top_queries": [
+     "q09",
+     "q18",
+     "q13"
+    ],
+    "top_share_percent": 95.3,
+    "top_changes": [
+     {
+      "query": "q09",
+      "start": 41.4821,
+      "end": 37.6869
+     },
+     {
+      "query": "q18",
+      "start": 17.8491,
+      "end": 16.7853
+     },
+     {
+      "query": "q13",
+      "start": 12.6886,
+      "end": 11.7262
+     }
+    ]
+   }
+  },
+  "job": {
+   "label": "JOB",
+   "queries": 113,
+   "finishers": 113,
+   "held_out_queries": 33,
+   "drift_percent": -2.45,
+   "baseline": {
+    "start": {
+     "total": 101.49,
+     "finishers": 101.49,
+     "tuning": 57.27,
+     "held_out": 44.22,
+     "time": "01:29",
+     "repeats": [
+      101.331,
+      102.677,
+      101.175
+     ],
+     "spread_percent": 1.48,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "end": {
+     "total": 99.01,
+     "finishers": 99.01,
+     "tuning": 57.49,
+     "held_out": 41.52,
+     "time": "02:33",
+     "repeats": [
+      99.3,
+      98.851,
+      98.331
+     ],
+     "spread_percent": 0.98,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    }
+   },
+   "environment": {
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "hypopg": "1.4.5",
+    "memory_limit_bytes": 25769803776,
+    "cpus": "0-7",
+    "settings": {
+     "autovacuum": "off",
+     "effective_cache_size": "18GB",
+     "effective_io_concurrency": "200",
+     "hash_mem_multiplier": "2",
+     "jit": "off",
+     "maintenance_work_mem": "2GB",
+     "max_parallel_workers": "8",
+     "max_parallel_workers_per_gather": "4",
+     "random_page_cost": "4",
+     "shared_buffers": "6GB",
+     "wal_level": "minimal",
+     "work_mem": "128MB"
+    }
+   },
+   "configs": {
+    "greedy-b10-r1": {
+     "method": "greedy",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 718768299,
+     "database_bytes": 7187682995,
+     "workload_seconds": 46.81,
+     "finishers_seconds": 46.81,
+     "tuning_seconds": 30.52,
+     "held_out_seconds": 16.29,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "28a",
+       "before": 0.6222000000000001,
+       "after": 1.5371
+      }
+     ],
+     "index_count": 9,
+     "index_bytes": 384606208,
+     "estimated_bytes": 676798464,
+     "build_seconds": 2.701,
+     "recommendation_seconds": 59.364,
+     "whatif_plans": 5739,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 0,
+     "kept": 9,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:53",
+     "q01": [],
+     "repeats": [
+      47.083,
+      46.842,
+      46.74
+     ],
+     "spread_percent": 0.73,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "sized-b10-r1": {
+     "method": "sized",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 718768299,
+     "database_bytes": 7187682995,
+     "workload_seconds": 43.98,
+     "finishers_seconds": 43.98,
+     "tuning_seconds": 28.41,
+     "held_out_seconds": 15.57,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 13,
+     "index_bytes": 537534464,
+     "estimated_bytes": 537534464,
+     "build_seconds": 4.005,
+     "recommendation_seconds": 98.697,
+     "whatif_plans": 8329,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 16,
+     "kept": 16,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 92.78,
+      "build": 4.624
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "title",
+       "columns": "production_year",
+       "bytes": 17596416
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:21",
+     "q01": [],
+     "repeats": [
+      44.299,
+      43.761,
+      44.038
+     ],
+     "spread_percent": 1.22,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b10-r1": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 1,
+     "budget_bytes": 718769118,
+     "database_bytes": 7187691187,
+     "workload_seconds": 50.14,
+     "finishers_seconds": 50.14,
+     "tuning_seconds": 32.79,
+     "held_out_seconds": 17.34,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 8,
+     "index_bytes": 380092416,
+     "estimated_bytes": 380092416,
+     "build_seconds": 2.91,
+     "recommendation_seconds": 480.244,
+     "whatif_plans": 3837,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 14,
+     "kept": 8,
+     "early_stops": 1,
+     "close_decisions": 7,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.027,
+       "required": 0.243
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.42,
+       "required": 1.099
+      },
+      {
+       "index": "movie_keyword(movie_id)",
+       "saved": 0.159,
+       "required": 0.252
+      },
+      {
+       "index": "movie_companies(company_id)",
+       "saved": 0.039,
+       "required": 0.151
+      },
+      {
+       "index": "title(production_year)",
+       "saved": 0.032,
+       "required": 0.151
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 161.772,
+      "whatif": 32.17,
+      "build": 5.405,
+      "execute": 273.494
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:40",
+     "q01": [],
+     "repeats": [
+      50.156,
+      50.207,
+      50.13
+     ],
+     "spread_percent": 0.15,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b10-r2": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 2,
+     "budget_bytes": 718772395,
+     "database_bytes": 7187723955,
+     "workload_seconds": 49.97,
+     "finishers_seconds": 49.97,
+     "tuning_seconds": 32.74,
+     "held_out_seconds": 17.22,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 8,
+     "index_bytes": 380092416,
+     "estimated_bytes": 380092416,
+     "build_seconds": 2.918,
+     "recommendation_seconds": 495.887,
+     "whatif_plans": 3837,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 14,
+     "kept": 8,
+     "early_stops": 1,
+     "close_decisions": 7,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.012,
+       "required": 0.254
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.242,
+       "required": 1.127
+      },
+      {
+       "index": "movie_keyword(movie_id)",
+       "saved": 0.059,
+       "required": 0.262
+      },
+      {
+       "index": "movie_companies(company_id)",
+       "saved": 0.04,
+       "required": 0.157
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 167.548,
+      "whatif": 32.155,
+      "build": 5.098,
+      "execute": 283.588
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:30",
+     "q01": [],
+     "repeats": [
+      50.036,
+      50.014,
+      49.938
+     ],
+     "spread_percent": 0.2,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b10-r3": {
+     "method": "feedback",
+     "budget": 10,
+     "run": 3,
+     "budget_bytes": 718774033,
+     "database_bytes": 7187740339,
+     "workload_seconds": 50.19,
+     "finishers_seconds": 50.19,
+     "tuning_seconds": 32.88,
+     "held_out_seconds": 17.31,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 8,
+     "index_bytes": 380092416,
+     "estimated_bytes": 380092416,
+     "build_seconds": 2.904,
+     "recommendation_seconds": 498.325,
+     "whatif_plans": 3837,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 14,
+     "kept": 8,
+     "early_stops": 1,
+     "close_decisions": 7,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.072,
+       "required": 0.257
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.372,
+       "required": 1.132
+      },
+      {
+       "index": "movie_keyword(movie_id)",
+       "saved": 0.169,
+       "required": 0.265
+      },
+      {
+       "index": "movie_companies(company_id)",
+       "saved": 0.04,
+       "required": 0.158
+      },
+      {
+       "index": "title(production_year)",
+       "saved": 0.018,
+       "required": 0.158
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 168.011,
+      "whatif": 32.16,
+      "build": 5.12,
+      "execute": 285.559
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:46",
+     "q01": [],
+     "repeats": [
+      50.231,
+      50.262,
+      50.179
+     ],
+     "spread_percent": 0.17,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "greedy-b25-r1": {
+     "method": "greedy",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 1796922796,
+     "database_bytes": 7187691187,
+     "workload_seconds": 80.52,
+     "finishers_seconds": 80.52,
+     "tuning_seconds": 48.23,
+     "held_out_seconds": 32.29,
+     "slower_queries": 17,
+     "worst_regressions": [
+      {
+       "query": "16b",
+       "before": 1.4078,
+       "after": 7.1868
+      },
+      {
+       "query": "17a",
+       "before": 1.06615,
+       "after": 4.6672
+      },
+      {
+       "query": "17e",
+       "before": 1.04995,
+       "after": 4.6344
+      }
+     ],
+     "index_count": 16,
+     "index_bytes": 827195392,
+     "estimated_bytes": 1782505472,
+     "build_seconds": 7.366,
+     "recommendation_seconds": 109.202,
+     "whatif_plans": 9731,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 0,
+     "kept": 16,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "cast_info",
+       "columns": "movie_id",
+       "bytes": 299573248
+      },
+      {
+       "table": "movie_link",
+       "columns": "movie_id",
+       "bytes": 352256
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "company_name",
+       "columns": "country_code, id",
+       "bytes": 7438336
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "company_name",
+       "columns": "name",
+       "bytes": 9068544
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "info",
+       "bytes": 13656064
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:16",
+     "q01": [],
+     "repeats": [
+      80.753,
+      80.496,
+      80.393
+     ],
+     "spread_percent": 0.45,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "sized-b25-r1": {
+     "method": "sized",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 1796922796,
+     "database_bytes": 7187691187,
+     "workload_seconds": 80.9,
+     "finishers_seconds": 80.9,
+     "tuning_seconds": 47.81,
+     "held_out_seconds": 33.1,
+     "slower_queries": 18,
+     "worst_regressions": [
+      {
+       "query": "16b",
+       "before": 1.4078,
+       "after": 7.162
+      },
+      {
+       "query": "17a",
+       "before": 1.06615,
+       "after": 4.7053
+      },
+      {
+       "query": "17e",
+       "before": 1.04995,
+       "after": 4.6077
+      }
+     ],
+     "index_count": 20,
+     "index_bytes": 1228963840,
+     "estimated_bytes": 1228963840,
+     "build_seconds": 11.663,
+     "recommendation_seconds": 181.696,
+     "whatif_plans": 13597,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 25,
+     "kept": 25,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 168.042,
+      "build": 12.379
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "cast_info",
+       "columns": "movie_id",
+       "bytes": 299573248
+      },
+      {
+       "table": "movie_link",
+       "columns": "movie_id",
+       "bytes": 352256
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id, note",
+       "bytes": 40386560
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "company_name",
+       "columns": "country_code, id",
+       "bytes": 7438336
+      },
+      {
+       "table": "cast_info",
+       "columns": "role_id",
+       "bytes": 251191296
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "company_name",
+       "columns": "name",
+       "bytes": 9068544
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "info",
+       "bytes": 13656064
+      },
+      {
+       "table": "title",
+       "columns": "production_year",
+       "bytes": 17596416
+      },
+      {
+       "table": "movie_info",
+       "columns": "info_type_id",
+       "bytes": 102858752
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:24",
+     "q01": [],
+     "repeats": [
+      80.873,
+      81.252,
+      80.784
+     ],
+     "spread_percent": 0.58,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b25-r1": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 1,
+     "budget_bytes": 1796922796,
+     "database_bytes": 7187691187,
+     "workload_seconds": 50.08,
+     "finishers_seconds": 50.08,
+     "tuning_seconds": 23.76,
+     "held_out_seconds": 26.33,
+     "slower_queries": 2,
+     "worst_regressions": [
+      {
+       "query": "26c",
+       "before": 0.73795,
+       "after": 9.656
+      },
+      {
+       "query": "29c",
+       "before": 1.35255,
+       "after": 3.085
+      }
+     ],
+     "index_count": 13,
+     "index_bytes": 1100677120,
+     "estimated_bytes": 1100677120,
+     "build_seconds": 9.409,
+     "recommendation_seconds": 672.19,
+     "whatif_plans": 6736,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 22,
+     "kept": 13,
+     "early_stops": 2,
+     "close_decisions": 9,
+     "rejected_small_gains": [
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.362,
+       "required": 0.962
+      },
+      {
+       "index": "char_name(name)",
+       "saved": 0.06,
+       "required": 0.112
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 162.637,
+      "whatif": 62.537,
+      "build": 25.064,
+      "execute": 410.288
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:06",
+     "q01": [],
+     "repeats": [
+      50.158,
+      50.117,
+      49.968
+     ],
+     "spread_percent": 0.38,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b25-r2": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 2,
+     "budget_bytes": 1796933036,
+     "database_bytes": 7187732147,
+     "workload_seconds": 49.73,
+     "finishers_seconds": 49.73,
+     "tuning_seconds": 23.45,
+     "held_out_seconds": 26.28,
+     "slower_queries": 2,
+     "worst_regressions": [
+      {
+       "query": "26c",
+       "before": 0.73795,
+       "after": 9.644
+      },
+      {
+       "query": "29c",
+       "before": 1.35255,
+       "after": 3.0787
+      }
+     ],
+     "index_count": 13,
+     "index_bytes": 1100677120,
+     "estimated_bytes": 1100677120,
+     "build_seconds": 9.485,
+     "recommendation_seconds": 680.176,
+     "whatif_plans": 6736,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 22,
+     "kept": 13,
+     "early_stops": 2,
+     "close_decisions": 9,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.024,
+       "required": 0.253
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.258,
+       "required": 0.947
+      },
+      {
+       "index": "char_name(name)",
+       "saved": 0.057,
+       "required": 0.111
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 166.232,
+      "whatif": 62.56,
+      "build": 25.419,
+      "execute": 414.256
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:36",
+     "q01": [],
+     "repeats": [
+      49.86,
+      49.725,
+      49.704
+     ],
+     "spread_percent": 0.31,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b25-r3": {
+     "method": "feedback",
+     "budget": 25,
+     "run": 3,
+     "budget_bytes": 1796941228,
+     "database_bytes": 7187764915,
+     "workload_seconds": 41.34,
+     "finishers_seconds": 41.34,
+     "tuning_seconds": 24.61,
+     "held_out_seconds": 16.73,
+     "slower_queries": 0,
+     "worst_regressions": [],
+     "index_count": 10,
+     "index_bytes": 945905664,
+     "estimated_bytes": 945905664,
+     "build_seconds": 8.378,
+     "recommendation_seconds": 667.722,
+     "whatif_plans": 5152,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 21,
+     "kept": 10,
+     "early_stops": 3,
+     "close_decisions": 8,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.037,
+       "required": 0.253
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.217,
+       "required": 0.95
+      },
+      {
+       "index": "movie_keyword(movie_id)",
+       "saved": 0.214,
+       "required": 0.237
+      },
+      {
+       "index": "movie_companies(company_id)",
+       "saved": 0.04,
+       "required": 0.12
+      },
+      {
+       "index": "title(title)",
+       "saved": 0.083,
+       "required": 0.118
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 166.21,
+      "whatif": 44.07,
+      "build": 34.127,
+      "execute": 412.348
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "info",
+       "bytes": 13656064
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:10",
+     "q01": [],
+     "repeats": [
+      41.336,
+      41.384,
+      41.422
+     ],
+     "spread_percent": 0.21,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "greedy-b50-r1": {
+     "method": "greedy",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 3593849689,
+     "database_bytes": 7187699379,
+     "workload_seconds": 75.12,
+     "finishers_seconds": 75.12,
+     "tuning_seconds": 44.27,
+     "held_out_seconds": 30.85,
+     "slower_queries": 16,
+     "worst_regressions": [
+      {
+       "query": "16b",
+       "before": 1.4078,
+       "after": 6.544
+      },
+      {
+       "query": "17a",
+       "before": 1.06615,
+       "after": 4.6794
+      },
+      {
+       "query": "17e",
+       "before": 1.04995,
+       "after": 4.5845
+      }
+     ],
+     "index_count": 19,
+     "index_bytes": 1448419328,
+     "estimated_bytes": 3547529216,
+     "build_seconds": 12.729,
+     "recommendation_seconds": 155.201,
+     "whatif_plans": 12959,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 0,
+     "kept": 19,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": null,
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "cast_info",
+       "columns": "movie_id",
+       "bytes": 299573248
+      },
+      {
+       "table": "movie_link",
+       "columns": "movie_id",
+       "bytes": 352256
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id, name",
+       "bytes": 36855808
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "company_name",
+       "columns": "country_code, id",
+       "bytes": 7438336
+      },
+      {
+       "table": "cast_info",
+       "columns": "role_id",
+       "bytes": 251191296
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "company_name",
+       "columns": "name",
+       "bytes": 9068544
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "info",
+       "bytes": 13656064
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:01",
+     "q01": [],
+     "repeats": [
+      75.273,
+      74.596,
+      75.418
+     ],
+     "spread_percent": 1.09,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "sized-b50-r1": {
+     "method": "sized",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 3593849689,
+     "database_bytes": 7187699379,
+     "workload_seconds": 75.07,
+     "finishers_seconds": 75.07,
+     "tuning_seconds": 43.61,
+     "held_out_seconds": 31.45,
+     "slower_queries": 16,
+     "worst_regressions": [
+      {
+       "query": "16b",
+       "before": 1.4078,
+       "after": 6.5829
+      },
+      {
+       "query": "17a",
+       "before": 1.06615,
+       "after": 4.7261
+      },
+      {
+       "query": "17e",
+       "before": 1.04995,
+       "after": 4.5881
+      }
+     ],
+     "index_count": 22,
+     "index_bytes": 1742807040,
+     "estimated_bytes": 1742807040,
+     "build_seconds": 15.511,
+     "recommendation_seconds": 233.587,
+     "whatif_plans": 16852,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 28,
+     "kept": 28,
+     "early_stops": 0,
+     "close_decisions": 0,
+     "rejected_small_gains": [],
+     "phase_seconds": {
+      "whatif": 213.283,
+      "build": 18.921
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "keyword",
+       "columns": "keyword, id",
+       "bytes": 5464064
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id, movie_id",
+       "bytes": 101629952
+      },
+      {
+       "table": "cast_info",
+       "columns": "movie_id",
+       "bytes": 299573248
+      },
+      {
+       "table": "movie_link",
+       "columns": "movie_id",
+       "bytes": 352256
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id, name",
+       "bytes": 36855808
+      },
+      {
+       "table": "complete_cast",
+       "columns": "movie_id, status_id",
+       "bytes": 2908160
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "company_name",
+       "columns": "country_code, id",
+       "bytes": 7438336
+      },
+      {
+       "table": "cast_info",
+       "columns": "role_id",
+       "bytes": 251191296
+      },
+      {
+       "table": "title",
+       "columns": "title",
+       "bytes": 71073792
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "company_name",
+       "columns": "name",
+       "bytes": 9068544
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "info",
+       "bytes": 13656064
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id, note",
+       "bytes": 479551488
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "title",
+       "columns": "production_year",
+       "bytes": 17596416
+      },
+      {
+       "table": "movie_info",
+       "columns": "info_type_id",
+       "bytes": 102858752
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:56",
+     "q01": [],
+     "repeats": [
+      75.185,
+      75.092,
+      74.882
+     ],
+     "spread_percent": 0.4,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b50-r1": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 1,
+     "budget_bytes": 3593861977,
+     "database_bytes": 7187723955,
+     "workload_seconds": 42.13,
+     "finishers_seconds": 42.13,
+     "tuning_seconds": 20.6,
+     "held_out_seconds": 21.52,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "26c",
+       "before": 0.73795,
+       "after": 9.6347
+      }
+     ],
+     "index_count": 13,
+     "index_bytes": 1316028416,
+     "estimated_bytes": 1316028416,
+     "build_seconds": 12.81,
+     "recommendation_seconds": 804.997,
+     "whatif_plans": 7181,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 28,
+     "kept": 13,
+     "early_stops": 4,
+     "close_decisions": 9,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.054,
+       "required": 0.255
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.202,
+       "required": 0.947
+      },
+      {
+       "index": "char_name(name)",
+       "saved": 0.065,
+       "required": 0.098
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 167.978,
+      "whatif": 67.689,
+      "build": 78.268,
+      "execute": 475.898
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "cast_info",
+       "columns": "note",
+       "bytes": 286425088
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:50",
+     "q01": [],
+     "repeats": [
+      42.122,
+      42.17,
+      42.141
+     ],
+     "spread_percent": 0.11,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b50-r2": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 2,
+     "budget_bytes": 3593866073,
+     "database_bytes": 7187732147,
+     "workload_seconds": 42.32,
+     "finishers_seconds": 42.32,
+     "tuning_seconds": 20.65,
+     "held_out_seconds": 21.67,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "26c",
+       "before": 0.73795,
+       "after": 9.7617
+      }
+     ],
+     "index_count": 13,
+     "index_bytes": 1316028416,
+     "estimated_bytes": 1316028416,
+     "build_seconds": 12.768,
+     "recommendation_seconds": 801.303,
+     "whatif_plans": 7181,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 28,
+     "kept": 13,
+     "early_stops": 4,
+     "close_decisions": 10,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.038,
+       "required": 0.254
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.261,
+       "required": 0.948
+      },
+      {
+       "index": "char_name(name)",
+       "saved": 0.065,
+       "required": 0.098
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 167.882,
+      "whatif": 67.693,
+      "build": 78.101,
+      "execute": 472.484
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "cast_info",
+       "columns": "note",
+       "bytes": 286425088
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      }
+     ],
+     "q17_q20": {},
+     "time": "02:13",
+     "q01": [],
+     "repeats": [
+      42.315,
+      42.368,
+      42.402
+     ],
+     "spread_percent": 0.21,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    },
+    "feedback-b50-r3": {
+     "method": "feedback",
+     "budget": 50,
+     "run": 3,
+     "budget_bytes": 3593882457,
+     "database_bytes": 7187764915,
+     "workload_seconds": 42.1,
+     "finishers_seconds": 42.1,
+     "tuning_seconds": 20.59,
+     "held_out_seconds": 21.51,
+     "slower_queries": 1,
+     "worst_regressions": [
+      {
+       "query": "26c",
+       "before": 0.73795,
+       "after": 9.6187
+      }
+     ],
+     "index_count": 13,
+     "index_bytes": 1316028416,
+     "estimated_bytes": 1316028416,
+     "build_seconds": 12.712,
+     "recommendation_seconds": 800.072,
+     "whatif_plans": 7181,
+     "llm_tokens": 0,
+     "candidates": 46,
+     "tuning_queries": 80,
+     "trials": 28,
+     "kept": 13,
+     "early_stops": 4,
+     "close_decisions": 10,
+     "rejected_small_gains": [
+      {
+       "index": "complete_cast(movie_id)",
+       "saved": 0.055,
+       "required": 0.255
+      },
+      {
+       "index": "movie_keyword(keyword_id, movie_id)",
+       "saved": 0.206,
+       "required": 0.951
+      },
+      {
+       "index": "char_name(name)",
+       "saved": 0.063,
+       "required": 0.098
+      }
+     ],
+     "phase_seconds": {
+      "baseline": 166.108,
+      "whatif": 67.74,
+      "build": 78.297,
+      "execute": 472.79
+     },
+     "indexes": [
+      {
+       "table": "movie_companies",
+       "columns": "movie_id",
+       "bytes": 42106880
+      },
+      {
+       "table": "movie_info",
+       "columns": "movie_id",
+       "bytes": 152887296
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "keyword_id",
+       "bytes": 34414592
+      },
+      {
+       "table": "aka_name",
+       "columns": "person_id",
+       "bytes": 17293312
+      },
+      {
+       "table": "movie_info_idx",
+       "columns": "movie_id",
+       "bytes": 22667264
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_id",
+       "bytes": 327639040
+      },
+      {
+       "table": "aka_title",
+       "columns": "movie_id",
+       "bytes": 6553600
+      },
+      {
+       "table": "movie_keyword",
+       "columns": "movie_id",
+       "bytes": 41426944
+      },
+      {
+       "table": "person_info",
+       "columns": "note",
+       "bytes": 22020096
+      },
+      {
+       "table": "movie_companies",
+       "columns": "company_id",
+       "bytes": 22831104
+      },
+      {
+       "table": "cast_info",
+       "columns": "note",
+       "bytes": 286425088
+      },
+      {
+       "table": "cast_info",
+       "columns": "person_role_id",
+       "bytes": 306667520
+      },
+      {
+       "table": "person_info",
+       "columns": "person_id",
+       "bytes": 33095680
+      }
+     ],
+     "q17_q20": {},
+     "time": "01:43",
+     "q01": [],
+     "repeats": [
+      42.131,
+      42.149,
+      42.094
+     ],
+     "spread_percent": 0.13,
+     "stable": true,
+     "timed_out": [],
+     "mismatches": 0,
+     "verified": 113
+    }
+   },
+   "maintenance": {
+    "baseline": {
+     "insert": 0.153,
+     "delete": 0.014,
+     "vacuum": 0.423,
+     "rows_inserted": 59922
+    },
+    "greedy-b10-r1": {
+     "insert": 0.19,
+     "delete": 0.014,
+     "vacuum": 0.461,
+     "rows_inserted": 59922
+    },
+    "sized-b10-r1": {
+     "insert": 0.19,
+     "delete": 0.013,
+     "vacuum": 0.468,
+     "rows_inserted": 59922
+    },
+    "feedback-b10-r1": {
+     "insert": 0.179,
+     "delete": 0.013,
+     "vacuum": 0.447,
+     "rows_inserted": 59922
+    },
+    "feedback-b10-r2": {
+     "insert": 0.185,
+     "delete": 0.014,
+     "vacuum": 0.449,
+     "rows_inserted": 59922
+    },
+    "feedback-b10-r3": {
+     "insert": 0.179,
+     "delete": 0.014,
+     "vacuum": 0.435,
+     "rows_inserted": 59922
+    },
+    "greedy-b25-r1": {
+     "insert": 0.243,
+     "delete": 0.013,
+     "vacuum": 0.492,
+     "rows_inserted": 59922
+    },
+    "sized-b25-r1": {
+     "insert": 0.276,
+     "delete": 0.014,
+     "vacuum": 0.503,
+     "rows_inserted": 59922
+    },
+    "feedback-b25-r1": {
+     "insert": 0.263,
+     "delete": 0.013,
+     "vacuum": 0.489,
+     "rows_inserted": 59922
+    },
+    "feedback-b25-r2": {
+     "insert": 0.261,
+     "delete": 0.014,
+     "vacuum": 0.487,
+     "rows_inserted": 59922
+    },
+    "feedback-b25-r3": {
+     "insert": 0.26,
+     "delete": 0.014,
+     "vacuum": 0.488,
+     "rows_inserted": 59922
+    },
+    "greedy-b50-r1": {
+     "insert": 0.315,
+     "delete": 0.014,
+     "vacuum": 0.509,
+     "rows_inserted": 59922
+    },
+    "sized-b50-r1": {
+     "insert": 0.336,
+     "delete": 0.014,
+     "vacuum": 0.53,
+     "rows_inserted": 59922
+    },
+    "feedback-b50-r1": {
+     "insert": 0.298,
+     "delete": 0.014,
+     "vacuum": 0.496,
+     "rows_inserted": 59922
+    },
+    "feedback-b50-r2": {
+     "insert": 0.296,
+     "delete": 0.015,
+     "vacuum": 0.502,
+     "rows_inserted": 59922
+    },
+    "feedback-b50-r3": {
+     "insert": 0.299,
+     "delete": 0.014,
+     "vacuum": 0.505,
+     "rows_inserted": 59922
+    }
+   },
+   "comparisons": {
+    "sized-b10-r1": {
+     "ratio": 0.9395923546740781,
+     "noise_interval": [
+      0.9322101970517672,
+      0.9476042080784505
+     ],
+     "mix_interval": [
+      0.8729378942261038,
+      0.9907176255073264
+     ],
+     "geomean_ratio": 0.9273734763585524,
+     "geomean_interval": [
+      0.8380649049358745,
+      1.0085023914458449
+     ],
+     "wilcoxon_p": 0.05201979555584922,
+     "wilcoxon_n": 110,
+     "faster": 9,
+     "slower": 1,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b10-r1": {
+     "ratio": 1.0710634198029068,
+     "noise_interval": [
+      1.065111360726366,
+      1.0742102670635856
+     ],
+     "mix_interval": [
+      0.9766918399973831,
+      1.1889713225852474
+     ],
+     "geomean_ratio": 1.1804577208218343,
+     "geomean_interval": [
+      1.0215242258687902,
+      1.3932238607186804
+     ],
+     "wilcoxon_p": 6.532959024289552e-07,
+     "wilcoxon_n": 109,
+     "faster": 5,
+     "slower": 8,
+     "every_repeat_faster": false,
+     "every_repeat_slower": true,
+     "queries": 113
+    },
+    "feedback-b10-r2": {
+     "ratio": 1.0674424218601462,
+     "noise_interval": [
+      1.0614629546646732,
+      1.0706066084054469
+     ],
+     "mix_interval": [
+      0.9706559157975406,
+      1.18356219314203
+     ],
+     "geomean_ratio": 1.1793824234186943,
+     "geomean_interval": [
+      1.0205602625340893,
+      1.3925664148191632
+     ],
+     "wilcoxon_p": 5.228735975053774e-07,
+     "wilcoxon_n": 110,
+     "faster": 5,
+     "slower": 8,
+     "every_repeat_faster": false,
+     "every_repeat_slower": true,
+     "queries": 113
+    },
+    "feedback-b10-r3": {
+     "ratio": 1.0722640102712437,
+     "noise_interval": [
+      1.0663109399769648,
+      1.0756360101324802
+     ],
+     "mix_interval": [
+      0.9777911677955196,
+      1.1935738533196496
+     ],
+     "geomean_ratio": 1.1832904368314405,
+     "geomean_interval": [
+      1.0210613720655342,
+      1.3959859166226947
+     ],
+     "wilcoxon_p": 1.221784488700175e-07,
+     "wilcoxon_n": 111,
+     "faster": 5,
+     "slower": 8,
+     "every_repeat_faster": false,
+     "every_repeat_slower": true,
+     "queries": 113
+    },
+    "sized-b25-r1": {
+     "ratio": 1.0047390834046388,
+     "noise_interval": [
+      1.0011492968934232,
+      1.0094169009179335
+     ],
+     "mix_interval": [
+      0.9767227322705718,
+      1.0353292465066588
+     ],
+     "geomean_ratio": 1.0080002733453195,
+     "geomean_interval": [
+      0.9603412453770771,
+      1.0550601311873795
+     ],
+     "wilcoxon_p": 0.00015457829361437126,
+     "wilcoxon_n": 109,
+     "faster": 4,
+     "slower": 6,
+     "every_repeat_faster": false,
+     "every_repeat_slower": true,
+     "queries": 113
+    },
+    "feedback-b25-r1": {
+     "ratio": 0.6219860683863645,
+     "noise_interval": [
+      0.6182755019263353,
+      0.6246272042963967
+     ],
+     "mix_interval": [
+      0.41253546034365035,
+      1.0017188371451426
+     ],
+     "geomean_ratio": 1.0305309454620746,
+     "geomean_interval": [
+      0.7843132307349744,
+      1.3689587243671435
+     ],
+     "wilcoxon_p": 0.4513168780686903,
+     "wilcoxon_n": 111,
+     "faster": 32,
+     "slower": 17,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b25-r2": {
+     "ratio": 0.617594716468439,
+     "noise_interval": [
+      0.6161523725554054,
+      0.6193763392634674
+     ],
+     "mix_interval": [
+      0.4093179169756497,
+      0.9983201503405019
+     ],
+     "geomean_ratio": 1.0263014917661293,
+     "geomean_interval": [
+      0.7814526520601166,
+      1.3487782929121228
+     ],
+     "wilcoxon_p": 0.5634515549253096,
+     "wilcoxon_n": 112,
+     "faster": 32,
+     "slower": 17,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b25-r3": {
+     "ratio": 0.5134230563362265,
+     "noise_interval": [
+      0.512278251637493,
+      0.5151599948759852
+     ],
+     "mix_interval": [
+      0.4118185335079157,
+      0.6788244772713254
+     ],
+     "geomean_ratio": 1.1124063791332472,
+     "geomean_interval": [
+      0.8392900730722256,
+      1.4677877536802948
+     ],
+     "wilcoxon_p": 0.20593269777697684,
+     "wilcoxon_n": 113,
+     "faster": 29,
+     "slower": 23,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "sized-b50-r1": {
+     "ratio": 0.9993396853121251,
+     "noise_interval": [
+      0.9951297320289239,
+      1.003908166748448
+     ],
+     "mix_interval": [
+      0.9813411894564196,
+      1.0139364406292295
+     ],
+     "geomean_ratio": 0.9578683243600797,
+     "geomean_interval": [
+      0.8661949169855415,
+      1.0298871928577382
+     ],
+     "wilcoxon_p": 0.1915876404077934,
+     "wilcoxon_n": 105,
+     "faster": 3,
+     "slower": 3,
+     "every_repeat_faster": false,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b50-r1": {
+     "ratio": 0.5608175121845366,
+     "noise_interval": [
+      0.5591068667890513,
+      0.5632704899752001
+     ],
+     "mix_interval": [
+      0.3616376069096864,
+      0.947081185305101
+     ],
+     "geomean_ratio": 0.9923556647596496,
+     "geomean_interval": [
+      0.7622397889970497,
+      1.295426911748888
+     ],
+     "wilcoxon_p": 0.4496410338266571,
+     "wilcoxon_n": 110,
+     "faster": 29,
+     "slower": 16,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b50-r2": {
+     "ratio": 0.5634108448699805,
+     "noise_interval": [
+      0.5610976282771598,
+      0.5667432242532299
+     ],
+     "mix_interval": [
+      0.3612097532913463,
+      0.9467789911018223
+     ],
+     "geomean_ratio": 0.9946636983570825,
+     "geomean_interval": [
+      0.7482049362372302,
+      1.3158884534204622
+     ],
+     "wilcoxon_p": 0.394982479131968,
+     "wilcoxon_n": 112,
+     "faster": 29,
+     "slower": 17,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    },
+    "feedback-b50-r3": {
+     "ratio": 0.5604154657415161,
+     "noise_interval": [
+      0.5588277834172621,
+      0.5629700403559879
+     ],
+     "mix_interval": [
+      0.3642959365763655,
+      0.9450817378792119
+     ],
+     "geomean_ratio": 0.9928996098601837,
+     "geomean_interval": [
+      0.7582277866455817,
+      1.2977950744729385
+     ],
+     "wilcoxon_p": 0.377408469397945,
+     "wilcoxon_n": 111,
+     "faster": 30,
+     "slower": 16,
+     "every_repeat_faster": true,
+     "every_repeat_slower": false,
+     "queries": 113
+    }
+   },
+   "groups": {
+    "10": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "25": [
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ]
+    ],
+    "50": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   "drift_analysis": {
+    "top_queries": [
+     "27c",
+     "29c",
+     "26b"
+    ],
+    "top_share_percent": 107.6,
+    "top_changes": [
+     {
+      "query": "27c",
+      "start": 20.9962,
+      "end": 18.3925
+     },
+     {
+      "query": "29c",
+      "start": 1.4415,
+      "end": 1.2636
+     },
+     {
+      "query": "26b",
+      "start": 0.7553,
+      "end": 0.8616
+     }
+    ]
+   }
+  }
+ },
+ "session": {
+  "start": "2026-11-24 19:29",
+  "end": "2026-11-25 02:43",
+  "exit_line": "finished 2026-11-24 18:43:37 +0000 exit 0",
+  "idle_percent_before": 91.32,
+  "phases": {
+   "tpch_sf10": {
+    "recommend_last": "21:30",
+    "timing_start": "21:30",
+    "timing_end": "23:28"
+   },
+   "job": {
+    "recommend_last": "01:29",
+    "timing_start": "01:29",
+    "timing_end": "02:40"
+   }
+  }
+ }
+}

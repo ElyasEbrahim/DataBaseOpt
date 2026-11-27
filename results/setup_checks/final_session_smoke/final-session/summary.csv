@@ -1,0 +1,6 @@
+database,label,workload_seconds,repeat_spread_percent,stable,timeouts,result_mismatches,index_count,index_gb,build_seconds,recommendation_seconds,insert_seconds,delete_seconds,vacuum_seconds
+tpch_sf1,baseline,65.17,0.39,True,2,0,0,0.0,0.0,0.0,0.013,0.002,0.055
+tpch_sf1,greedy-b25-r1,6.07,1.27,True,0,0,7,0.151,1.799,0.908,0.029,0.003,0.069
+tpch_sf1,sized-b25-r1,5.72,2.18,True,0,0,10,0.337,3.547,6.459,0.055,0.002,0.115
+tpch_sf1,feedback-b25-r1,5.59,5.88,False,0,0,1,0.057,0.769,67.648,0.022,0.003,0.064
+tpch_sf1,feedback-b25-r2,5.59,7.98,False,0,0,1,0.057,0.757,67.383,0.024,0.003,0.064

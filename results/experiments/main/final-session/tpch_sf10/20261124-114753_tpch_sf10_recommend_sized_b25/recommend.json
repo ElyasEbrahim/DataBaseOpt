@@ -1,0 +1,119 @@
+{
+  "database": "tpch_sf10",
+  "method": "sized",
+  "budget_percent": 25.0,
+  "budget_bytes": 4065301932,
+  "database_bytes": 16261207731,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 54.976,
+  "whatif_plans": 887,
+  "whatif_cache_hits": 10003,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey)",
+    "lineitem(l_suppkey, l_shipdate)",
+    "lineitem(l_shipdate)",
+    "orders(o_orderdate)",
+    "lineitem(l_receiptdate)"
+  ],
+  "selected_bytes_as_known": 3040624640,
+  "config": "configs/generated/tpch_sf10_sized_b25.sql",
+  "phase_seconds": {
+    "whatif": 0.597,
+    "build": 51.86
+  },
+  "trials": 9,
+  "kept": 9,
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "real_bytes": 450371584,
+      "build_seconds": 6.915,
+      "decision": "keep"
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "real_bytes": 54829056,
+      "build_seconds": 0.737,
+      "decision": "keep"
+    },
+    {
+      "index": "lineitem(l_partkey, l_suppkey)",
+      "replaces": "lineitem(l_partkey)",
+      "real_bytes": 608681984,
+      "build_seconds": 8.53,
+      "decision": "keep"
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "real_bytes": 126083072,
+      "build_seconds": 1.749,
+      "decision": "keep"
+    },
+    {
+      "index": "lineitem(l_suppkey)",
+      "replaces": null,
+      "real_bytes": 426090496,
+      "build_seconds": 7.13,
+      "decision": "keep"
+    },
+    {
+      "index": "lineitem(l_shipdate)",
+      "replaces": null,
+      "real_bytes": 416858112,
+      "build_seconds": 7.334,
+      "decision": "keep"
+    },
+    {
+      "index": "orders(o_orderdate)",
+      "replaces": null,
+      "real_bytes": 105046016,
+      "build_seconds": 1.82,
+      "decision": "keep"
+    },
+    {
+      "index": "lineitem(l_receiptdate)",
+      "replaces": null,
+      "real_bytes": 416858112,
+      "build_seconds": 7.684,
+      "decision": "keep"
+    },
+    {
+      "index": "lineitem(l_suppkey, l_shipdate)",
+      "replaces": "lineitem(l_suppkey)",
+      "real_bytes": 1312268288,
+      "build_seconds": 9.962,
+      "decision": "keep"
+    }
+  ],
+  "folder": "20261124-114753_tpch_sf10_recommend_sized_b25"
+}

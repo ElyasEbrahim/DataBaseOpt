@@ -1,0 +1,5 @@
+repeat,phase,query,status,seconds,rows,digest,matches_reference,matches_answer,error
+1,warmup,q06,ok,0.1449,1,8c41707b166c5879,True,True,
+1,warmup,q17,timeout,1.0005,,,,,
+2,measured,q06,ok,0.1418,1,8c41707b166c5879,True,True,
+3,measured,q06,ok,0.1438,1,8c41707b166c5879,True,True,

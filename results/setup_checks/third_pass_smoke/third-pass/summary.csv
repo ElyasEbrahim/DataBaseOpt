@@ -1,0 +1,4 @@
+database,method,budget_percent,workload_seconds,speedup,seconds_on_baseline_finishers,speedup_on_baseline_finishers,timeouts,faster_queries,slower_queries,added_seconds_on_slower,repeat_spread_percent,stable,result_mismatches,index_gb,budget_used_percent,insert_seconds,delete_seconds,vacuum_seconds,index_count,build_seconds,recommendation_seconds,whatif_plans,indexes_tested,trimmed_to_fit_budget
+tpch_sf1,baseline,0,66.54,1.0,6.54,1.0,2,0,0,0,0.37,True,0,0.0,0.0,0.013,0.002,0.053,0,0.0,0.0,0,0,0
+tpch_sf1,greedy,25.0,6.01,11.067,5.55,1.178,0,2,0,0,1.08,True,0,0.151,39.6,0.033,0.002,0.071,7,1.793,0.651,557,0,0
+tpch_sf1,feedback,25.0,5.7,11.679,5.21,1.255,0,2,0,0,1.29,True,0,0.057,14.9,0.021,0.002,0.063,1,0.749,268.29,254,10,0

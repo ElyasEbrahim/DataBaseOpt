@@ -1,0 +1,25 @@
+{
+  "database": "tpch_sf10",
+  "config": "greedy-b10-r1.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_idx ON public.lineitem USING btree (l_partkey)",
+      "bytes": 450371584,
+      "constraint": false,
+      "build_seconds": 7.076
+    },
+    {
+      "name": "partsupp_ps_suppkey_idx",
+      "table": "partsupp",
+      "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)",
+      "bytes": 54829056,
+      "constraint": false,
+      "build_seconds": 0.912
+    }
+  ],
+  "build_seconds": 7.988,
+  "index_bytes": 505200640
+}

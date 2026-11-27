@@ -1,0 +1,277 @@
+{
+  "database": "tpch_sf10",
+  "method": "feedback",
+  "budget_percent": 25.0,
+  "budget_bytes": 4065299884,
+  "database_bytes": 16261199539,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 894.701,
+  "whatif_plans": 241,
+  "whatif_cache_hits": 9043,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_quantity)"
+  ],
+  "selected_bytes_as_known": 1892671488,
+  "config": "configs/generated/tpch_sf10_feedback_b25.sql",
+  "phase_seconds": {
+    "baseline": 554.999,
+    "whatif": 0.139,
+    "build": 102.044,
+    "execute": 234.101
+  },
+  "trials": 10,
+  "kept": 2,
+  "final_tuning_seconds": 68.576,
+  "still_unfinished": [],
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "real_bytes": 450371584,
+      "build_seconds": 7.132,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 284.26,
+      "seconds_after": {
+        "q17": 6.085,
+        "q20": 1.29,
+        "q09": 7.259,
+        "q19": 0.163,
+        "q08": 0.81
+      },
+      "gain_seconds": 268.653,
+      "required_seconds": 14.213,
+      "decision": "keep",
+      "reason": "saved 268.65s, needed 14.21s"
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "real_bytes": 54829056,
+      "build_seconds": 1.054,
+      "changed_queries": [
+        "q02",
+        "q11",
+        "q20"
+      ],
+      "seconds_before": 3.457,
+      "seconds_after": {
+        "q02": 1.749
+      },
+      "gain_seconds": 0.01,
+      "required_seconds": 0.373,
+      "decision": "reject",
+      "reason": "q20 exceeded its time limit"
+    },
+    {
+      "index": "lineitem(l_partkey, l_suppkey)",
+      "replaces": "lineitem(l_partkey)",
+      "real_bytes": 608681984,
+      "build_seconds": 9.434,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 15.608,
+      "seconds_after": {
+        "q09": 6.877,
+        "q17": 6.491,
+        "q20": 1.223,
+        "q08": 0.742,
+        "q19": 0.16
+      },
+      "gain_seconds": 0.113,
+      "required_seconds": 0.78,
+      "decision": "reject",
+      "reason": "saved 0.11s, needed 0.78s"
+    },
+    {
+      "index": "lineitem(l_partkey, l_shipdate)",
+      "replaces": "lineitem(l_partkey)",
+      "real_bytes": 1346691072,
+      "build_seconds": 9.816,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 15.608,
+      "seconds_after": {
+        "q09": 7.263,
+        "q17": 6.412,
+        "q20": 0.546,
+        "q08": 0.98,
+        "q19": 0.153
+      },
+      "gain_seconds": 0.252,
+      "required_seconds": 0.78,
+      "decision": "reject",
+      "reason": "saved 0.25s, needed 0.78s"
+    },
+    {
+      "index": "lineitem(l_suppkey)",
+      "replaces": null,
+      "real_bytes": 426090496,
+      "build_seconds": 7.46,
+      "changed_queries": [
+        "q05",
+        "q07",
+        "q20"
+      ],
+      "seconds_before": 4.122,
+      "seconds_after": {
+        "q07": 10.353,
+        "q20": 3.484
+      },
+      "gain_seconds": -10.633,
+      "required_seconds": 0.373,
+      "decision": "reject",
+      "reason": "q05 exceeded its time limit"
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "real_bytes": 126083072,
+      "build_seconds": 1.645,
+      "changed_queries": [
+        "q05",
+        "q07",
+        "q22"
+      ],
+      "seconds_before": 3.381,
+      "seconds_after": {
+        "q07": 2.04,
+        "q05": 1.999,
+        "q22": 0.191
+      },
+      "gain_seconds": -0.849,
+      "required_seconds": 0.373,
+      "decision": "reject",
+      "reason": "saved -0.85s, needed 0.37s"
+    },
+    {
+      "index": "lineitem(l_partkey, l_quantity)",
+      "replaces": "lineitem(l_partkey)",
+      "real_bytes": 1892671488,
+      "build_seconds": 11.595,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 15.608,
+      "seconds_after": {
+        "q09": 7.156,
+        "q17": 0.07,
+        "q20": 1.416,
+        "q08": 0.877,
+        "q19": 0.146
+      },
+      "gain_seconds": 5.943,
+      "required_seconds": 0.78,
+      "decision": "keep",
+      "reason": "saved 5.94s, needed 0.78s"
+    },
+    {
+      "index": "lineitem(l_shipdate)",
+      "replaces": null,
+      "real_bytes": 416858112,
+      "build_seconds": 7.736,
+      "changed_queries": [
+        "q06",
+        "q14",
+        "q15"
+      ],
+      "seconds_before": 4.022,
+      "seconds_after": {
+        "q15": 2.561,
+        "q14": 0.616,
+        "q06": 2.099
+      },
+      "gain_seconds": -1.254,
+      "required_seconds": 0.343,
+      "decision": "reject",
+      "reason": "saved -1.25s, needed 0.34s"
+    },
+    {
+      "index": "lineitem(l_partkey, l_quantity, l_shipmode)",
+      "replaces": "lineitem(l_partkey, l_quantity)",
+      "real_bytes": 2433548288,
+      "build_seconds": 12.522,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 9.665,
+      "seconds_after": {
+        "q09": 6.826,
+        "q20": 1.394,
+        "q08": 0.852,
+        "q19": 0.078,
+        "q17": 0.064
+      },
+      "gain_seconds": 0.451,
+      "required_seconds": 0.483,
+      "decision": "reject",
+      "reason": "saved 0.45s, needed 0.48s"
+    },
+    {
+      "index": "lineitem(l_receiptdate)",
+      "replaces": null,
+      "real_bytes": 416858112,
+      "build_seconds": 7.657,
+      "changed_queries": [
+        "q12"
+      ],
+      "seconds_before": 1.752,
+      "seconds_after": {
+        "q12": 2.662
+      },
+      "gain_seconds": -0.91,
+      "required_seconds": 0.343,
+      "decision": "reject",
+      "reason": "saved -0.91s, needed 0.34s"
+    }
+  ],
+  "folder": "20261123-093337_tpch_sf10_recommend_feedback_b25"
+}

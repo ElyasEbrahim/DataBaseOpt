@@ -1,0 +1,991 @@
+time="2026-11-27T13:16:23+08:00" level=warning msg="Found orphan containers (dbopt-final-session, dbopt-one-session, dbopt-third-pass, dbopt-remeasure, dbopt-experiment) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container dbopt-postgres Running 
+ Container dbopt-postgres Waiting 
+ Container dbopt-postgres Healthy 
+ Container dbopt-tools-run-194477f168dc Creating 
+ Container dbopt-tools-run-194477f168dc Created 
+tpch_sf1 is already loaded.
+=== rehearsal on tpch_sf1
+=== tpch_sf1/recommend/greedy-b25-r1
+tpch_sf1 greedy: budget 0.380 GB, 22 tuning queries, 38 single-column candidates
+  chose lineitem(l_partkey), estimated cost 3,603,352
+  chose lineitem(l_partkey, l_suppkey), estimated cost 2,633,571
+  chose partsupp(ps_suppkey), estimated cost 2,584,574
+  chose orders(o_custkey), estimated cost 2,531,591
+  chose part(p_size), estimated cost 2,528,393
+  chose lineitem(l_suppkey), estimated cost 2,443,047
+  chose part(p_name), estimated cost 2,436,456
+  chose part(p_brand), estimated cost 2,433,098
+  chose orders(o_custkey, o_orderdate), estimated cost 2,429,382
+{
+  "database": "tpch_sf1",
+  "method": "greedy",
+  "budget_percent": 25.0,
+  "budget_bytes": 408212908,
+  "database_bytes": 1632851635,
+  "single_column_candidates": 38,
+  "recommendation_seconds": 1.135,
+  "whatif_plans": 557,
+  "whatif_cache_hits": 7649,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey, o_orderdate)",
+    "part(p_size)",
+    "lineitem(l_suppkey)",
+    "part(p_name)",
+    "part(p_brand)"
+  ],
+  "selected_bytes_as_known": 400080896,
+  "config": "configs/generated/tpch_sf1_greedy_b25.sql",
+  "folder": "20261127-051625_tpch_sf1_recommend_greedy_b25"
+}
+Results: results/20261127-051625_tpch_sf1_recommend_greedy_b25
+=== tpch_sf1/recommend/sized-b25-r1
+tpch_sf1 sized: budget 0.380 GB, 22 tuning queries, 38 single-column candidates
+  chose lineitem(l_partkey), real size 43 MB
+  chose lineitem(l_partkey, l_suppkey), real size 58 MB
+  chose partsupp(ps_suppkey), real size 5 MB
+  chose orders(o_custkey), real size 12 MB
+  chose part(p_size), real size 1 MB
+  chose lineitem(l_suppkey), real size 41 MB
+  chose part(p_name), real size 11 MB
+  chose part(p_brand), real size 6 MB
+  chose lineitem(l_shipdate), real size 41 MB
+  chose orders(o_orderdate), real size 10 MB
+  chose part(p_brand, p_container), real size 8 MB
+  chose orders(o_custkey, o_orderdate), real size 32 MB
+  chose orders(o_custkey, o_orderdate, o_orderkey), real size 45 MB
+  chose lineitem(l_receiptdate), real size 41 MB
+  chose lineitem(l_suppkey, l_shipdate), real size 125 MB
+{
+  "database": "tpch_sf1",
+  "method": "sized",
+  "budget_percent": 25.0,
+  "budget_bytes": 408212908,
+  "database_bytes": 1632851635,
+  "single_column_candidates": 38,
+  "recommendation_seconds": 6.862,
+  "whatif_plans": 1190,
+  "whatif_cache_hits": 17334,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey, o_orderdate, o_orderkey)",
+    "part(p_size)",
+    "lineitem(l_suppkey, l_shipdate)",
+    "part(p_name)",
+    "part(p_brand, p_container)",
+    "lineitem(l_shipdate)",
+    "orders(o_orderdate)",
+    "lineitem(l_receiptdate)"
+  ],
+  "selected_bytes_as_known": 362012672,
+  "config": "configs/generated/tpch_sf1_sized_b25.sql",
+  "phase_seconds": {
+    "whatif": 0.863,
+    "build": 5.654
+  },
+  "trials": 15,
+  "kept": 15,
+  "folder": "20261127-051632_tpch_sf1_recommend_sized_b25"
+}
+Results: results/20261127-051632_tpch_sf1_recommend_sized_b25
+=== tpch_sf1/recommend/feedback-b25-r1
+tpch_sf1 feedback: budget 0.380 GB, 22 tuning queries, 38 single-column candidates
+  baseline 45.4s, unfinished ['q17', 'q20']
+  keep lineitem(l_partkey): saved 39.53s, needed 2.04s
+  keep lineitem(l_partkey, l_suppkey): saved 0.09s, needed 0.06s
+  reject partsupp(ps_suppkey): saved -0.03s, needed 0.03s
+  reject orders(o_custkey): saved -0.19s, needed 0.03s
+  reject part(p_size): saved 0.00s, needed 0.03s
+  reject part(p_brand): saved -0.01s, needed 0.03s
+  reject lineitem(l_suppkey): saved -0.21s, needed 0.03s
+  reject part(p_name): saved 0.01s, needed 0.03s
+  reject orders(o_orderdate): saved 0.00s, needed 0.03s
+  keep part(p_container): saved 0.03s, needed 0.03s
+  reject lineitem(l_shipdate): saved -0.01s, needed 0.03s
+  reject lineitem(l_receiptdate): saved 0.01s, needed 0.03s
+{
+  "database": "tpch_sf1",
+  "method": "feedback",
+  "budget_percent": 25.0,
+  "budget_bytes": 408214956,
+  "database_bytes": 1632859827,
+  "single_column_candidates": 38,
+  "recommendation_seconds": 71.822,
+  "whatif_plans": 268,
+  "whatif_cache_hits": 10226,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "part(p_container)"
+  ],
+  "selected_bytes_as_known": 67248128,
+  "config": "configs/generated/tpch_sf1_feedback_b25.sql",
+  "phase_seconds": {
+    "baseline": 56.508,
+    "whatif": 0.156,
+    "build": 4.11,
+    "execute": 10.609
+  },
+  "trials": 12,
+  "kept": 3,
+  "final_tuning_seconds": 5.708,
+  "still_unfinished": [],
+  "folder": "20261127-051744_tpch_sf1_recommend_feedback_b25"
+}
+Results: results/20261127-051744_tpch_sf1_recommend_feedback_b25
+=== tpch_sf1/recommend/feedback-b25-r2
+tpch_sf1 feedback: budget 0.380 GB, 22 tuning queries, 38 single-column candidates
+  baseline 45.4s, unfinished ['q17', 'q20']
+  keep lineitem(l_partkey): saved 39.54s, needed 2.04s
+  keep lineitem(l_partkey, l_suppkey): saved 0.09s, needed 0.06s
+  reject partsupp(ps_suppkey): saved -0.04s, needed 0.03s
+  reject orders(o_custkey): saved -0.19s, needed 0.03s
+  reject part(p_size): saved 0.01s, needed 0.03s
+  reject part(p_brand): saved -0.06s, needed 0.03s
+  reject lineitem(l_suppkey): saved -0.24s, needed 0.03s
+  reject part(p_name): saved 0.02s, needed 0.03s
+  reject orders(o_orderdate): saved 0.01s, needed 0.03s
+  reject part(p_container): saved -0.02s, needed 0.03s
+{
+  "database": "tpch_sf1",
+  "method": "feedback",
+  "budget_percent": 25.0,
+  "budget_bytes": 408217004,
+  "database_bytes": 1632868019,
+  "single_column_candidates": 38,
+  "recommendation_seconds": 69.678,
+  "whatif_plans": 254,
+  "whatif_cache_hits": 7996,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)"
+  ],
+  "selected_bytes_as_known": 60907520,
+  "config": "configs/generated/tpch_sf1_feedback_b25.sql",
+  "phase_seconds": {
+    "baseline": 56.372,
+    "whatif": 0.146,
+    "build": 2.79,
+    "execute": 9.958
+  },
+  "trials": 10,
+  "kept": 2,
+  "final_tuning_seconds": 5.759,
+  "still_unfinished": [],
+  "folder": "20261127-051854_tpch_sf1_recommend_feedback_b25"
+}
+Results: results/20261127-051854_tpch_sf1_recommend_feedback_b25
+=== tpch_sf1/baseline-start
+  [1/4 warmup] q01: ok 0.54s
+  [1/4 warmup] q02: ok 0.12s
+  [1/4 warmup] q03: ok 0.14s
+  [1/4 warmup] q04: ok 0.08s
+  [1/4 warmup] q05: ok 0.10s
+  [1/4 warmup] q06: ok 0.11s
+  [1/4 warmup] q07: ok 0.13s
+  [1/4 warmup] q08: ok 0.11s
+  [1/4 warmup] q09: ok 0.49s
+  [1/4 warmup] q10: ok 0.24s
+  [1/4 warmup] q11: ok 0.04s
+  [1/4 warmup] q12: ok 0.16s
+  [1/4 warmup] q13: ok 0.57s
+  [1/4 warmup] q14: ok 0.11s
+  [1/4 warmup] q15: ok 0.12s
+  [1/4 warmup] q16: ok 0.09s
+  [1/4 warmup] q17: timeout 30.01s
+  [1/4 warmup] q18: ok 2.10s
+  [1/4 warmup] q19: ok 0.16s
+  [1/4 warmup] q20: timeout 30.00s
+  [1/4 warmup] q21: ok 0.17s
+  [1/4 warmup] q22: ok 0.05s
+  [2/4 measured] q01: ok 0.54s
+  [2/4 measured] q02: ok 0.11s
+  [2/4 measured] q03: ok 0.13s
+  [2/4 measured] q04: ok 0.07s
+  [2/4 measured] q05: ok 0.09s
+  [2/4 measured] q06: ok 0.10s
+  [2/4 measured] q07: ok 0.12s
+  [2/4 measured] q08: ok 0.11s
+  [2/4 measured] q09: ok 0.51s
+  [2/4 measured] q10: ok 0.24s
+  [2/4 measured] q11: ok 0.04s
+  [2/4 measured] q12: ok 0.17s
+  [2/4 measured] q13: ok 0.76s
+  [2/4 measured] q14: ok 0.11s
+  [2/4 measured] q15: ok 0.13s
+  [2/4 measured] q16: ok 0.09s
+  [2/4 measured] q18: ok 2.24s
+  [2/4 measured] q19: ok 0.16s
+  [2/4 measured] q21: ok 0.17s
+  [2/4 measured] q22: ok 0.05s
+  [3/4 measured] q01: ok 0.54s
+  [3/4 measured] q02: ok 0.11s
+  [3/4 measured] q03: ok 0.13s
+  [3/4 measured] q04: ok 0.07s
+  [3/4 measured] q05: ok 0.09s
+  [3/4 measured] q06: ok 0.11s
+  [3/4 measured] q07: ok 0.12s
+  [3/4 measured] q08: ok 0.12s
+  [3/4 measured] q09: ok 0.49s
+  [3/4 measured] q10: ok 0.25s
+  [3/4 measured] q11: ok 0.04s
+  [3/4 measured] q12: ok 0.17s
+  [3/4 measured] q13: ok 0.92s
+  [3/4 measured] q14: ok 0.12s
+  [3/4 measured] q15: ok 0.12s
+  [3/4 measured] q16: ok 0.09s
+  [3/4 measured] q18: ok 2.01s
+  [3/4 measured] q19: ok 0.16s
+  [3/4 measured] q21: ok 0.17s
+  [3/4 measured] q22: ok 0.05s
+  [4/4 measured] q01: ok 0.55s
+  [4/4 measured] q02: ok 0.10s
+  [4/4 measured] q03: ok 0.13s
+  [4/4 measured] q04: ok 0.07s
+  [4/4 measured] q05: ok 0.08s
+  [4/4 measured] q06: ok 0.10s
+  [4/4 measured] q07: ok 0.12s
+  [4/4 measured] q08: ok 0.11s
+  [4/4 measured] q09: ok 0.49s
+  [4/4 measured] q10: ok 0.24s
+  [4/4 measured] q11: ok 0.04s
+  [4/4 measured] q12: ok 0.16s
+  [4/4 measured] q13: ok 0.59s
+  [4/4 measured] q14: ok 0.11s
+  [4/4 measured] q15: ok 0.12s
+  [4/4 measured] q16: ok 0.09s
+  [4/4 measured] q18: ok 1.99s
+  [4/4 measured] q19: ok 0.16s
+  [4/4 measured] q21: ok 0.17s
+  [4/4 measured] q22: ok 0.05s
+{
+  "database": "tpch_sf1",
+  "label": "baseline-start",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    5.939,
+    5.875,
+    5.479
+  ],
+  "repeat_spread_percent": 7.83,
+  "stable": false,
+  "queries": 22,
+  "completed": 20,
+  "timed_out": [
+    "q17",
+    "q20"
+  ],
+  "errors": [],
+  "workload_seconds_completed_queries": 5.69,
+  "p50_seconds": 0.1165,
+  "p95_seconds": 0.7588,
+  "result_mismatches": [],
+  "results_verified": 20,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}
+Warning: measured repeats differ by 7.83% of their median, above the 5% limit.
+Results: results/20261127-051854_tpch_sf1_baseline-start
+=== tpch_sf1/time/feedback-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+  part_p_container_idx: 0.0s, 0.006 GB
+Built 2 indexes in 0.9s, 0.063 GB
+  [1/4 warmup] q01: ok 0.55s
+  [1/4 warmup] q02: ok 0.10s
+  [1/4 warmup] q03: ok 0.12s
+  [1/4 warmup] q04: ok 0.07s
+  [1/4 warmup] q05: ok 0.08s
+  [1/4 warmup] q06: ok 0.11s
+  [1/4 warmup] q07: ok 0.12s
+  [1/4 warmup] q08: ok 0.10s
+  [1/4 warmup] q09: ok 0.55s
+  [1/4 warmup] q10: ok 0.25s
+  [1/4 warmup] q11: ok 0.04s
+  [1/4 warmup] q12: ok 0.17s
+  [1/4 warmup] q13: ok 0.66s
+  [1/4 warmup] q14: ok 0.11s
+  [1/4 warmup] q15: ok 0.12s
+  [1/4 warmup] q16: ok 0.09s
+  [1/4 warmup] q17: ok 0.38s
+  [1/4 warmup] q18: ok 2.00s
+  [1/4 warmup] q19: ok 0.03s
+  [1/4 warmup] q20: ok 0.13s
+  [1/4 warmup] q21: ok 0.18s
+  [1/4 warmup] q22: ok 0.05s
+  [2/4 measured] q01: ok 0.55s
+  [2/4 measured] q02: ok 0.11s
+  [2/4 measured] q03: ok 0.12s
+  [2/4 measured] q04: ok 0.07s
+  [2/4 measured] q05: ok 0.08s
+  [2/4 measured] q06: ok 0.10s
+  [2/4 measured] q07: ok 0.11s
+  [2/4 measured] q08: ok 0.10s
+  [2/4 measured] q09: ok 0.52s
+  [2/4 measured] q10: ok 0.24s
+  [2/4 measured] q11: ok 0.04s
+  [2/4 measured] q12: ok 0.16s
+  [2/4 measured] q13: ok 0.69s
+  [2/4 measured] q14: ok 0.11s
+  [2/4 measured] q15: ok 0.12s
+  [2/4 measured] q16: ok 0.09s
+  [2/4 measured] q17: ok 0.39s
+  [2/4 measured] q18: ok 2.00s
+  [2/4 measured] q19: ok 0.03s
+  [2/4 measured] q20: ok 0.14s
+  [2/4 measured] q21: ok 0.17s
+  [2/4 measured] q22: ok 0.05s
+  [3/4 measured] q01: ok 0.56s
+  [3/4 measured] q02: ok 0.11s
+  [3/4 measured] q03: ok 0.12s
+  [3/4 measured] q04: ok 0.07s
+  [3/4 measured] q05: ok 0.09s
+  [3/4 measured] q06: ok 0.11s
+  [3/4 measured] q07: ok 0.12s
+  [3/4 measured] q08: ok 0.09s
+  [3/4 measured] q09: ok 0.54s
+  [3/4 measured] q10: ok 0.25s
+  [3/4 measured] q11: ok 0.04s
+  [3/4 measured] q12: ok 0.17s
+  [3/4 measured] q13: ok 0.61s
+  [3/4 measured] q14: ok 0.11s
+  [3/4 measured] q15: ok 0.12s
+  [3/4 measured] q16: ok 0.09s
+  [3/4 measured] q17: ok 0.42s
+  [3/4 measured] q18: ok 1.99s
+  [3/4 measured] q19: ok 0.03s
+  [3/4 measured] q20: ok 0.13s
+  [3/4 measured] q21: ok 0.17s
+  [3/4 measured] q22: ok 0.05s
+  [4/4 measured] q01: ok 0.54s
+  [4/4 measured] q02: ok 0.11s
+  [4/4 measured] q03: ok 0.13s
+  [4/4 measured] q04: ok 0.07s
+  [4/4 measured] q05: ok 0.08s
+  [4/4 measured] q06: ok 0.10s
+  [4/4 measured] q07: ok 0.11s
+  [4/4 measured] q08: ok 0.10s
+  [4/4 measured] q09: ok 0.54s
+  [4/4 measured] q10: ok 0.25s
+  [4/4 measured] q11: ok 0.04s
+  [4/4 measured] q12: ok 0.16s
+  [4/4 measured] q13: ok 0.59s
+  [4/4 measured] q14: ok 0.11s
+  [4/4 measured] q15: ok 0.12s
+  [4/4 measured] q16: ok 0.09s
+  [4/4 measured] q17: ok 0.38s
+  [4/4 measured] q18: ok 1.98s
+  [4/4 measured] q19: ok 0.03s
+  [4/4 measured] q20: ok 0.13s
+  [4/4 measured] q21: ok 0.17s
+  [4/4 measured] q22: ok 0.05s
+{
+  "database": "tpch_sf1",
+  "label": "feedback-b25-r1",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    5.999,
+    5.993,
+    5.883
+  ],
+  "repeat_spread_percent": 1.94,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 5.929,
+  "p50_seconds": 0.1147,
+  "p95_seconds": 0.6085,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 67248128
+}
+Results: results/20261127-052018_tpch_sf1_feedback-b25-r1
+=== tpch_sf1/time/feedback-b25-r2
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+Built 1 indexes in 0.8s, 0.057 GB
+  [1/4 warmup] q01: ok 0.56s
+  [1/4 warmup] q02: ok 0.10s
+  [1/4 warmup] q03: ok 0.13s
+  [1/4 warmup] q04: ok 0.07s
+  [1/4 warmup] q05: ok 0.09s
+  [1/4 warmup] q06: ok 0.11s
+  [1/4 warmup] q07: ok 0.13s
+  [1/4 warmup] q08: ok 0.11s
+  [1/4 warmup] q09: ok 0.54s
+  [1/4 warmup] q10: ok 0.25s
+  [1/4 warmup] q11: ok 0.04s
+  [1/4 warmup] q12: ok 0.16s
+  [1/4 warmup] q13: ok 0.57s
+  [1/4 warmup] q14: ok 0.11s
+  [1/4 warmup] q15: ok 0.12s
+  [1/4 warmup] q16: ok 0.09s
+  [1/4 warmup] q17: ok 0.37s
+  [1/4 warmup] q18: ok 1.99s
+  [1/4 warmup] q19: ok 0.03s
+  [1/4 warmup] q20: ok 0.12s
+  [1/4 warmup] q21: ok 0.17s
+  [1/4 warmup] q22: ok 0.05s
+  [2/4 measured] q01: ok 0.57s
+  [2/4 measured] q02: ok 0.10s
+  [2/4 measured] q03: ok 0.12s
+  [2/4 measured] q04: ok 0.07s
+  [2/4 measured] q05: ok 0.08s
+  [2/4 measured] q06: ok 0.10s
+  [2/4 measured] q07: ok 0.12s
+  [2/4 measured] q08: ok 0.10s
+  [2/4 measured] q09: ok 0.53s
+  [2/4 measured] q10: ok 0.25s
+  [2/4 measured] q11: ok 0.04s
+  [2/4 measured] q12: ok 0.16s
+  [2/4 measured] q13: ok 0.56s
+  [2/4 measured] q14: ok 0.11s
+  [2/4 measured] q15: ok 0.12s
+  [2/4 measured] q16: ok 0.09s
+  [2/4 measured] q17: ok 0.37s
+  [2/4 measured] q18: ok 1.99s
+  [2/4 measured] q19: ok 0.03s
+  [2/4 measured] q20: ok 0.12s
+  [2/4 measured] q21: ok 0.17s
+  [2/4 measured] q22: ok 0.05s
+  [3/4 measured] q01: ok 0.57s
+  [3/4 measured] q02: ok 0.10s
+  [3/4 measured] q03: ok 0.12s
+  [3/4 measured] q04: ok 0.07s
+  [3/4 measured] q05: ok 0.08s
+  [3/4 measured] q06: ok 0.10s
+  [3/4 measured] q07: ok 0.12s
+  [3/4 measured] q08: ok 0.11s
+  [3/4 measured] q09: ok 0.58s
+  [3/4 measured] q10: ok 0.24s
+  [3/4 measured] q11: ok 0.04s
+  [3/4 measured] q12: ok 0.16s
+  [3/4 measured] q13: ok 0.57s
+  [3/4 measured] q14: ok 0.11s
+  [3/4 measured] q15: ok 0.12s
+  [3/4 measured] q16: ok 0.09s
+  [3/4 measured] q17: ok 0.37s
+  [3/4 measured] q18: ok 1.97s
+  [3/4 measured] q19: ok 0.03s
+  [3/4 measured] q20: ok 0.12s
+  [3/4 measured] q21: ok 0.17s
+  [3/4 measured] q22: ok 0.05s
+  [4/4 measured] q01: ok 0.56s
+  [4/4 measured] q02: ok 0.10s
+  [4/4 measured] q03: ok 0.12s
+  [4/4 measured] q04: ok 0.07s
+  [4/4 measured] q05: ok 0.08s
+  [4/4 measured] q06: ok 0.10s
+  [4/4 measured] q07: ok 0.12s
+  [4/4 measured] q08: ok 0.10s
+  [4/4 measured] q09: ok 0.58s
+  [4/4 measured] q10: ok 0.24s
+  [4/4 measured] q11: ok 0.04s
+  [4/4 measured] q12: ok 0.16s
+  [4/4 measured] q13: ok 0.60s
+  [4/4 measured] q14: ok 0.11s
+  [4/4 measured] q15: ok 0.12s
+  [4/4 measured] q16: ok 0.09s
+  [4/4 measured] q17: ok 0.39s
+  [4/4 measured] q18: ok 1.98s
+  [4/4 measured] q19: ok 0.03s
+  [4/4 measured] q20: ok 0.12s
+  [4/4 measured] q21: ok 0.17s
+  [4/4 measured] q22: ok 0.05s
+{
+  "database": "tpch_sf1",
+  "label": "feedback-b25-r2",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    5.849,
+    5.901,
+    5.952
+  ],
+  "repeat_spread_percent": 1.75,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 5.903,
+  "p50_seconds": 0.1156,
+  "p95_seconds": 0.58,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 60907520
+}
+Results: results/20261127-052043_tpch_sf1_feedback-b25-r2
+=== tpch_sf1/time/sized-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+  partsupp_ps_suppkey_idx: 0.1s, 0.005 GB
+  orders_o_custkey_o_orderdate_o_orderkey_idx: 0.2s, 0.044 GB
+  part_p_size_idx: 0.0s, 0.001 GB
+  lineitem_l_suppkey_l_shipdate_idx: 0.9s, 0.122 GB
+  part_p_name_idx: 0.0s, 0.010 GB
+  part_p_brand_p_container_idx: 0.1s, 0.008 GB
+  lineitem_l_shipdate_idx: 0.7s, 0.040 GB
+  orders_o_orderdate_idx: 0.2s, 0.010 GB
+  lineitem_l_receiptdate_idx: 0.7s, 0.040 GB
+Built 10 indexes in 3.8s, 0.337 GB
+  [1/4 warmup] q01: ok 0.57s
+  [1/4 warmup] q02: ok 0.12s
+  [1/4 warmup] q03: ok 0.12s
+  [1/4 warmup] q04: ok 0.08s
+  [1/4 warmup] q05: ok 0.11s
+  [1/4 warmup] q06: ok 0.15s
+  [1/4 warmup] q07: ok 0.26s
+  [1/4 warmup] q08: ok 0.11s
+  [1/4 warmup] q09: ok 0.58s
+  [1/4 warmup] q10: ok 0.15s
+  [1/4 warmup] q11: ok 0.06s
+  [1/4 warmup] q12: ok 0.16s
+  [1/4 warmup] q13: ok 0.61s
+  [1/4 warmup] q14: ok 0.06s
+  [1/4 warmup] q15: ok 0.16s
+  [1/4 warmup] q16: ok 0.09s
+  [1/4 warmup] q17: ok 0.38s
+  [1/4 warmup] q18: ok 1.97s
+  [1/4 warmup] q19: ok 0.03s
+  [1/4 warmup] q20: ok 0.12s
+  [1/4 warmup] q21: ok 0.45s
+  [1/4 warmup] q22: ok 0.03s
+  [2/4 measured] q01: ok 0.57s
+  [2/4 measured] q02: ok 0.11s
+  [2/4 measured] q03: ok 0.12s
+  [2/4 measured] q04: ok 0.07s
+  [2/4 measured] q05: ok 0.10s
+  [2/4 measured] q06: ok 0.15s
+  [2/4 measured] q07: ok 0.25s
+  [2/4 measured] q08: ok 0.10s
+  [2/4 measured] q09: ok 0.59s
+  [2/4 measured] q10: ok 0.16s
+  [2/4 measured] q11: ok 0.06s
+  [2/4 measured] q12: ok 0.17s
+  [2/4 measured] q13: ok 0.59s
+  [2/4 measured] q14: ok 0.06s
+  [2/4 measured] q15: ok 0.16s
+  [2/4 measured] q16: ok 0.09s
+  [2/4 measured] q17: ok 0.40s
+  [2/4 measured] q18: ok 1.97s
+  [2/4 measured] q19: ok 0.03s
+  [2/4 measured] q20: ok 0.13s
+  [2/4 measured] q21: ok 0.41s
+  [2/4 measured] q22: ok 0.03s
+  [3/4 measured] q01: ok 0.56s
+  [3/4 measured] q02: ok 0.12s
+  [3/4 measured] q03: ok 0.13s
+  [3/4 measured] q04: ok 0.08s
+  [3/4 measured] q05: ok 0.10s
+  [3/4 measured] q06: ok 0.15s
+  [3/4 measured] q07: ok 0.25s
+  [3/4 measured] q08: ok 0.09s
+  [3/4 measured] q09: ok 0.59s
+  [3/4 measured] q10: ok 0.16s
+  [3/4 measured] q11: ok 0.06s
+  [3/4 measured] q12: ok 0.17s
+  [3/4 measured] q13: ok 0.61s
+  [3/4 measured] q14: ok 0.06s
+  [3/4 measured] q15: ok 0.16s
+  [3/4 measured] q16: ok 0.09s
+  [3/4 measured] q17: ok 0.36s
+  [3/4 measured] q18: ok 1.99s
+  [3/4 measured] q19: ok 0.03s
+  [3/4 measured] q20: ok 0.11s
+  [3/4 measured] q21: ok 0.44s
+  [3/4 measured] q22: ok 0.03s
+  [4/4 measured] q01: ok 0.57s
+  [4/4 measured] q02: ok 0.12s
+  [4/4 measured] q03: ok 0.13s
+  [4/4 measured] q04: ok 0.07s
+  [4/4 measured] q05: ok 0.10s
+  [4/4 measured] q06: ok 0.16s
+  [4/4 measured] q07: ok 0.24s
+  [4/4 measured] q08: ok 0.10s
+  [4/4 measured] q09: ok 0.53s
+  [4/4 measured] q10: ok 0.16s
+  [4/4 measured] q11: ok 0.06s
+  [4/4 measured] q12: ok 0.16s
+  [4/4 measured] q13: ok 0.59s
+  [4/4 measured] q14: ok 0.06s
+  [4/4 measured] q15: ok 0.16s
+  [4/4 measured] q16: ok 0.08s
+  [4/4 measured] q17: ok 0.41s
+  [4/4 measured] q18: ok 2.03s
+  [4/4 measured] q19: ok 0.03s
+  [4/4 measured] q20: ok 0.13s
+  [4/4 measured] q21: ok 0.47s
+  [4/4 measured] q22: ok 0.04s
+{
+  "database": "tpch_sf1",
+  "label": "sized-b25-r1",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    6.332,
+    6.336,
+    6.413
+  ],
+  "repeat_spread_percent": 1.28,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 6.381,
+  "p50_seconds": 0.1271,
+  "p95_seconds": 0.589,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 362012672
+}
+Results: results/20261127-052111_tpch_sf1_sized-b25-r1
+=== tpch_sf1/time/greedy-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.9s, 0.057 GB
+  partsupp_ps_suppkey_idx: 0.1s, 0.005 GB
+  orders_o_custkey_o_orderdate_idx: 0.3s, 0.031 GB
+  part_p_size_idx: 0.0s, 0.001 GB
+  lineitem_l_suppkey_idx: 1.1s, 0.040 GB
+  part_p_name_idx: 0.1s, 0.010 GB
+  part_p_brand_idx: 0.1s, 0.006 GB
+Built 7 indexes in 2.6s, 0.151 GB
+  [1/4 warmup] q01: ok 0.67s
+  [1/4 warmup] q02: ok 0.13s
+  [1/4 warmup] q03: ok 0.20s
+  [1/4 warmup] q04: ok 0.11s
+  [1/4 warmup] q05: ok 0.15s
+  [1/4 warmup] q06: ok 0.17s
+  [1/4 warmup] q07: ok 0.67s
+  [1/4 warmup] q08: ok 0.15s
+  [1/4 warmup] q09: ok 0.66s
+  [1/4 warmup] q10: ok 0.32s
+  [1/4 warmup] q11: ok 0.07s
+  [1/4 warmup] q12: ok 0.22s
+  [1/4 warmup] q13: ok 0.78s
+  [1/4 warmup] q14: ok 0.17s
+  [1/4 warmup] q15: ok 0.17s
+  [1/4 warmup] q16: ok 0.14s
+  [1/4 warmup] q17: ok 0.47s
+  [1/4 warmup] q18: ok 2.28s
+  [1/4 warmup] q19: ok 0.03s
+  [1/4 warmup] q20: ok 0.12s
+  [1/4 warmup] q21: ok 0.42s
+  [1/4 warmup] q22: ok 0.05s
+  [2/4 measured] q01: ok 0.85s
+  [2/4 measured] q02: ok 0.13s
+  [2/4 measured] q03: ok 0.27s
+  [2/4 measured] q04: ok 0.14s
+  [2/4 measured] q05: ok 0.14s
+  [2/4 measured] q06: ok 0.18s
+  [2/4 measured] q07: ok 0.59s
+  [2/4 measured] q08: ok 0.12s
+  [2/4 measured] q09: ok 0.70s
+  [2/4 measured] q10: ok 0.33s
+  [2/4 measured] q11: ok 0.07s
+  [2/4 measured] q12: ok 0.22s
+  [2/4 measured] q13: ok 0.82s
+  [2/4 measured] q14: ok 0.22s
+  [2/4 measured] q15: ok 0.17s
+  [2/4 measured] q16: ok 0.25s
+  [2/4 measured] q17: ok 0.46s
+  [2/4 measured] q18: ok 2.12s
+  [2/4 measured] q19: ok 0.04s
+  [2/4 measured] q20: ok 0.13s
+  [2/4 measured] q21: ok 0.43s
+  [2/4 measured] q22: ok 0.04s
+  [3/4 measured] q01: ok 0.76s
+  [3/4 measured] q02: ok 0.13s
+  [3/4 measured] q03: ok 0.16s
+  [3/4 measured] q04: ok 0.09s
+  [3/4 measured] q05: ok 0.26s
+  [3/4 measured] q06: ok 0.16s
+  [3/4 measured] q07: ok 0.66s
+  [3/4 measured] q08: ok 0.13s
+  [3/4 measured] q09: ok 0.66s
+  [3/4 measured] q10: ok 0.37s
+  [3/4 measured] q11: ok 0.07s
+  [3/4 measured] q12: ok 0.24s
+  [3/4 measured] q13: ok 0.77s
+  [3/4 measured] q14: ok 0.19s
+  [3/4 measured] q15: ok 0.18s
+  [3/4 measured] q16: ok 0.12s
+  [3/4 measured] q17: ok 0.49s
+  [3/4 measured] q18: ok 2.21s
+  [3/4 measured] q19: ok 0.04s
+  [3/4 measured] q20: ok 0.12s
+  [3/4 measured] q21: ok 0.44s
+  [3/4 measured] q22: ok 0.05s
+  [4/4 measured] q01: ok 0.70s
+  [4/4 measured] q02: ok 0.12s
+  [4/4 measured] q03: ok 0.29s
+  [4/4 measured] q04: ok 0.12s
+  [4/4 measured] q05: ok 0.18s
+  [4/4 measured] q06: ok 0.27s
+  [4/4 measured] q07: ok 0.72s
+  [4/4 measured] q08: ok 0.13s
+  [4/4 measured] q09: ok 0.75s
+  [4/4 measured] q10: ok 0.41s
+  [4/4 measured] q11: ok 0.06s
+  [4/4 measured] q12: ok 0.22s
+  [4/4 measured] q13: ok 0.74s
+  [4/4 measured] q14: ok 0.17s
+  [4/4 measured] q15: ok 0.18s
+  [4/4 measured] q16: ok 0.14s
+  [4/4 measured] q17: ok 0.45s
+  [4/4 measured] q18: ok 2.26s
+  [4/4 measured] q19: ok 0.03s
+  [4/4 measured] q20: ok 0.12s
+  [4/4 measured] q21: ok 0.41s
+  [4/4 measured] q22: ok 0.03s
+{
+  "database": "tpch_sf1",
+  "label": "greedy-b25-r1",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    8.408,
+    8.291,
+    8.502
+  ],
+  "repeat_spread_percent": 2.51,
+  "stable": true,
+  "queries": 22,
+  "completed": 22,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 8.383,
+  "p50_seconds": 0.1839,
+  "p95_seconds": 0.7706,
+  "result_mismatches": [],
+  "results_verified": 22,
+  "results_unchecked": [],
+  "added_index_bytes": 161669120
+}
+Results: results/20261127-052140_tpch_sf1_greedy-b25-r1
+=== tpch_sf1/baseline-end
+  [1/4 warmup] q01: ok 0.61s
+  [1/4 warmup] q02: ok 0.11s
+  [1/4 warmup] q03: ok 0.15s
+  [1/4 warmup] q04: ok 0.07s
+  [1/4 warmup] q05: ok 0.10s
+  [1/4 warmup] q06: ok 0.14s
+  [1/4 warmup] q07: ok 0.15s
+  [1/4 warmup] q08: ok 0.15s
+  [1/4 warmup] q09: ok 0.54s
+  [1/4 warmup] q10: ok 0.26s
+  [1/4 warmup] q11: ok 0.04s
+  [1/4 warmup] q12: ok 0.17s
+  [1/4 warmup] q13: ok 0.90s
+  [1/4 warmup] q14: ok 0.16s
+  [1/4 warmup] q15: ok 0.15s
+  [1/4 warmup] q16: ok 0.12s
+  [1/4 warmup] q17: timeout 30.00s
+  [1/4 warmup] q18: ok 1.99s
+  [1/4 warmup] q19: ok 0.16s
+  [1/4 warmup] q20: timeout 30.00s
+  [1/4 warmup] q21: ok 0.17s
+  [1/4 warmup] q22: ok 0.05s
+  [2/4 measured] q01: ok 0.61s
+  [2/4 measured] q02: ok 0.11s
+  [2/4 measured] q03: ok 0.12s
+  [2/4 measured] q04: ok 0.07s
+  [2/4 measured] q05: ok 0.08s
+  [2/4 measured] q06: ok 0.11s
+  [2/4 measured] q07: ok 0.12s
+  [2/4 measured] q08: ok 0.11s
+  [2/4 measured] q09: ok 0.53s
+  [2/4 measured] q10: ok 0.25s
+  [2/4 measured] q11: ok 0.04s
+  [2/4 measured] q12: ok 0.16s
+  [2/4 measured] q13: ok 0.67s
+  [2/4 measured] q14: ok 0.11s
+  [2/4 measured] q15: ok 0.12s
+  [2/4 measured] q16: ok 0.09s
+  [2/4 measured] q18: ok 2.14s
+  [2/4 measured] q19: ok 0.16s
+  [2/4 measured] q21: ok 0.17s
+  [2/4 measured] q22: ok 0.05s
+  [3/4 measured] q01: ok 0.57s
+  [3/4 measured] q02: ok 0.11s
+  [3/4 measured] q03: ok 0.12s
+  [3/4 measured] q04: ok 0.07s
+  [3/4 measured] q05: ok 0.08s
+  [3/4 measured] q06: ok 0.11s
+  [3/4 measured] q07: ok 0.12s
+  [3/4 measured] q08: ok 0.11s
+  [3/4 measured] q09: ok 0.52s
+  [3/4 measured] q10: ok 0.24s
+  [3/4 measured] q11: ok 0.04s
+  [3/4 measured] q12: ok 0.16s
+  [3/4 measured] q13: ok 0.67s
+  [3/4 measured] q14: ok 0.11s
+  [3/4 measured] q15: ok 0.12s
+  [3/4 measured] q16: ok 0.09s
+  [3/4 measured] q18: ok 1.99s
+  [3/4 measured] q19: ok 0.16s
+  [3/4 measured] q21: ok 0.17s
+  [3/4 measured] q22: ok 0.05s
+  [4/4 measured] q01: ok 0.63s
+  [4/4 measured] q02: ok 0.10s
+  [4/4 measured] q03: ok 0.12s
+  [4/4 measured] q04: ok 0.07s
+  [4/4 measured] q05: ok 0.08s
+  [4/4 measured] q06: ok 0.10s
+  [4/4 measured] q07: ok 0.12s
+  [4/4 measured] q08: ok 0.11s
+  [4/4 measured] q09: ok 0.51s
+  [4/4 measured] q10: ok 0.24s
+  [4/4 measured] q11: ok 0.04s
+  [4/4 measured] q12: ok 0.17s
+  [4/4 measured] q13: ok 0.80s
+  [4/4 measured] q14: ok 0.12s
+  [4/4 measured] q15: ok 0.12s
+  [4/4 measured] q16: ok 0.09s
+  [4/4 measured] q18: ok 2.11s
+  [4/4 measured] q19: ok 0.17s
+  [4/4 measured] q21: ok 0.19s
+  [4/4 measured] q22: ok 0.06s
+{
+  "database": "tpch_sf1",
+  "label": "baseline-end",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    5.829,
+    5.609,
+    5.95
+  ],
+  "repeat_spread_percent": 5.85,
+  "stable": false,
+  "queries": 22,
+  "completed": 20,
+  "timed_out": [
+    "q17",
+    "q20"
+  ],
+  "errors": [],
+  "workload_seconds_completed_queries": 5.764,
+  "p50_seconds": 0.1182,
+  "p95_seconds": 0.6736,
+  "result_mismatches": [],
+  "results_verified": 20,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}
+Warning: measured repeats differ by 5.85% of their median, above the 5% limit.
+Results: results/20261127-052214_tpch_sf1_baseline-end
+=== tpch_sf1/maintenance
+  [1/3] insert 0.09s, delete 0.00s, vacuum 0.07s
+  [2/3] insert 0.02s, delete 0.00s, vacuum 0.08s
+  [3/3] insert 0.02s, delete 0.00s, vacuum 0.07s
+{
+  "database": "tpch_sf1_maint",
+  "label": "baseline",
+  "sampled_keys": 1508,
+  "added_index_bytes": 0,
+  "median_insert_seconds": 0.017,
+  "median_delete_seconds": 0.003,
+  "median_vacuum_seconds": 0.072
+}
+Results: results/20261127-052340_tpch_sf1_maint_refresh_baseline
+  lineitem_l_partkey_l_suppkey_idx: 1.0s, 0.057 GB
+  partsupp_ps_suppkey_idx: 0.1s, 0.005 GB
+  orders_o_custkey_o_orderdate_idx: 0.2s, 0.031 GB
+  part_p_size_idx: 0.0s, 0.001 GB
+  lineitem_l_suppkey_idx: 0.7s, 0.040 GB
+  part_p_name_idx: 0.1s, 0.010 GB
+  part_p_brand_idx: 0.1s, 0.006 GB
+Built 7 indexes in 2.2s, 0.151 GB
+  [1/3] insert 0.16s, delete 0.00s, vacuum 0.09s
+  [2/3] insert 0.04s, delete 0.00s, vacuum 0.08s
+  [3/3] insert 0.04s, delete 0.00s, vacuum 0.08s
+{
+  "database": "tpch_sf1_maint",
+  "label": "greedy-b25-r1",
+  "sampled_keys": 1508,
+  "added_index_bytes": 161669120,
+  "median_insert_seconds": 0.042,
+  "median_delete_seconds": 0.003,
+  "median_vacuum_seconds": 0.085
+}
+Results: results/20261127-052342_tpch_sf1_maint_refresh_greedy-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+  partsupp_ps_suppkey_idx: 0.1s, 0.005 GB
+  orders_o_custkey_o_orderdate_o_orderkey_idx: 0.2s, 0.044 GB
+  part_p_size_idx: 0.0s, 0.001 GB
+  lineitem_l_suppkey_l_shipdate_idx: 0.9s, 0.122 GB
+  part_p_name_idx: 0.0s, 0.010 GB
+  part_p_brand_p_container_idx: 0.1s, 0.008 GB
+  lineitem_l_shipdate_idx: 0.7s, 0.040 GB
+  orders_o_orderdate_idx: 0.2s, 0.010 GB
+  lineitem_l_receiptdate_idx: 0.7s, 0.040 GB
+Built 10 indexes in 3.8s, 0.337 GB
+  [1/3] insert 0.22s, delete 0.00s, vacuum 0.13s
+  [2/3] insert 0.06s, delete 0.00s, vacuum 0.13s
+  [3/3] insert 0.06s, delete 0.00s, vacuum 0.13s
+{
+  "database": "tpch_sf1_maint",
+  "label": "sized-b25-r1",
+  "sampled_keys": 1508,
+  "added_index_bytes": 362012672,
+  "median_insert_seconds": 0.062,
+  "median_delete_seconds": 0.002,
+  "median_vacuum_seconds": 0.134
+}
+Results: results/20261127-052347_tpch_sf1_maint_refresh_sized-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+  part_p_container_idx: 0.1s, 0.006 GB
+Built 2 indexes in 0.9s, 0.063 GB
+  [1/3] insert 0.07s, delete 0.00s, vacuum 0.08s
+  [2/3] insert 0.03s, delete 0.00s, vacuum 0.08s
+  [3/3] insert 0.02s, delete 0.00s, vacuum 0.07s
+{
+  "database": "tpch_sf1_maint",
+  "label": "feedback-b25-r1",
+  "sampled_keys": 1508,
+  "added_index_bytes": 67248128,
+  "median_insert_seconds": 0.027,
+  "median_delete_seconds": 0.003,
+  "median_vacuum_seconds": 0.076
+}
+Results: results/20261127-052348_tpch_sf1_maint_refresh_feedback-b25-r1
+  lineitem_l_partkey_l_suppkey_idx: 0.8s, 0.057 GB
+Built 1 indexes in 0.8s, 0.057 GB
+  [1/3] insert 0.07s, delete 0.00s, vacuum 0.08s
+  [2/3] insert 0.03s, delete 0.00s, vacuum 0.08s
+  [3/3] insert 0.02s, delete 0.00s, vacuum 0.07s
+{
+  "database": "tpch_sf1_maint",
+  "label": "feedback-b25-r2",
+  "sampled_keys": 1508,
+  "added_index_bytes": 60907520,
+  "median_insert_seconds": 0.029,
+  "median_delete_seconds": 0.003,
+  "median_vacuum_seconds": 0.077
+}
+Results: results/20261127-052350_tpch_sf1_maint_refresh_feedback-b25-r2
+{"baseline_drift_percent": {"tpch_sf1": 1.31}}
+tpch_sf1   baseline               65.7s  spread  7.83   0 idx 0.00 GB  advice 0s
+tpch_sf1   greedy-b25-r1           8.4s  spread  2.51   7 idx 0.15 GB  advice 1s
+tpch_sf1   sized-b25-r1            6.4s  spread  1.28  10 idx 0.34 GB  advice 7s
+tpch_sf1   feedback-b25-r1         5.9s  spread  1.94   2 idx 0.06 GB  advice 72s
+tpch_sf1   feedback-b25-r2         5.9s  spread  1.75   1 idx 0.06 GB  advice 70s
+Results: results/experiments/reproduction-quick/final-session
+{"baseline_drift_percent": {"tpch_sf1": 1.31}}
+tpch_sf1   baseline               65.7s  spread  7.83   0 idx 0.00 GB  advice 0s
+tpch_sf1   greedy-b25-r1           8.4s  spread  2.51   7 idx 0.15 GB  advice 1s
+tpch_sf1   sized-b25-r1            6.4s  spread  1.28  10 idx 0.34 GB  advice 7s
+tpch_sf1   feedback-b25-r1         5.9s  spread  1.94   2 idx 0.06 GB  advice 72s
+tpch_sf1   feedback-b25-r2         5.9s  spread  1.75   1 idx 0.06 GB  advice 70s
+Results: results/experiments/reproduction-quick/final-session
+Rehearsal passed. Sized chose ['lineitem(l_partkey, l_suppkey)', 'partsupp(ps_suppkey)', 'orders(o_custkey, o_orderdate, o_orderkey)', 'part(p_size)', 'lineitem(l_suppkey, l_shipdate)', 'part(p_name)', 'part(p_brand, p_container)', 'lineitem(l_shipdate)', 'orders(o_orderdate)', 'lineitem(l_receiptdate)'].

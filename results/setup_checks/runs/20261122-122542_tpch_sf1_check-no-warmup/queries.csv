@@ -1,0 +1,3 @@
+repeat,phase,query,status,seconds,rows,digest,matches_reference,matches_answer,error
+1,measured,q06,ok,0.1449,1,8c41707b166c5879,True,True,
+2,measured,q06,ok,0.1454,1,8c41707b166c5879,True,True,

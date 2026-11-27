@@ -1,0 +1,233 @@
+{
+  "database": "job",
+  "label": "feedback-b10-r1",
+  "repeat": 3,
+  "warmup_repeats": 1,
+  "timeout_seconds": 300,
+  "started_at": "2026-11-24T17:40:08",
+  "environment": {
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "hypopg": "1.4.5",
+    "memory_limit_bytes": 25769803776,
+    "cpus": "0-7",
+    "settings": {
+      "autovacuum": "off",
+      "effective_cache_size": "18GB",
+      "effective_io_concurrency": "200",
+      "hash_mem_multiplier": "2",
+      "jit": "off",
+      "maintenance_work_mem": "2GB",
+      "max_parallel_workers": "8",
+      "max_parallel_workers_per_gather": "4",
+      "random_page_cost": "4",
+      "shared_buffers": "6GB",
+      "wal_level": "minimal",
+      "work_mem": "128MB"
+    }
+  },
+  "indexes": [
+    {
+      "name": "aka_name_person_id_idx",
+      "table": "aka_name",
+      "definition": "CREATE INDEX aka_name_person_id_idx ON public.aka_name USING btree (person_id)",
+      "bytes": 17293312,
+      "constraint": false
+    },
+    {
+      "name": "aka_name_pkey",
+      "table": "aka_name",
+      "definition": "CREATE UNIQUE INDEX aka_name_pkey ON public.aka_name USING btree (id)",
+      "bytes": 20267008,
+      "constraint": true
+    },
+    {
+      "name": "aka_title_movie_id_idx",
+      "table": "aka_title",
+      "definition": "CREATE INDEX aka_title_movie_id_idx ON public.aka_title USING btree (movie_id)",
+      "bytes": 6553600,
+      "constraint": false
+    },
+    {
+      "name": "aka_title_pkey",
+      "table": "aka_title",
+      "definition": "CREATE UNIQUE INDEX aka_title_pkey ON public.aka_title USING btree (id)",
+      "bytes": 8142848,
+      "constraint": true
+    },
+    {
+      "name": "cast_info_pkey",
+      "table": "cast_info",
+      "definition": "CREATE UNIQUE INDEX cast_info_pkey ON public.cast_info USING btree (id)",
+      "bytes": 814137344,
+      "constraint": true
+    },
+    {
+      "name": "char_name_pkey",
+      "table": "char_name",
+      "definition": "CREATE UNIQUE INDEX char_name_pkey ON public.char_name USING btree (id)",
+      "bytes": 70565888,
+      "constraint": true
+    },
+    {
+      "name": "comp_cast_type_pkey",
+      "table": "comp_cast_type",
+      "definition": "CREATE UNIQUE INDEX comp_cast_type_pkey ON public.comp_cast_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "company_name_pkey",
+      "table": "company_name",
+      "definition": "CREATE UNIQUE INDEX company_name_pkey ON public.company_name USING btree (id)",
+      "bytes": 5308416,
+      "constraint": true
+    },
+    {
+      "name": "company_type_pkey",
+      "table": "company_type",
+      "definition": "CREATE UNIQUE INDEX company_type_pkey ON public.company_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "complete_cast_pkey",
+      "table": "complete_cast",
+      "definition": "CREATE UNIQUE INDEX complete_cast_pkey ON public.complete_cast USING btree (id)",
+      "bytes": 3063808,
+      "constraint": true
+    },
+    {
+      "name": "info_type_pkey",
+      "table": "info_type",
+      "definition": "CREATE UNIQUE INDEX info_type_pkey ON public.info_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "keyword_pkey",
+      "table": "keyword",
+      "definition": "CREATE UNIQUE INDEX keyword_pkey ON public.keyword USING btree (id)",
+      "bytes": 3039232,
+      "constraint": true
+    },
+    {
+      "name": "kind_type_pkey",
+      "table": "kind_type",
+      "definition": "CREATE UNIQUE INDEX kind_type_pkey ON public.kind_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "link_type_pkey",
+      "table": "link_type",
+      "definition": "CREATE UNIQUE INDEX link_type_pkey ON public.link_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "movie_companies_movie_id_idx",
+      "table": "movie_companies",
+      "definition": "CREATE INDEX movie_companies_movie_id_idx ON public.movie_companies USING btree (movie_id)",
+      "bytes": 42106880,
+      "constraint": false
+    },
+    {
+      "name": "movie_companies_pkey",
+      "table": "movie_companies",
+      "definition": "CREATE UNIQUE INDEX movie_companies_pkey ON public.movie_companies USING btree (id)",
+      "bytes": 58630144,
+      "constraint": true
+    },
+    {
+      "name": "movie_info_movie_id_idx",
+      "table": "movie_info",
+      "definition": "CREATE INDEX movie_info_movie_id_idx ON public.movie_info USING btree (movie_id)",
+      "bytes": 152887296,
+      "constraint": false
+    },
+    {
+      "name": "movie_info_pkey",
+      "table": "movie_info",
+      "definition": "CREATE UNIQUE INDEX movie_info_pkey ON public.movie_info USING btree (id)",
+      "bytes": 333250560,
+      "constraint": true
+    },
+    {
+      "name": "movie_info_idx_movie_id_idx",
+      "table": "movie_info_idx",
+      "definition": "CREATE INDEX movie_info_idx_movie_id_idx ON public.movie_info_idx USING btree (movie_id)",
+      "bytes": 22667264,
+      "constraint": false
+    },
+    {
+      "name": "movie_info_idx_pkey",
+      "table": "movie_info_idx",
+      "definition": "CREATE UNIQUE INDEX movie_info_idx_pkey ON public.movie_info_idx USING btree (id)",
+      "bytes": 31023104,
+      "constraint": true
+    },
+    {
+      "name": "movie_keyword_keyword_id_idx",
+      "table": "movie_keyword",
+      "definition": "CREATE INDEX movie_keyword_keyword_id_idx ON public.movie_keyword USING btree (keyword_id)",
+      "bytes": 34414592,
+      "constraint": false
+    },
+    {
+      "name": "movie_keyword_pkey",
+      "table": "movie_keyword",
+      "definition": "CREATE UNIQUE INDEX movie_keyword_pkey ON public.movie_keyword USING btree (id)",
+      "bytes": 101638144,
+      "constraint": true
+    },
+    {
+      "name": "movie_link_pkey",
+      "table": "movie_link",
+      "definition": "CREATE UNIQUE INDEX movie_link_pkey ON public.movie_link USING btree (id)",
+      "bytes": 688128,
+      "constraint": true
+    },
+    {
+      "name": "name_pkey",
+      "table": "name",
+      "definition": "CREATE UNIQUE INDEX name_pkey ON public.name USING btree (id)",
+      "bytes": 93634560,
+      "constraint": true
+    },
+    {
+      "name": "person_info_person_id_idx",
+      "table": "person_info",
+      "definition": "CREATE INDEX person_info_person_id_idx ON public.person_info USING btree (person_id)",
+      "bytes": 33095680,
+      "constraint": false
+    },
+    {
+      "name": "person_info_pkey",
+      "table": "person_info",
+      "definition": "CREATE UNIQUE INDEX person_info_pkey ON public.person_info USING btree (id)",
+      "bytes": 66592768,
+      "constraint": true
+    },
+    {
+      "name": "role_type_pkey",
+      "table": "role_type",
+      "definition": "CREATE UNIQUE INDEX role_type_pkey ON public.role_type USING btree (id)",
+      "bytes": 16384,
+      "constraint": true
+    },
+    {
+      "name": "title_pkey",
+      "table": "title",
+      "definition": "CREATE UNIQUE INDEX title_pkey ON public.title USING btree (id)",
+      "bytes": 56811520,
+      "constraint": true
+    },
+    {
+      "name": "title_title_idx",
+      "table": "title",
+      "definition": "CREATE INDEX title_title_idx ON public.title USING btree (title)",
+      "bytes": 71073792,
+      "constraint": false
+    }
+  ]
+}

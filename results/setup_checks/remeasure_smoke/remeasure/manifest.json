@@ -1,0 +1,39 @@
+{
+  "settings": {
+    "source": "remeasure-test",
+    "retime": {
+      "tpch_sf1": [
+        "greedy-b25",
+        "feedback-b25"
+      ]
+    },
+    "repeat_recommendation": [
+      "tpch_sf1/greedy-b25"
+    ],
+    "repeat_maintenance": [
+      "tpch_sf1"
+    ]
+  },
+  "tpch_sf1/baseline-check": {
+    "run": "20261123-115717_tpch_sf1_baseline-check",
+    "change_percent": 2.83
+  },
+  "tpch_sf1/greedy-b25": {
+    "recommend": "20261123-115745_tpch_sf1_recommend_greedy_b25",
+    "build": "20261123-115747_tpch_sf1_indexes_greedy-b25",
+    "run": "20261123-115747_tpch_sf1_greedy-b25",
+    "config": "greedy-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/feedback-b25": {
+    "build": "20261123-115821_tpch_sf1_indexes_feedback-b25",
+    "run": "20261123-115821_tpch_sf1_feedback-b25",
+    "config": "feedback-b25.sql",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf1/maintenance": {
+    "baseline": "20261123-115852_tpch_sf1_maint_refresh_baseline",
+    "greedy-b25": "20261123-115854_tpch_sf1_maint_refresh_greedy-b25",
+    "feedback-b25": "20261123-115856_tpch_sf1_maint_refresh_feedback-b25"
+  }
+}

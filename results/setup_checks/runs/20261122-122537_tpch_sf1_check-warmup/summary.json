@@ -1,0 +1,23 @@
+{
+  "database": "tpch_sf1",
+  "label": "check-warmup",
+  "warmup_repeats": 1,
+  "measured_repeats": 2,
+  "repeat_totals_seconds": [
+    0.728,
+    0.725
+  ],
+  "repeat_spread_percent": 0.41,
+  "stable": true,
+  "queries": 2,
+  "completed": 2,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 0.726,
+  "p50_seconds": 0.1466,
+  "p95_seconds": 0.5796,
+  "result_mismatches": [],
+  "results_verified": 2,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}

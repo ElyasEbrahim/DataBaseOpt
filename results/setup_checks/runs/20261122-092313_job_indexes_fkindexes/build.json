@@ -1,0 +1,193 @@
+{
+  "database": "job",
+  "config": "fkindexes.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "company_id_movie_companies",
+      "table": "movie_companies",
+      "definition": "CREATE INDEX company_id_movie_companies ON public.movie_companies USING btree (company_id)",
+      "bytes": 22831104,
+      "constraint": false,
+      "build_seconds": 0.329
+    },
+    {
+      "name": "company_type_id_movie_companies",
+      "table": "movie_companies",
+      "definition": "CREATE INDEX company_type_id_movie_companies ON public.movie_companies USING btree (company_type_id)",
+      "bytes": 18104320,
+      "constraint": false,
+      "build_seconds": 0.181
+    },
+    {
+      "name": "info_type_id_movie_info_idx",
+      "table": "movie_info_idx",
+      "definition": "CREATE INDEX info_type_id_movie_info_idx ON public.movie_info_idx USING btree (info_type_id)",
+      "bytes": 9584640,
+      "constraint": false,
+      "build_seconds": 0.185
+    },
+    {
+      "name": "info_type_id_movie_info",
+      "table": "movie_info",
+      "definition": "CREATE INDEX info_type_id_movie_info ON public.movie_info USING btree (info_type_id)",
+      "bytes": 102858752,
+      "constraint": false,
+      "build_seconds": 1.463
+    },
+    {
+      "name": "info_type_id_person_info",
+      "table": "person_info",
+      "definition": "CREATE INDEX info_type_id_person_info ON public.person_info USING btree (info_type_id)",
+      "bytes": 20570112,
+      "constraint": false,
+      "build_seconds": 0.374
+    },
+    {
+      "name": "keyword_id_movie_keyword",
+      "table": "movie_keyword",
+      "definition": "CREATE INDEX keyword_id_movie_keyword ON public.movie_keyword USING btree (keyword_id)",
+      "bytes": 34414592,
+      "constraint": false,
+      "build_seconds": 0.565
+    },
+    {
+      "name": "kind_id_aka_title",
+      "table": "aka_title",
+      "definition": "CREATE INDEX kind_id_aka_title ON public.aka_title USING btree (kind_id)",
+      "bytes": 2531328,
+      "constraint": false,
+      "build_seconds": 0.057
+    },
+    {
+      "name": "kind_id_title",
+      "table": "title",
+      "definition": "CREATE INDEX kind_id_title ON public.title USING btree (kind_id)",
+      "bytes": 17547264,
+      "constraint": false,
+      "build_seconds": 0.281
+    },
+    {
+      "name": "linked_movie_id_movie_link",
+      "table": "movie_link",
+      "definition": "CREATE INDEX linked_movie_id_movie_link ON public.movie_link USING btree (linked_movie_id)",
+      "bytes": 524288,
+      "constraint": false,
+      "build_seconds": 0.008
+    },
+    {
+      "name": "link_type_id_movie_link",
+      "table": "movie_link",
+      "definition": "CREATE INDEX link_type_id_movie_link ON public.movie_link USING btree (link_type_id)",
+      "bytes": 229376,
+      "constraint": false,
+      "build_seconds": 0.006
+    },
+    {
+      "name": "movie_id_aka_title",
+      "table": "aka_title",
+      "definition": "CREATE INDEX movie_id_aka_title ON public.aka_title USING btree (movie_id)",
+      "bytes": 6553600,
+      "constraint": false,
+      "build_seconds": 0.052
+    },
+    {
+      "name": "movie_id_cast_info",
+      "table": "cast_info",
+      "definition": "CREATE INDEX movie_id_cast_info ON public.cast_info USING btree (movie_id)",
+      "bytes": 299573248,
+      "constraint": false,
+      "build_seconds": 4.04
+    },
+    {
+      "name": "movie_id_complete_cast",
+      "table": "complete_cast",
+      "definition": "CREATE INDEX movie_id_complete_cast ON public.complete_cast USING btree (movie_id)",
+      "bytes": 2875392,
+      "constraint": false,
+      "build_seconds": 0.036
+    },
+    {
+      "name": "movie_id_movie_companies",
+      "table": "movie_companies",
+      "definition": "CREATE INDEX movie_id_movie_companies ON public.movie_companies USING btree (movie_id)",
+      "bytes": 42106880,
+      "constraint": false,
+      "build_seconds": 0.259
+    },
+    {
+      "name": "movie_id_movie_info_idx",
+      "table": "movie_info_idx",
+      "definition": "CREATE INDEX movie_id_movie_info_idx ON public.movie_info_idx USING btree (movie_id)",
+      "bytes": 22667264,
+      "constraint": false,
+      "build_seconds": 0.142
+    },
+    {
+      "name": "movie_id_movie_keyword",
+      "table": "movie_keyword",
+      "definition": "CREATE INDEX movie_id_movie_keyword ON public.movie_keyword USING btree (movie_id)",
+      "bytes": 41426944,
+      "constraint": false,
+      "build_seconds": 0.343
+    },
+    {
+      "name": "movie_id_movie_link",
+      "table": "movie_link",
+      "definition": "CREATE INDEX movie_id_movie_link ON public.movie_link USING btree (movie_id)",
+      "bytes": 352256,
+      "constraint": false,
+      "build_seconds": 0.005
+    },
+    {
+      "name": "movie_id_movie_info",
+      "table": "movie_info",
+      "definition": "CREATE INDEX movie_id_movie_info ON public.movie_info USING btree (movie_id)",
+      "bytes": 152887296,
+      "constraint": false,
+      "build_seconds": 1.316
+    },
+    {
+      "name": "person_id_aka_name",
+      "table": "aka_name",
+      "definition": "CREATE INDEX person_id_aka_name ON public.aka_name USING btree (person_id)",
+      "bytes": 17293312,
+      "constraint": false,
+      "build_seconds": 0.122
+    },
+    {
+      "name": "person_id_cast_info",
+      "table": "cast_info",
+      "definition": "CREATE INDEX person_id_cast_info ON public.cast_info USING btree (person_id)",
+      "bytes": 327639040,
+      "constraint": false,
+      "build_seconds": 2.718
+    },
+    {
+      "name": "person_id_person_info",
+      "table": "person_info",
+      "definition": "CREATE INDEX person_id_person_info ON public.person_info USING btree (person_id)",
+      "bytes": 33095680,
+      "constraint": false,
+      "build_seconds": 0.262
+    },
+    {
+      "name": "person_role_id_cast_info",
+      "table": "cast_info",
+      "definition": "CREATE INDEX person_role_id_cast_info ON public.cast_info USING btree (person_role_id)",
+      "bytes": 306667520,
+      "constraint": false,
+      "build_seconds": 2.802
+    },
+    {
+      "name": "role_id_cast_info",
+      "table": "cast_info",
+      "definition": "CREATE INDEX role_id_cast_info ON public.cast_info USING btree (role_id)",
+      "bytes": 251191296,
+      "constraint": false,
+      "build_seconds": 2.366
+    }
+  ],
+  "build_seconds": 17.912,
+  "index_bytes": 1733525504
+}

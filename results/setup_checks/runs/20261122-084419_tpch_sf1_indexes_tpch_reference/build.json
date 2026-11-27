@@ -1,0 +1,17 @@
+{
+  "database": "tpch_sf1",
+  "config": "tpch_reference.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "reference_lineitem_part_supp",
+      "table": "lineitem",
+      "definition": "CREATE INDEX reference_lineitem_part_supp ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 60907520,
+      "constraint": false,
+      "build_seconds": 0.749
+    }
+  ],
+  "build_seconds": 0.749,
+  "index_bytes": 60907520
+}

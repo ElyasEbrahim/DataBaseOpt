@@ -1,0 +1,32 @@
+{
+  "database": "job_maint",
+  "label": "feedback-b10",
+  "sampled_keys": 59922,
+  "added_index_bytes": 277479424,
+  "median_insert_seconds": 0.229,
+  "median_delete_seconds": 0.016,
+  "median_vacuum_seconds": 0.548,
+  "rounds": [
+    {
+      "round": 1,
+      "rows_inserted": 59922,
+      "insert_seconds": 0.388,
+      "delete_seconds": 0.016,
+      "vacuum_seconds": 0.567
+    },
+    {
+      "round": 2,
+      "rows_inserted": 59922,
+      "insert_seconds": 0.229,
+      "delete_seconds": 0.016,
+      "vacuum_seconds": 0.548
+    },
+    {
+      "round": 3,
+      "rows_inserted": 59922,
+      "insert_seconds": 0.221,
+      "delete_seconds": 0.017,
+      "vacuum_seconds": 0.51
+    }
+  ]
+}

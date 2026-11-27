@@ -1,0 +1,24 @@
+{
+  "database": "tpch_sf10",
+  "label": "baseline-check",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    114.23,
+    113.952,
+    113.108
+  ],
+  "repeat_spread_percent": 0.98,
+  "stable": true,
+  "queries": 20,
+  "completed": 20,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 111.979,
+  "p50_seconds": 1.899,
+  "p95_seconds": 17.7724,
+  "result_mismatches": [],
+  "results_verified": 20,
+  "results_unchecked": [],
+  "added_index_bytes": 0
+}

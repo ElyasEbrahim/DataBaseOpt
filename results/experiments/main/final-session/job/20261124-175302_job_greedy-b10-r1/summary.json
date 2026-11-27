@@ -1,0 +1,24 @@
+{
+  "database": "job",
+  "label": "greedy-b10-r1",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    47.083,
+    46.842,
+    46.74
+  ],
+  "repeat_spread_percent": 0.73,
+  "stable": true,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 46.81,
+  "p50_seconds": 0.411,
+  "p95_seconds": 1.0443,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 384606208
+}

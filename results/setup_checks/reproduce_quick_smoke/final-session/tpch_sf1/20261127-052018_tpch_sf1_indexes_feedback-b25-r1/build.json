@@ -1,0 +1,25 @@
+{
+  "database": "tpch_sf1",
+  "config": "feedback-b25-r1.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 60907520,
+      "constraint": false,
+      "build_seconds": 0.804
+    },
+    {
+      "name": "part_p_container_idx",
+      "table": "part",
+      "definition": "CREATE INDEX part_p_container_idx ON public.part USING btree (p_container)",
+      "bytes": 6340608,
+      "constraint": false,
+      "build_seconds": 0.049
+    }
+  ],
+  "build_seconds": 0.853,
+  "index_bytes": 67248128
+}

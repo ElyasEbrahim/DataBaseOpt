@@ -1,0 +1,406 @@
+{
+  "settings": {
+    "databases": [
+      "tpch_sf10",
+      "job"
+    ],
+    "budgets": [
+      10.0,
+      25.0,
+      50.0
+    ],
+    "runs": {
+      "greedy": 1,
+      "sized": 1,
+      "feedback": 3
+    },
+    "seed": "2026-11-24",
+    "timeout": 300
+  },
+  "tpch_sf10/recommend/greedy-b10-r1": {
+    "recommend": "20261127-111429_tpch_sf10_recommend_greedy_b10",
+    "config": "configs/greedy-b10-r1.sql",
+    "budget_bytes": 1626126507
+  },
+  "tpch_sf10/recommend/sized-b10-r1": {
+    "recommend": "20261127-111442_tpch_sf10_recommend_sized_b10",
+    "config": "configs/sized-b10-r1.sql",
+    "budget_bytes": 1626126507
+  },
+  "tpch_sf10/recommend/feedback-b10-r1": {
+    "recommend": "20261127-112454_tpch_sf10_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r1.sql",
+    "budget_bytes": 1626126507
+  },
+  "tpch_sf10/recommend/greedy-b25-r1": {
+    "recommend": "20261127-112457_tpch_sf10_recommend_greedy_b25",
+    "config": "configs/greedy-b25-r1.sql",
+    "budget_bytes": 4065318316
+  },
+  "tpch_sf10/recommend/sized-b25-r1": {
+    "recommend": "20261127-112555_tpch_sf10_recommend_sized_b25",
+    "config": "configs/sized-b25-r1.sql",
+    "budget_bytes": 4065318316
+  },
+  "tpch_sf10/recommend/feedback-b25-r1": {
+    "recommend": "20261127-114041_tpch_sf10_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r1.sql",
+    "budget_bytes": 4065318316
+  },
+  "tpch_sf10/recommend/greedy-b50-r1": {
+    "recommend": "20261127-114044_tpch_sf10_recommend_greedy_b50",
+    "config": "configs/greedy-b50-r1.sql",
+    "budget_bytes": 8130636633
+  },
+  "tpch_sf10/recommend/sized-b50-r1": {
+    "recommend": "20261127-114139_tpch_sf10_recommend_sized_b50",
+    "config": "configs/sized-b50-r1.sql",
+    "budget_bytes": 8130636633
+  },
+  "tpch_sf10/recommend/feedback-b50-r1": {
+    "recommend": "20261127-115357_tpch_sf10_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r1.sql",
+    "budget_bytes": 8130636633
+  },
+  "tpch_sf10/recommend/feedback-b10-r2": {
+    "recommend": "20261127-120416_tpch_sf10_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r2.sql",
+    "budget_bytes": 1626127326
+  },
+  "tpch_sf10/recommend/feedback-b25-r2": {
+    "recommend": "20261127-121640_tpch_sf10_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r2.sql",
+    "budget_bytes": 4065318316
+  },
+  "tpch_sf10/recommend/feedback-b50-r2": {
+    "recommend": "20261127-122909_tpch_sf10_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r2.sql",
+    "budget_bytes": 8130636633
+  },
+  "tpch_sf10/recommend/feedback-b10-r3": {
+    "recommend": "20261127-123927_tpch_sf10_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r3.sql",
+    "budget_bytes": 1626127326
+  },
+  "tpch_sf10/recommend/feedback-b25-r3": {
+    "recommend": "20261127-125145_tpch_sf10_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r3.sql",
+    "budget_bytes": 4065320364
+  },
+  "tpch_sf10/recommend/feedback-b50-r3": {
+    "recommend": "20261127-130402_tpch_sf10_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r3.sql",
+    "budget_bytes": 8130640729
+  },
+  "tpch_sf10/order": {
+    "order": [
+      "feedback-b50-r3",
+      "feedback-b50-r1",
+      "feedback-b10-r1",
+      "greedy-b25-r1",
+      "greedy-b10-r1",
+      "feedback-b10-r3",
+      "feedback-b25-r3",
+      "feedback-b10-r2",
+      "sized-b50-r1",
+      "greedy-b50-r1",
+      "sized-b25-r1",
+      "feedback-b50-r2",
+      "feedback-b25-r2",
+      "feedback-b25-r1",
+      "sized-b10-r1"
+    ]
+  },
+  "tpch_sf10/baseline-start": {
+    "run": "20261127-130402_tpch_sf10_baseline-start"
+  },
+  "tpch_sf10/time/feedback-b50-r3": {
+    "build": "20261127-132056_tpch_sf10_indexes_feedback-b50-r3",
+    "run": "20261127-132056_tpch_sf10_feedback-b50-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b50-r1": {
+    "build": "20261127-132605_tpch_sf10_indexes_feedback-b50-r1",
+    "run": "20261127-132605_tpch_sf10_feedback-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b10-r1": {
+    "build": "20261127-133106_tpch_sf10_indexes_feedback-b10-r1",
+    "run": "20261127-133106_tpch_sf10_feedback-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/greedy-b25-r1": {
+    "build": "20261127-133623_tpch_sf10_indexes_greedy-b25-r1",
+    "run": "20261127-133623_tpch_sf10_greedy-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/greedy-b10-r1": {
+    "build": "20261127-134229_tpch_sf10_indexes_greedy-b10-r1",
+    "run": "20261127-134229_tpch_sf10_greedy-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b10-r3": {
+    "build": "20261127-134901_tpch_sf10_indexes_feedback-b10-r3",
+    "run": "20261127-134901_tpch_sf10_feedback-b10-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b25-r3": {
+    "build": "20261127-135406_tpch_sf10_indexes_feedback-b25-r3",
+    "run": "20261127-135406_tpch_sf10_feedback-b25-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b10-r2": {
+    "build": "20261127-135902_tpch_sf10_indexes_feedback-b10-r2",
+    "run": "20261127-135902_tpch_sf10_feedback-b10-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/sized-b50-r1": {
+    "build": "20261127-140435_tpch_sf10_indexes_sized-b50-r1",
+    "run": "20261127-140435_tpch_sf10_sized-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/greedy-b50-r1": {
+    "build": "20261127-141046_tpch_sf10_indexes_greedy-b50-r1",
+    "run": "20261127-141046_tpch_sf10_greedy-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/sized-b25-r1": {
+    "build": "20261127-141656_tpch_sf10_indexes_sized-b25-r1",
+    "run": "20261127-141656_tpch_sf10_sized-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b50-r2": {
+    "build": "20261127-142239_tpch_sf10_indexes_feedback-b50-r2",
+    "run": "20261127-142239_tpch_sf10_feedback-b50-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b25-r2": {
+    "build": "20261127-142737_tpch_sf10_indexes_feedback-b25-r2",
+    "run": "20261127-142737_tpch_sf10_feedback-b25-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/feedback-b25-r1": {
+    "build": "20261127-143236_tpch_sf10_indexes_feedback-b25-r1",
+    "run": "20261127-143237_tpch_sf10_feedback-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/time/sized-b10-r1": {
+    "build": "20261127-143723_tpch_sf10_indexes_sized-b10-r1",
+    "run": "20261127-143723_tpch_sf10_sized-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "tpch_sf10/baseline-end": {
+    "run": "20261127-144336_tpch_sf10_baseline-end"
+  },
+  "tpch_sf10/maintenance": {
+    "baseline": "20261127-150022_tpch_sf10_maint_refresh_baseline",
+    "greedy-b10-r1": "20261127-150047_tpch_sf10_maint_refresh_greedy-b10-r1",
+    "sized-b10-r1": "20261127-150113_tpch_sf10_maint_refresh_sized-b10-r1",
+    "feedback-b10-r1": "20261127-150136_tpch_sf10_maint_refresh_feedback-b10-r1",
+    "feedback-b10-r2": "20261127-150200_tpch_sf10_maint_refresh_feedback-b10-r2",
+    "feedback-b10-r3": "20261127-150223_tpch_sf10_maint_refresh_feedback-b10-r3",
+    "greedy-b25-r1": "20261127-150308_tpch_sf10_maint_refresh_greedy-b25-r1",
+    "sized-b25-r1": "20261127-150419_tpch_sf10_maint_refresh_sized-b25-r1",
+    "feedback-b25-r1": "20261127-150447_tpch_sf10_maint_refresh_feedback-b25-r1",
+    "feedback-b25-r2": "20261127-150512_tpch_sf10_maint_refresh_feedback-b25-r2",
+    "feedback-b25-r3": "20261127-150538_tpch_sf10_maint_refresh_feedback-b25-r3",
+    "greedy-b50-r1": "20261127-150635_tpch_sf10_maint_refresh_greedy-b50-r1",
+    "sized-b50-r1": "20261127-150731_tpch_sf10_maint_refresh_sized-b50-r1",
+    "feedback-b50-r1": "20261127-150756_tpch_sf10_maint_refresh_feedback-b50-r1",
+    "feedback-b50-r2": "20261127-150822_tpch_sf10_maint_refresh_feedback-b50-r2",
+    "feedback-b50-r3": "20261127-150847_tpch_sf10_maint_refresh_feedback-b50-r3"
+  },
+  "job/recommend/greedy-b10-r1": {
+    "recommend": "20261127-150948_job_recommend_greedy_b10",
+    "config": "configs/greedy-b10-r1.sql",
+    "budget_bytes": 718783045
+  },
+  "job/recommend/sized-b10-r1": {
+    "recommend": "20261127-151127_job_recommend_sized_b10",
+    "config": "configs/sized-b10-r1.sql",
+    "budget_bytes": 718783045
+  },
+  "job/recommend/feedback-b10-r1": {
+    "recommend": "20261127-151927_job_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r1.sql",
+    "budget_bytes": 718783045
+  },
+  "job/recommend/greedy-b25-r1": {
+    "recommend": "20261127-152116_job_recommend_greedy_b25",
+    "config": "configs/greedy-b25-r1.sql",
+    "budget_bytes": 1796959660
+  },
+  "job/recommend/sized-b25-r1": {
+    "recommend": "20261127-152417_job_recommend_sized_b25",
+    "config": "configs/sized-b25-r1.sql",
+    "budget_bytes": 1796959660
+  },
+  "job/recommend/feedback-b25-r1": {
+    "recommend": "20261127-153535_job_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r1.sql",
+    "budget_bytes": 1796959660
+  },
+  "job/recommend/greedy-b50-r1": {
+    "recommend": "20261127-153810_job_recommend_greedy_b50",
+    "config": "configs/greedy-b50-r1.sql",
+    "budget_bytes": 3593919321
+  },
+  "job/recommend/sized-b50-r1": {
+    "recommend": "20261127-154204_job_recommend_sized_b50",
+    "config": "configs/sized-b50-r1.sql",
+    "budget_bytes": 3593919321
+  },
+  "job/recommend/feedback-b50-r1": {
+    "recommend": "20261127-155527_job_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r1.sql",
+    "budget_bytes": 3593923417
+  },
+  "job/recommend/feedback-b10-r2": {
+    "recommend": "20261127-160343_job_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r2.sql",
+    "budget_bytes": 718785502
+  },
+  "job/recommend/feedback-b25-r2": {
+    "recommend": "20261127-161459_job_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r2.sql",
+    "budget_bytes": 1796963756
+  },
+  "job/recommend/feedback-b50-r2": {
+    "recommend": "20261127-162819_job_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r2.sql",
+    "budget_bytes": 3593931609
+  },
+  "job/recommend/feedback-b10-r3": {
+    "recommend": "20261127-163634_job_recommend_feedback_b10",
+    "config": "configs/feedback-b10-r3.sql",
+    "budget_bytes": 718787141
+  },
+  "job/recommend/feedback-b25-r3": {
+    "recommend": "20261127-164756_job_recommend_feedback_b25",
+    "config": "configs/feedback-b25-r3.sql",
+    "budget_bytes": 1796967852
+  },
+  "job/recommend/feedback-b50-r3": {
+    "recommend": "20261127-170033_job_recommend_feedback_b50",
+    "config": "configs/feedback-b50-r3.sql",
+    "budget_bytes": 3593935705
+  },
+  "job/order": {
+    "order": [
+      "feedback-b25-r2",
+      "feedback-b10-r1",
+      "feedback-b50-r3",
+      "feedback-b10-r3",
+      "feedback-b50-r1",
+      "greedy-b10-r1",
+      "sized-b50-r1",
+      "greedy-b50-r1",
+      "feedback-b25-r1",
+      "feedback-b25-r3",
+      "feedback-b50-r2",
+      "greedy-b25-r1",
+      "sized-b10-r1",
+      "sized-b25-r1",
+      "feedback-b10-r2"
+    ]
+  },
+  "job/baseline-start": {
+    "run": "20261127-170033_job_baseline-start"
+  },
+  "job/time/feedback-b25-r2": {
+    "build": "20261127-170722_job_indexes_feedback-b25-r2",
+    "run": "20261127-170722_job_feedback-b25-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b10-r1": {
+    "build": "20261127-171046_job_indexes_feedback-b10-r1",
+    "run": "20261127-171046_job_feedback-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b50-r3": {
+    "build": "20261127-171420_job_indexes_feedback-b50-r3",
+    "run": "20261127-171420_job_feedback-b50-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b10-r3": {
+    "build": "20261127-171652_job_indexes_feedback-b10-r3",
+    "run": "20261127-171652_job_feedback-b10-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b50-r1": {
+    "build": "20261127-172027_job_indexes_feedback-b50-r1",
+    "run": "20261127-172027_job_feedback-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/greedy-b10-r1": {
+    "build": "20261127-172320_job_indexes_greedy-b10-r1",
+    "run": "20261127-172320_job_greedy-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/sized-b50-r1": {
+    "build": "20261127-172644_job_indexes_sized-b50-r1",
+    "run": "20261127-172644_job_sized-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/greedy-b50-r1": {
+    "build": "20261127-173200_job_indexes_greedy-b50-r1",
+    "run": "20261127-173200_job_greedy-b50-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b25-r1": {
+    "build": "20261127-173711_job_indexes_feedback-b25-r1",
+    "run": "20261127-173711_job_feedback-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b25-r3": {
+    "build": "20261127-174042_job_indexes_feedback-b25-r3",
+    "run": "20261127-174042_job_feedback-b25-r3",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b50-r2": {
+    "build": "20261127-174416_job_indexes_feedback-b50-r2",
+    "run": "20261127-174416_job_feedback-b50-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/greedy-b25-r1": {
+    "build": "20261127-174714_job_indexes_greedy-b25-r1",
+    "run": "20261127-174714_job_greedy-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/sized-b10-r1": {
+    "build": "20261127-175244_job_indexes_sized-b10-r1",
+    "run": "20261127-175244_job_sized-b10-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/sized-b25-r1": {
+    "build": "20261127-175552_job_indexes_sized-b25-r1",
+    "run": "20261127-175552_job_sized-b25-r1",
+    "trimmed_to_fit_budget": []
+  },
+  "job/time/feedback-b10-r2": {
+    "build": "20261127-180121_job_indexes_feedback-b10-r2",
+    "run": "20261127-180121_job_feedback-b10-r2",
+    "trimmed_to_fit_budget": []
+  },
+  "job/baseline-end": {
+    "run": "20261127-180443_job_baseline-end"
+  },
+  "job/maintenance": {
+    "baseline": "20261127-181134_job_maint_refresh_baseline",
+    "greedy-b10-r1": "20261127-181140_job_maint_refresh_greedy-b10-r1",
+    "sized-b10-r1": "20261127-181148_job_maint_refresh_sized-b10-r1",
+    "feedback-b10-r1": "20261127-181154_job_maint_refresh_feedback-b10-r1",
+    "feedback-b10-r2": "20261127-181200_job_maint_refresh_feedback-b10-r2",
+    "feedback-b10-r3": "20261127-181207_job_maint_refresh_feedback-b10-r3",
+    "greedy-b25-r1": "20261127-181219_job_maint_refresh_greedy-b25-r1",
+    "sized-b25-r1": "20261127-181236_job_maint_refresh_sized-b25-r1",
+    "feedback-b25-r1": "20261127-181249_job_maint_refresh_feedback-b25-r1",
+    "feedback-b25-r2": "20261127-181303_job_maint_refresh_feedback-b25-r2",
+    "feedback-b25-r3": "20261127-181316_job_maint_refresh_feedback-b25-r3",
+    "greedy-b50-r1": "20261127-181334_job_maint_refresh_greedy-b50-r1",
+    "sized-b50-r1": "20261127-181354_job_maint_refresh_sized-b50-r1",
+    "feedback-b50-r1": "20261127-181411_job_maint_refresh_feedback-b50-r1",
+    "feedback-b50-r2": "20261127-181428_job_maint_refresh_feedback-b50-r2",
+    "feedback-b50-r3": "20261127-181445_job_maint_refresh_feedback-b50-r3"
+  }
+}

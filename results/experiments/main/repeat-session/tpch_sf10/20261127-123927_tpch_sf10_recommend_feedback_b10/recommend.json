@@ -1,0 +1,119 @@
+{
+  "database": "tpch_sf10",
+  "method": "feedback",
+  "budget_percent": 10.0,
+  "budget_bytes": 1626127326,
+  "database_bytes": 16261273267,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 618.537,
+  "whatif_plans": 159,
+  "whatif_cache_hits": 2283,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey)"
+  ],
+  "selected_bytes_as_known": 450371584,
+  "config": "configs/generated/tpch_sf10_feedback_b10.sql",
+  "phase_seconds": {
+    "baseline": 549.782,
+    "whatif": 0.09,
+    "build": 9.764,
+    "execute": 56.291
+  },
+  "trials": 3,
+  "kept": 1,
+  "final_tuning_seconds": 73.187,
+  "still_unfinished": [],
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "real_bytes": 450371584,
+      "build_seconds": 7.191,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 283.779,
+      "seconds_after": {
+        "q17": 5.736,
+        "q20": 1.272,
+        "q09": 6.755,
+        "q19": 0.137,
+        "q08": 0.727
+      },
+      "gain_seconds": 269.153,
+      "required_seconds": 14.189,
+      "decision": "keep",
+      "reason": "saved 269.15s, needed 14.19s"
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "real_bytes": 54829056,
+      "build_seconds": 0.954,
+      "changed_queries": [
+        "q02",
+        "q11",
+        "q20"
+      ],
+      "seconds_before": 3.397,
+      "seconds_after": {
+        "q02": 1.629
+      },
+      "gain_seconds": 0.093,
+      "required_seconds": 0.366,
+      "decision": "reject",
+      "reason": "q20 exceeded its time limit"
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "real_bytes": 126083072,
+      "build_seconds": 1.62,
+      "changed_queries": [
+        "q05",
+        "q07",
+        "q22"
+      ],
+      "seconds_before": 3.203,
+      "seconds_after": {
+        "q07": 1.979,
+        "q05": 1.864,
+        "q22": 0.19
+      },
+      "gain_seconds": -0.83,
+      "required_seconds": 0.366,
+      "decision": "reject",
+      "reason": "saved -0.83s, needed 0.37s"
+    }
+  ],
+  "folder": "20261127-123927_tpch_sf10_recommend_feedback_b10"
+}

@@ -1,8 +1,9 @@
-"""Collect every number the report uses from the final overnight session.
+"""Collect every number the report uses from the final overnight session and its repeat.
 
 Run from the project root:  python3 report/collect.py
-It writes report/data.json, which build.py turns into the English and Chinese reports.
-check.py and compare.py reuse collect() on the same results and on a reproduction of them.
+It writes report/data.json, which build.py turns into the English and Chinese reports. The final
+session's numbers are at the top level, and the repeat session's, which only Section 5.4 uses,
+are under "repeat". check.py and compare.py reuse these functions.
 """
 from __future__ import annotations
 
@@ -22,6 +23,7 @@ from analysis import compare  # noqa: E402
 ROOT = HERE.parent
 MAIN = ROOT / "results" / "experiments" / "main"
 SESSION = MAIN / "final-session"
+REPEAT = MAIN / "repeat-session"
 TIMEOUT = 300.0
 BUDGETS = (10, 25, 50)
 RUNS = {"greedy": 1, "sized": 1, "feedback": 3}
@@ -251,16 +253,24 @@ def collect(session: Path = SESSION) -> dict:
     return data
 
 
+def report_data() -> dict:
+    """Everything report/data.json holds."""
+    data = collect(SESSION)
+    if (REPEAT / "summary.json").exists():
+        data["repeat"] = collect(REPEAT)
+    return data
+
+
 def write(data: dict, out: Path) -> None:
     out.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Collect the report's numbers from a final-session folder.")
-    parser.add_argument("--session", type=Path, default=SESSION, help="the final-session folder to read")
+    parser = argparse.ArgumentParser(description="Collect the report's numbers, or one session's.")
+    parser.add_argument("--session", type=Path, help="collect only this final-session folder")
     parser.add_argument("--out", type=Path, default=HERE / "data.json", help="the JSON file to write")
     args = parser.parse_args()
-    write(collect(args.session.resolve()), args.out)
+    write(collect(args.session.resolve()) if args.session else report_data(), args.out)
     print(f"wrote {args.out}")
 
 

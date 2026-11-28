@@ -1,0 +1,73 @@
+{
+  "database": "tpch_sf10",
+  "method": "sized",
+  "budget_percent": 10.0,
+  "budget_bytes": 1626126507,
+  "database_bytes": 16261265075,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 12.679,
+  "whatif_plans": 257,
+  "whatif_cache_hits": 2405,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey)",
+    "partsupp(ps_suppkey)",
+    "orders(o_custkey)"
+  ],
+  "selected_bytes_as_known": 631283712,
+  "config": "configs/generated/tpch_sf10_sized_b10.sql",
+  "phase_seconds": {
+    "whatif": 0.137,
+    "build": 10.071
+  },
+  "trials": 3,
+  "kept": 3,
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "real_bytes": 450371584,
+      "build_seconds": 7.544,
+      "decision": "keep"
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "real_bytes": 54829056,
+      "build_seconds": 0.782,
+      "decision": "keep"
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "real_bytes": 126083072,
+      "build_seconds": 1.745,
+      "decision": "keep"
+    }
+  ],
+  "folder": "20261127-111442_tpch_sf10_recommend_sized_b10"
+}

@@ -1,0 +1,49 @@
+{
+  "database": "tpch_sf10",
+  "config": "greedy-b25-r1.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 608681984,
+      "constraint": false,
+      "build_seconds": 8.709
+    },
+    {
+      "name": "partsupp_ps_suppkey_idx",
+      "table": "partsupp",
+      "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)",
+      "bytes": 54829056,
+      "constraint": false,
+      "build_seconds": 0.917
+    },
+    {
+      "name": "orders_o_custkey_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_custkey_idx ON public.orders USING btree (o_custkey)",
+      "bytes": 126083072,
+      "constraint": false,
+      "build_seconds": 1.599
+    },
+    {
+      "name": "lineitem_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_suppkey_idx ON public.lineitem USING btree (l_suppkey)",
+      "bytes": 426090496,
+      "constraint": false,
+      "build_seconds": 7.509
+    },
+    {
+      "name": "orders_o_orderdate_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_orderdate_idx ON public.orders USING btree (o_orderdate)",
+      "bytes": 105046016,
+      "constraint": false,
+      "build_seconds": 1.665
+    }
+  ],
+  "build_seconds": 20.399,
+  "index_bytes": 1320730624
+}

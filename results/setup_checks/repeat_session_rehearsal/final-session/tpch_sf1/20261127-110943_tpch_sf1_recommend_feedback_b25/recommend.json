@@ -1,0 +1,295 @@
+{
+  "database": "tpch_sf1",
+  "method": "feedback",
+  "budget_percent": 25.0,
+  "budget_bytes": 408219052,
+  "database_bytes": 1632876211,
+  "tuning_queries": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "single_column_candidates": 38,
+  "recommendation_seconds": 73.65,
+  "whatif_plans": 322,
+  "whatif_cache_hits": 10414,
+  "llm_tokens": 0,
+  "indexes": [
+    "lineitem(l_partkey, l_suppkey)",
+    "orders(o_orderdate)"
+  ],
+  "selected_bytes_as_known": 71794688,
+  "config": "configs/generated/tpch_sf1_feedback_b25.sql",
+  "phase_seconds": {
+    "baseline": 57.673,
+    "whatif": 0.196,
+    "build": 4.299,
+    "execute": 11.027
+  },
+  "trials": 12,
+  "kept": 3,
+  "final_tuning_seconds": 6.201,
+  "still_unfinished": [],
+  "details": [
+    {
+      "index": "lineitem(l_partkey)",
+      "replaces": null,
+      "real_bytes": 45080576,
+      "build_seconds": 0.644,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 40.979,
+      "seconds_after": {
+        "q17": 0.337,
+        "q20": 0.164,
+        "q09": 0.598,
+        "q08": 0.104,
+        "q19": 0.026
+      },
+      "gain_seconds": 39.75,
+      "required_seconds": 2.049,
+      "decision": "keep",
+      "reason": "saved 39.75s, needed 2.05s"
+    },
+    {
+      "index": "lineitem(l_partkey, l_suppkey)",
+      "replaces": "lineitem(l_partkey)",
+      "real_bytes": 60907520,
+      "build_seconds": 0.797,
+      "changed_queries": [
+        "q08",
+        "q09",
+        "q17",
+        "q19",
+        "q20"
+      ],
+      "seconds_before": 1.229,
+      "seconds_after": {
+        "q09": 0.554,
+        "q17": 0.372,
+        "q20": 0.114,
+        "q08": 0.091,
+        "q19": 0.024
+      },
+      "gain_seconds": 0.075,
+      "required_seconds": 0.061,
+      "decision": "keep",
+      "reason": "saved 0.07s, needed 0.06s"
+    },
+    {
+      "index": "partsupp(ps_suppkey)",
+      "replaces": null,
+      "real_bytes": 5505024,
+      "build_seconds": 0.085,
+      "changed_queries": [
+        "q02",
+        "q11"
+      ],
+      "seconds_before": 0.152,
+      "seconds_after": {
+        "q02": 0.127,
+        "q11": 0.05
+      },
+      "gain_seconds": -0.025,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved -0.03s, needed 0.03s"
+    },
+    {
+      "index": "orders(o_custkey)",
+      "replaces": null,
+      "real_bytes": 12632064,
+      "build_seconds": 0.161,
+      "changed_queries": [
+        "q05",
+        "q07",
+        "q22"
+      ],
+      "seconds_before": 0.271,
+      "seconds_after": {
+        "q07": 0.212,
+        "q05": 0.156,
+        "q22": 0.028
+      },
+      "gain_seconds": -0.124,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved -0.12s, needed 0.03s"
+    },
+    {
+      "index": "part(p_size)",
+      "replaces": null,
+      "real_bytes": 1425408,
+      "build_seconds": 0.03,
+      "changed_queries": [
+        "q02",
+        "q16"
+      ],
+      "seconds_before": 0.198,
+      "seconds_after": {
+        "q02": 0.099,
+        "q16": 0.083
+      },
+      "gain_seconds": 0.016,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved 0.02s, needed 0.03s"
+    },
+    {
+      "index": "part(p_brand)",
+      "replaces": null,
+      "real_bytes": 6340608,
+      "build_seconds": 0.049,
+      "changed_queries": [
+        "q17",
+        "q19"
+      ],
+      "seconds_before": 0.396,
+      "seconds_after": {
+        "q17": 0.428,
+        "q19": 0.021
+      },
+      "gain_seconds": -0.054,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved -0.05s, needed 0.03s"
+    },
+    {
+      "index": "lineitem(l_suppkey)",
+      "replaces": null,
+      "real_bytes": 42622976,
+      "build_seconds": 0.681,
+      "changed_queries": [
+        "q21"
+      ],
+      "seconds_before": 0.168,
+      "seconds_after": {
+        "q21": 0.377
+      },
+      "gain_seconds": -0.209,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved -0.21s, needed 0.03s"
+    },
+    {
+      "index": "part(p_name)",
+      "replaces": null,
+      "real_bytes": 11157504,
+      "build_seconds": 0.047,
+      "changed_queries": [
+        "q20"
+      ],
+      "seconds_before": 0.114,
+      "seconds_after": {
+        "q20": 0.095
+      },
+      "gain_seconds": 0.018,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved 0.02s, needed 0.03s"
+    },
+    {
+      "index": "orders(o_orderdate)",
+      "replaces": null,
+      "real_bytes": 10887168,
+      "build_seconds": 0.173,
+      "changed_queries": [
+        "q04",
+        "q05",
+        "q10"
+      ],
+      "seconds_before": 0.437,
+      "seconds_after": {
+        "q10": 0.225,
+        "q05": 0.085,
+        "q04": 0.064
+      },
+      "gain_seconds": 0.063,
+      "required_seconds": 0.031,
+      "decision": "keep",
+      "reason": "saved 0.06s, needed 0.03s"
+    },
+    {
+      "index": "part(p_container)",
+      "replaces": null,
+      "real_bytes": 6340608,
+      "build_seconds": 0.051,
+      "changed_queries": [
+        "q17",
+        "q19"
+      ],
+      "seconds_before": 0.396,
+      "seconds_after": {
+        "q17": 0.361,
+        "q19": 0.025
+      },
+      "gain_seconds": 0.01,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved 0.01s, needed 0.03s"
+    },
+    {
+      "index": "lineitem(l_shipdate)",
+      "replaces": null,
+      "real_bytes": 42696704,
+      "build_seconds": 0.867,
+      "changed_queries": [
+        "q06",
+        "q14",
+        "q15"
+      ],
+      "seconds_before": 0.336,
+      "seconds_after": {
+        "q15": 0.189,
+        "q14": 0.092,
+        "q06": 0.164
+      },
+      "gain_seconds": -0.109,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved -0.11s, needed 0.03s"
+    },
+    {
+      "index": "lineitem(l_receiptdate)",
+      "replaces": null,
+      "real_bytes": 42696704,
+      "build_seconds": 0.712,
+      "changed_queries": [
+        "q12"
+      ],
+      "seconds_before": 0.189,
+      "seconds_after": {
+        "q12": 0.166
+      },
+      "gain_seconds": 0.023,
+      "required_seconds": 0.031,
+      "decision": "reject",
+      "reason": "saved 0.02s, needed 0.03s"
+    }
+  ],
+  "folder": "20261127-110943_tpch_sf1_recommend_feedback_b25"
+}

@@ -1,0 +1,264 @@
+{
+  "database": "job",
+  "method": "greedy",
+  "budget_percent": 50.0,
+  "budget_bytes": 3593919321,
+  "database_bytes": 7187838643,
+  "tuning_queries": [
+    "1a",
+    "1b",
+    "1c",
+    "2a",
+    "2b",
+    "2c",
+    "3a",
+    "3b",
+    "4a",
+    "4b",
+    "5a",
+    "5b",
+    "6a",
+    "6b",
+    "6c",
+    "6d",
+    "6e",
+    "7a",
+    "7b",
+    "8a",
+    "8b",
+    "8c",
+    "9a",
+    "9b",
+    "9c",
+    "10a",
+    "10b",
+    "11a",
+    "11b",
+    "11c",
+    "12a",
+    "12b",
+    "13a",
+    "13b",
+    "13c",
+    "14a",
+    "14b",
+    "15a",
+    "15b",
+    "15c",
+    "16a",
+    "16b",
+    "16c",
+    "17a",
+    "17b",
+    "17c",
+    "17d",
+    "17e",
+    "18a",
+    "18b",
+    "19a",
+    "19b",
+    "19c",
+    "20a",
+    "20b",
+    "21a",
+    "21b",
+    "22a",
+    "22b",
+    "22c",
+    "23a",
+    "23b",
+    "24a",
+    "25a",
+    "25b",
+    "26a",
+    "26b",
+    "27a",
+    "27b",
+    "28a",
+    "28b",
+    "29a",
+    "29b",
+    "30a",
+    "30b",
+    "31a",
+    "31b",
+    "32a",
+    "33a",
+    "33b"
+  ],
+  "single_column_candidates": 46,
+  "recommendation_seconds": 155.014,
+  "whatif_plans": 12959,
+  "whatif_cache_hits": 90321,
+  "llm_tokens": 0,
+  "indexes": [
+    "movie_companies(movie_id)",
+    "movie_info(movie_id)",
+    "keyword(keyword, id)",
+    "movie_keyword(keyword_id, movie_id)",
+    "cast_info(movie_id)",
+    "movie_link(movie_id)",
+    "aka_name(person_id, name)",
+    "complete_cast(movie_id, status_id)",
+    "movie_info_idx(movie_id)",
+    "person_info(person_id)",
+    "aka_title(movie_id)",
+    "movie_keyword(movie_id)",
+    "company_name(country_code, id)",
+    "cast_info(role_id)",
+    "title(title)",
+    "movie_companies(company_id)",
+    "company_name(name)",
+    "movie_info_idx(info)",
+    "cast_info(person_id)"
+  ],
+  "selected_bytes_as_known": 3547529216,
+  "config": "configs/generated/job_greedy_b50.sql",
+  "details": [
+    {
+      "index": "movie_companies(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 27865713.9,
+      "estimated_bytes": 60588032
+    },
+    {
+      "index": "movie_info(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 19788373.3,
+      "estimated_bytes": 344547328
+    },
+    {
+      "index": "keyword(keyword)",
+      "replaces": null,
+      "estimated_workload_cost": 19673224.9,
+      "estimated_bytes": 5447680
+    },
+    {
+      "index": "movie_keyword(keyword_id)",
+      "replaces": null,
+      "estimated_workload_cost": 17791550.0,
+      "estimated_bytes": 105062400
+    },
+    {
+      "index": "keyword(keyword, id)",
+      "replaces": "keyword(keyword)",
+      "estimated_workload_cost": 17760930.7,
+      "estimated_bytes": 6225920
+    },
+    {
+      "index": "cast_info(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 3530508.1,
+      "estimated_bytes": 841752576
+    },
+    {
+      "index": "movie_link(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 3521976.9,
+      "estimated_bytes": 696320
+    },
+    {
+      "index": "aka_name(person_id)",
+      "replaces": null,
+      "estimated_workload_cost": 3271367.9,
+      "estimated_bytes": 20930560
+    },
+    {
+      "index": "complete_cast(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 3237707.1,
+      "estimated_bytes": 3129344
+    },
+    {
+      "index": "complete_cast(movie_id, status_id)",
+      "replaces": "complete_cast(movie_id)",
+      "estimated_workload_cost": 3219096.4,
+      "estimated_bytes": 3915776
+    },
+    {
+      "index": "movie_info_idx(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 2875097.8,
+      "estimated_bytes": 32047104
+    },
+    {
+      "index": "movie_keyword(keyword_id, movie_id)",
+      "replaces": "movie_keyword(keyword_id)",
+      "estimated_workload_cost": 2665506.9,
+      "estimated_bytes": 131325952
+    },
+    {
+      "index": "person_info(person_id)",
+      "replaces": null,
+      "estimated_workload_cost": 2423823.5,
+      "estimated_bytes": 68829184
+    },
+    {
+      "index": "aka_title(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 2398904.4,
+      "estimated_bytes": 8388608
+    },
+    {
+      "index": "movie_keyword(movie_id)",
+      "replaces": null,
+      "estimated_workload_cost": 2280062.9,
+      "estimated_bytes": 105062400
+    },
+    {
+      "index": "company_name(country_code)",
+      "replaces": null,
+      "estimated_workload_cost": 2273694.2,
+      "estimated_bytes": 5791744
+    },
+    {
+      "index": "company_name(country_code, id)",
+      "replaces": "company_name(country_code)",
+      "estimated_workload_cost": 2248248.5,
+      "estimated_bytes": 7159808
+    },
+    {
+      "index": "cast_info(role_id)",
+      "replaces": null,
+      "estimated_workload_cost": 1788905.2,
+      "estimated_bytes": 841752576
+    },
+    {
+      "index": "title(title)",
+      "replaces": null,
+      "estimated_workload_cost": 1734221.0,
+      "estimated_bytes": 106422272
+    },
+    {
+      "index": "movie_companies(company_id)",
+      "replaces": null,
+      "estimated_workload_cost": 1703145.5,
+      "estimated_bytes": 60588032
+    },
+    {
+      "index": "company_name(name)",
+      "replaces": null,
+      "estimated_workload_cost": 1697089.8,
+      "estimated_bytes": 10567680
+    },
+    {
+      "index": "movie_info_idx(info)",
+      "replaces": null,
+      "estimated_workload_cost": 1685321.3,
+      "estimated_bytes": 34045952
+    },
+    {
+      "index": "cast_info(person_id)",
+      "replaces": null,
+      "estimated_workload_cost": 1547136.5,
+      "estimated_bytes": 841752576
+    },
+    {
+      "index": "aka_name(person_id, name)",
+      "replaces": "aka_name(person_id)",
+      "estimated_workload_cost": 1525049.3,
+      "estimated_bytes": 41861120
+    }
+  ],
+  "folder": "20261127-153810_job_recommend_greedy_b50"
+}

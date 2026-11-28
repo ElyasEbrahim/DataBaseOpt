@@ -1,0 +1,17 @@
+{
+  "database": "tpch_sf1",
+  "config": "feedback-b25-r1.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 60907520,
+      "constraint": false,
+      "build_seconds": 0.793
+    }
+  ],
+  "build_seconds": 0.793,
+  "index_bytes": 60907520
+}

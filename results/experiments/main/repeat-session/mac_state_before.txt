@@ -1,0 +1,7 @@
+recorded 2026-11-27 19:06:45 +0800 just before the full reproduction
+cpu idle percent: 94.58
+processes over 20% of one core: WindowServer 20.5%;
+Safari: open
+Google Chrome: open
+Antigravity: closed
+Activity Monitor: open

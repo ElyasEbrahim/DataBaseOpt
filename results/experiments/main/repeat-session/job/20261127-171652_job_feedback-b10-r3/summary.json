@@ -1,0 +1,24 @@
+{
+  "database": "job",
+  "label": "feedback-b10-r3",
+  "warmup_repeats": 1,
+  "measured_repeats": 3,
+  "repeat_totals_seconds": [
+    50.215,
+    50.193,
+    50.243
+  ],
+  "repeat_spread_percent": 0.1,
+  "stable": true,
+  "queries": 113,
+  "completed": 113,
+  "timed_out": [],
+  "errors": [],
+  "workload_seconds_completed_queries": 50.181,
+  "p50_seconds": 0.4137,
+  "p95_seconds": 1.2798,
+  "result_mismatches": [],
+  "results_verified": 113,
+  "results_unchecked": [],
+  "added_index_bytes": 380092416
+}

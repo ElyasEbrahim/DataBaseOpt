@@ -1,11 +1,12 @@
 """Check that every number in the report follows from the raw measurements shipped with it.
 
 Run from the project root:  python3 report/check.py   (or ./reproduce check)
-It needs Python 3.9 or later and nothing else, and it changes no file. It checks that
+It needs Python 3.9 or later and nothing else, and it changes no file. For the final session
+and its repeat, it checks that
 1. every run's summary.csv and summary.json agree with queries.csv, the log of every query
    execution they were computed from, the same way dbopt/runner.py computes them;
 2. every execution's answer matched its reference, apart from queries that timed out; and
-3. recomputing report/data.json from the final session gives the same numbers.
+3. recomputing report/data.json from those runs gives the same numbers.
 """
 from __future__ import annotations
 
@@ -19,7 +20,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from collect import SESSION, collect  # noqa: E402
+from collect import REPEAT, SESSION, report_data  # noqa: E402
 
 ROOT = HERE.parent
 STABILITY_LIMIT_PERCENT = 5.0  # as in dbopt/runner.py
@@ -176,7 +177,8 @@ def compare_values(a: object, b: object, path: str, problems: list[str], counter
 
 def main() -> int:
     problems: list[str] = []
-    folders = sorted(path.parent for path in SESSION.rglob("queries.csv"))
+    sessions = [path for path in (SESSION, REPEAT) if path.exists()]
+    folders = sorted(path.parent for session in sessions for path in session.rglob("queries.csv"))
     total = ok = checked = wrong = timeouts = 0
     for folder in folders:
         for record in check_run(folder, problems):
@@ -188,14 +190,15 @@ def main() -> int:
                 checked += bool(flags)
                 wrong += False in flags
     unchecked = ok - checked
-    print(f"Run summaries: {len(folders)} runs and {total:,} query executions in {SESSION.relative_to(ROOT) if SESSION.is_relative_to(ROOT) else SESSION}.")
+    shown = ", ".join(str(path.relative_to(ROOT) if path.is_relative_to(ROOT) else path) for path in sessions)
+    print(f"Run summaries: {len(folders)} runs and {total:,} query executions in {shown}.")
     print(f"Answers: {checked:,} of {ok:,} finished executions compared with a reference, {wrong} wrong; {timeouts} timed out.")
     if unchecked or wrong:
         problems.append(f"{unchecked} finished executions had no reference and {wrong} returned a wrong answer")
 
     counter = [0]
     shipped = json.loads((HERE / "data.json").read_text())
-    recomputed = json.loads(json.dumps(collect(SESSION)))  # as written to the file, so tuples become lists
+    recomputed = json.loads(json.dumps(report_data()))  # as written to the file, so tuples become lists
     compare_values(recomputed, shipped, "data.json", problems, counter)
     print(f"Report data: recomputed {counter[0]:,} values of report/data.json from those runs.")
 

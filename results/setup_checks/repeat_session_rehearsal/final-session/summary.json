@@ -1,0 +1,87 @@
+{
+  "baseline_drift_percent": {
+    "tpch_sf1": 0.01
+  },
+  "rows": [
+    {
+      "database": "tpch_sf1",
+      "label": "baseline",
+      "workload_seconds": 65.33,
+      "repeat_spread_percent": 0.84,
+      "stable": true,
+      "timeouts": 2,
+      "result_mismatches": 0,
+      "index_count": 0,
+      "index_gb": 0.0,
+      "build_seconds": 0.0,
+      "recommendation_seconds": 0.0,
+      "insert_seconds": 0.016,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.06
+    },
+    {
+      "database": "tpch_sf1",
+      "label": "greedy-b25-r1",
+      "workload_seconds": 6.34,
+      "repeat_spread_percent": 1.14,
+      "stable": true,
+      "timeouts": 0,
+      "result_mismatches": 0,
+      "index_count": 7,
+      "index_gb": 0.151,
+      "build_seconds": 1.865,
+      "recommendation_seconds": 0.733,
+      "insert_seconds": 0.034,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.081
+    },
+    {
+      "database": "tpch_sf1",
+      "label": "sized-b25-r1",
+      "workload_seconds": 5.92,
+      "repeat_spread_percent": 1.01,
+      "stable": true,
+      "timeouts": 0,
+      "result_mismatches": 0,
+      "index_count": 10,
+      "index_gb": 0.337,
+      "build_seconds": 3.696,
+      "recommendation_seconds": 6.726,
+      "insert_seconds": 0.053,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.121
+    },
+    {
+      "database": "tpch_sf1",
+      "label": "feedback-b25-r1",
+      "workload_seconds": 5.69,
+      "repeat_spread_percent": 0.88,
+      "stable": true,
+      "timeouts": 0,
+      "result_mismatches": 0,
+      "index_count": 1,
+      "index_gb": 0.057,
+      "build_seconds": 0.793,
+      "recommendation_seconds": 69.644,
+      "insert_seconds": 0.022,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.067
+    },
+    {
+      "database": "tpch_sf1",
+      "label": "feedback-b25-r2",
+      "workload_seconds": 5.69,
+      "repeat_spread_percent": 0.19,
+      "stable": true,
+      "timeouts": 0,
+      "result_mismatches": 0,
+      "index_count": 2,
+      "index_gb": 0.067,
+      "build_seconds": 0.965,
+      "recommendation_seconds": 73.65,
+      "insert_seconds": 0.024,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.068
+    }
+  ]
+}

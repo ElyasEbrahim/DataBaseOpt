@@ -7,6 +7,7 @@ The report is in [`submissions/`](submissions/), in Chinese ([`index_recommendat
 - On TPC-H SF10, `feedback` finished the workload 10–23% faster than `greedy` in all nine runs, three at each storage budget of 10%, 25%, and 50%.
 - On JOB, it was 38–49% faster at the 25% and 50% budgets, but about 7% slower at 10%.
 - Every query returned the correct answer in every run.
+- A complete repeat of the experiment on 2026-11-27 reproduced every one of these findings ([comparison](results/experiments/main/repeat-session/comparison.md)).
 
 ## Reproducing the results
 
@@ -187,9 +188,13 @@ The one-session run reused one recommendation per method. To recommend and time 
 
 It rehearses the whole path on SF1 and continues only if that passes. For each database it then makes all 15 recommendations, times a no-index baseline, all 15 configurations in an order shuffled with a fixed seed, and a second baseline, and measures maintenance. Each step is measured once. It ran from 19:29 on 2026-11-24 to 02:43 on 2026-11-25. All 17 JOB runs were stable; 5 of the 17 TPC-H runs exceeded the spread limit, all between 21:47 and 22:38, when Q01 also slowed, so the Mac itself was briefly slower. Its results, in `results/experiments/main/final-session/`, are the ones the report uses.
 
+### Repeat session
+
+To check that the final session's results repeat, it was run again with `./reproduce` from 19:07 on 2026-11-27 to 02:14 on 2026-11-28, with the same code, settings, and seed, on the same Mac and loaded data. Every one of the report's findings held, the no-index baselines came within 0.3% of the final session's, and 26 of the 30 configurations chose exactly the same indexes. Section 5.4 of the report discusses it. Its results are in `results/experiments/main/repeat-session/`, with the comparison in `comparison.md` there, and its rehearsal is in `results/setup_checks/repeat_session_rehearsal/`.
+
 ## Report
 
-The course report is in `submissions/`, in English (`index_recommendation_report_en.pdf`) and Chinese (`index_recommendation_report_zh.pdf`). Every number in it is read from `results/experiments/main/final-session/`, and `report/analysis.py` computes its bootstrap intervals and Wilcoxon tests. `./reproduce check` recomputes them all. To rebuild both PDFs after a change, run these from the project root. The second needs Google Chrome or Chromium, which prints the PDFs:
+The course report is in `submissions/`, in English (`index_recommendation_report_en.pdf`) and Chinese (`index_recommendation_report_zh.pdf`). Every number in it is read from `results/experiments/main/final-session/`, apart from Section 5.4's comparison with `results/experiments/main/repeat-session/`, and `report/analysis.py` computes its bootstrap intervals and Wilcoxon tests. `./reproduce check` recomputes them all. To rebuild both PDFs after a change, run these from the project root. The second needs Google Chrome or Chromium, which prints the PDFs:
 
 ```bash
 python3 report/collect.py

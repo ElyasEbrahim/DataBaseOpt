@@ -1,0 +1,25 @@
+{
+  "database": "tpch_sf1",
+  "config": "feedback-b25-r2.sql",
+  "dropped_before_build": [],
+  "indexes": [
+    {
+      "name": "lineitem_l_partkey_l_suppkey_idx",
+      "table": "lineitem",
+      "definition": "CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON public.lineitem USING btree (l_partkey, l_suppkey)",
+      "bytes": 60907520,
+      "constraint": false,
+      "build_seconds": 0.791
+    },
+    {
+      "name": "orders_o_orderdate_idx",
+      "table": "orders",
+      "definition": "CREATE INDEX orders_o_orderdate_idx ON public.orders USING btree (o_orderdate)",
+      "bytes": 10887168,
+      "constraint": false,
+      "build_seconds": 0.174
+    }
+  ],
+  "build_seconds": 0.965,
+  "index_bytes": 71794688
+}

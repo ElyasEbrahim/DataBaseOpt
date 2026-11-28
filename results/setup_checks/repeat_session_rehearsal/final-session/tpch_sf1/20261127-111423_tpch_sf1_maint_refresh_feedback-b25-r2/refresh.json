@@ -1,0 +1,32 @@
+{
+  "database": "tpch_sf1_maint",
+  "label": "feedback-b25-r2",
+  "sampled_keys": 1508,
+  "added_index_bytes": 71794688,
+  "median_insert_seconds": 0.024,
+  "median_delete_seconds": 0.002,
+  "median_vacuum_seconds": 0.068,
+  "rounds": [
+    {
+      "round": 1,
+      "rows_inserted": 7596,
+      "insert_seconds": 0.083,
+      "delete_seconds": 0.003,
+      "vacuum_seconds": 0.072
+    },
+    {
+      "round": 2,
+      "rows_inserted": 7596,
+      "insert_seconds": 0.023,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.066
+    },
+    {
+      "round": 3,
+      "rows_inserted": 7596,
+      "insert_seconds": 0.024,
+      "delete_seconds": 0.002,
+      "vacuum_seconds": 0.068
+    }
+  ]
+}

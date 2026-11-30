@@ -1,7 +1,7 @@
 """Collect every number the report uses from the final overnight session and its repeat.
 
 Run from the project root:  python3 report/collect.py
-It writes report/data.json, which build.py turns into the English and Chinese reports. The final
+It writes report/data.json, from which the English and Chinese reports are built. The final
 session's numbers are at the top level, and the repeat session's, which only Section 5.4 uses,
 are under "repeat". check.py and compare.py reuse these functions.
 """

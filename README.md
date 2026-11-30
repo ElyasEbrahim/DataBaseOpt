@@ -194,17 +194,11 @@ To check that the final session's results repeat, it was run again with `./repro
 
 ## Report
 
-`report/` builds the course report, in English and Chinese. Every number in it is read from `results/experiments/main/final-session/`, apart from Section 5.4's comparison with `results/experiments/main/repeat-session/`, and `report/analysis.py` computes its bootstrap intervals and Wilcoxon tests. `./reproduce check` recomputes them all. To build both PDFs, run these from the project root. The second needs Google Chrome or Chromium, which prints the PDFs into `submissions/`, a folder git ignores:
+The course report is private, so its text and the script that typesets it are not in this repository. Every number it prints is in `report/data.json`, which `report/collect.py` writes from `results/experiments/main/final-session/` and, for its comparison with the repeat session, `results/experiments/main/repeat-session/`. `report/analysis.py` computes the bootstrap intervals and Wilcoxon tests, and `./reproduce check` recomputes every value in `report/data.json` from the raw results. To rewrite it after new results, run:
 
 ```bash
 python3 report/collect.py
 ```
-
-```bash
-python3 report/build.py
-```
-
-The text is in `report/content_en.py` and `report/content_zh.py`.
 
 ## Result files
 

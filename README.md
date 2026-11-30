@@ -2,7 +2,7 @@
 
 Experiment environment for course Topic 3, 智能索引推荐与设计 (intelligent index recommendation).
 
-The report is in [`submissions/`](submissions/), in Chinese ([`index_recommendation_report_zh.pdf`](submissions/index_recommendation_report_zh.pdf)) and English ([`index_recommendation_report_en.pdf`](submissions/index_recommendation_report_en.pdf)). It compares `feedback`, a recommender that builds each index it considers and keeps it only if the queries it changes run faster, with `greedy`, a baseline that relies on HypoPG's what-if estimates:
+The project compares `feedback`, a recommender that builds each index it considers and keeps it only if the queries it changes run faster, with `greedy`, a baseline that relies on HypoPG's what-if estimates:
 
 - On TPC-H SF10, `feedback` finished the workload 10–23% faster than `greedy` in all nine runs, three at each storage budget of 10%, 25%, and 50%.
 - On JOB, it was 38–49% faster at the 25% and 50% budgets, but about 7% slower at 10%.
@@ -194,7 +194,7 @@ To check that the final session's results repeat, it was run again with `./repro
 
 ## Report
 
-The course report is in `submissions/`, in English (`index_recommendation_report_en.pdf`) and Chinese (`index_recommendation_report_zh.pdf`). Every number in it is read from `results/experiments/main/final-session/`, apart from Section 5.4's comparison with `results/experiments/main/repeat-session/`, and `report/analysis.py` computes its bootstrap intervals and Wilcoxon tests. `./reproduce check` recomputes them all. To rebuild both PDFs after a change, run these from the project root. The second needs Google Chrome or Chromium, which prints the PDFs:
+`report/` builds the course report, in English and Chinese. Every number in it is read from `results/experiments/main/final-session/`, apart from Section 5.4's comparison with `results/experiments/main/repeat-session/`, and `report/analysis.py` computes its bootstrap intervals and Wilcoxon tests. `./reproduce check` recomputes them all. To build both PDFs, run these from the project root. The second needs Google Chrome or Chromium, which prints the PDFs into `submissions/`, a folder git ignores:
 
 ```bash
 python3 report/collect.py
@@ -204,7 +204,7 @@ python3 report/collect.py
 python3 report/build.py
 ```
 
-The text is in `report/content_en.py` and `report/content_zh.py`. The reports contain no personal information, because they are shared with others.
+The text is in `report/content_en.py` and `report/content_zh.py`.
 
 ## Result files
 

@@ -6,6 +6,8 @@ report/out/
 # Each recommendation overwrites its file here. The experiments keep their own copies in results/.
 configs/generated/
 
-# Kept on the author's machine only: the course handout and the superseded report version
+# Kept on the author's machine only: the course handout, the report PDFs that
+# report/build.py writes to submissions/, and the superseded report version
 DBOpt.pdf
+submissions/
 report/archive/
